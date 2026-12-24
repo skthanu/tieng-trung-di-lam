@@ -1,0 +1,16 @@
+{
+  "name": "Tiếng Trung Đi Làm",
+  "short_name": "Tiếng Trung",
+  "description": "Học tiếng Trung từ con số 0 cho người đi làm, mỗi ngày 10 phút.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E9F1ED",
+  "theme_color": "#E9F1ED",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

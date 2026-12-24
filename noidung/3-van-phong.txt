@@ -1,0 +1,195 @@
+@ 3 | Việc văn phòng | Nhờ vả, xin phép, báo cáo | Làm việc được bằng tiếng Trung: in tài liệu, nhắn WeChat, nghe điện thoại, họp.
+
+= 3.1 | 电 | Đồ dùng trên bàn làm việc | Gọi tên đồ dùng và báo khi có thứ bị hỏng
+w 电脑 | diàn nǎo | điện não | máy tính | 我 用 电脑 工作。 | Tôi làm việc bằng máy tính.
+w 打印机 | dǎ yìn jī | đả ấn cơ | máy in | 打印机 坏 了。 | Máy in hỏng rồi.
+w 手机 | shǒu jī | thủ cơ | điện thoại di động | 这 是 我 的 手机。 | Đây là điện thoại của tôi.
+w 文件 | wén jiàn | văn kiện | tài liệu, tệp | 文件 在 电脑 里。 | Tài liệu ở trong máy tính.
+w 台 | tái | đài | cái, chiếc (máy móc) | 一 台 电脑 | một chiếc máy tính
+w 张 | zhāng | trương | tờ, tấm, cái (vật phẳng) | 两 张 名片 | hai tấm danh thiếp
+w 用 | yòng | dụng | dùng | 我 会 用。 | Tôi biết dùng.
+w 坏 | huài | hoại | hỏng | 手机 坏 了。 | Điện thoại hỏng rồi.
+w 新 | xīn | tân | mới | 新 电脑 很 好。 | Máy tính mới rất tốt.
+m Mỗi loại đồ một lượng từ | Máy móc dùng 台, vật phẳng dùng 张, còn lại tạm dùng 个. Với 这 và 那 cũng vậy: 这台电脑 là “chiếc máy tính này”.
+e 这 台 电脑 是 新 的。 | Chiếc máy tính này mới.
+e 三 张 名片 | ba tấm danh thiếp
+e 那 个 手机 坏 了。 | Cái điện thoại kia hỏng rồi.
+d Bàn làm việc của Minh có máy mới.
+阮明: 这 台 电脑 是 谁 的？ | Máy tính này của ai?
+林芳: 是 你 的，是 新 电脑。 | Của bạn đấy, máy mới.
+阮明: 谢谢！打印机 在 哪儿？ | Cảm ơn! Máy in ở đâu?
+林芳: 在 那儿。你 会 用 吗？ | Ở kia. Bạn biết dùng không?
+阮明: 会。林芳，打印机 坏 了！ | Biết. Phương ơi, máy in hỏng rồi!
+林芳: 没关系，会议室 里 也 有 一 台。 | Không sao, trong phòng họp cũng có một cái.
+q Máy in còn dùng được ở đâu? | Trong phòng họp | Trên bàn Minh | Văn phòng sếp Vương
+k 电 | hình vẽ | Hình tia chớp xuyên qua đám mây: điện. Ghép ra 电话 (điện thoại), 电脑 (máy tính, “não điện”), 电影 (phim).
+t 坏了 nói được với hầu hết đồ vật: 电脑坏了, 手机坏了, 空调坏了 (điều hòa hỏng).
+
+= 3.2 | 帮 | Nhờ đồng nghiệp giúp | Nhờ vả cho khéo và cảm ơn
+w 帮 | bāng | bang | giúp | 我 帮 你。 | Tôi giúp bạn.
+w 一下 | yí xià | nhất hạ | một chút, một cái (cho nhẹ câu) | 请 等 一下。 | Xin đợi một chút.
+w 打印 | dǎ yìn | đả ấn | in | 请 打印 文件。 | Hãy in tài liệu.
+w 看 | kàn | khán | xem, nhìn, đọc | 你 看 一下。 | Bạn xem thử đi.
+w 给 | gěi | cấp | đưa cho, cho | 我 给 你 名片。 | Tôi đưa bạn danh thiếp.
+w 份 | fèn | phần | bản, phần (tài liệu) | 一 份 文件 | một bản tài liệu
+w 麻烦 | má fan | ma phiền | làm phiền; phiền phức | 麻烦 你 了！ | Làm phiền bạn quá!
+w 当然 | dāng rán | đương nhiên | tất nhiên | 当然 可以！ | Tất nhiên là được!
+m Công thức nhờ vả: 帮我 + việc + 一下 | 一下 giống “một chút” trong “xem giúp mình một chút”, làm lời nhờ nhẹ nhàng hơn nhiều. Thêm 麻烦你 ở đầu là rất lịch sự.
+e 你 帮 我 看 一下。 | Bạn xem giúp tôi một chút.
+e 麻烦 你 帮 我 打印 一下。 | Phiền bạn in giúp tôi.
+e 请 给 我 看 一下。 | Cho tôi xem một chút.
+d Minh cần in tài liệu gấp.
+阮明: 林芳，你 可以 帮 我 一下 吗？ | Phương ơi, bạn giúp mình một chút được không?
+林芳: 当然 可以。什么 事？ | Tất nhiên rồi. Việc gì thế?
+阮明: 麻烦 你 帮 我 打印 这 份 文件。 | Phiền bạn in giúp mình bản tài liệu này.
+林芳: 没问题。几 份？ | Không vấn đề gì. Mấy bản?
+阮明: 五 份。谢谢 你！ | Năm bản. Cảm ơn bạn!
+林芳: 不客气！ | Không có gì!
+q Minh cần in mấy bản? | Năm bản | Một bản | Mười bản
+k 看 | 手 + 目 | Bàn tay 手 che trên mắt 目 để nhìn ra xa: xem.
+t Nhờ sếp hoặc khách thì dùng 您 và mở đầu bằng 麻烦您. Xong việc nói 麻烦你了 thay cho 谢谢 cũng rất tự nhiên.
+
+= 3.3 | 写 | Đang bận làm gì | Nói mình hoặc người khác đang làm dở việc gì
+w 正在 | zhèng zài | chính tại | đang | 我 正在 开会。 | Tôi đang họp.
+w 写 | xiě | tả | viết | 怎么 写？ | Viết thế nào?
+w 报告 | bào gào | báo cáo | báo cáo | 我 写 报告。 | Tôi viết báo cáo.
+w 客户 | kè hù | khách hộ | khách hàng | 他 是 我们 的 客户。 | Anh ấy là khách hàng của chúng tôi.
+w 找 | zhǎo | trảo | tìm | 你 找 谁？ | Bạn tìm ai?
+w 打电话 | dǎ diàn huà | đả điện thoại | gọi điện thoại | 我 给 你 打电话。 | Tôi gọi điện cho bạn.
+w 一会儿 | yí huìr | | một lát | 请 等 一会儿。 | Xin đợi một lát.
+w 可能 | kě néng | khả năng | có lẽ, có thể là | 他 可能 在 开会。 | Có lẽ anh ấy đang họp.
+m Đang làm gì: 在 + động từ | 在 đứng trước động từ là “đang”. Nhấn mạnh thì dùng 正在. Cuối câu có thể thêm 呢 cho giống khẩu ngữ.
+e 他 在 开会 呢。 | Anh ấy đang họp.
+e 我 正在 写 报告。 | Tôi đang viết báo cáo.
+e 你 在 做 什么？ | Bạn đang làm gì?
+d Trần Lan sang tìm sếp Vương.
+陈兰: 王 经理 在 吗？我 找 他。 | Anh Vương có đây không? Mình tìm anh ấy.
+林芳: 他 在 开会 呢。 | Anh ấy đang họp.
+陈兰: 阮明 在 做 什么？ | Minh đang làm gì thế?
+林芳: 他 正在 给 客户 打电话。 | Anh ấy đang gọi điện cho khách hàng.
+陈兰: 你 呢？ | Còn bạn?
+林芳: 我 在 写 报告。你 等 一会儿 吧。 | Mình đang viết báo cáo. Bạn đợi một lát nhé.
+q Minh đang làm gì? | Gọi điện cho khách | Họp với sếp | Viết báo cáo
+k 写 | 冖 + 与 | Mái che 冖 ở trên, nét gập phía dưới như cây bút đang đưa. Có trong 写报告, 写邮件.
+t 在 vừa là “ở” vừa là “đang”. Sau 在 là chỗ thì hiểu “ở”, sau 在 là động từ thì hiểu “đang”.
+
+= 3.4 | 要 | Xin nghỉ phép | Nói mình muốn gì, cần gì và xin nghỉ
+w 想 | xiǎng | tưởng | muốn; nghĩ | 我 想 喝 水。 | Tôi muốn uống nước.
+w 要 | yào | yếu | cần, phải, định; muốn lấy | 我 要 去 开会。 | Tôi phải đi họp.
+w 不用 | bú yòng | bất dụng | không cần | 不用 等 我。 | Không cần đợi tôi.
+w 请假 | qǐng jià | thỉnh giả | xin nghỉ phép | 我 想 请假。 | Tôi muốn xin nghỉ.
+w 身体 | shēn tǐ | thân thể | sức khỏe, cơ thể | 你 身体 好 吗？ | Bạn có khỏe không?
+w 舒服 | shū fu | thư phục | dễ chịu | 我 不 舒服。 | Tôi thấy trong người khó chịu.
+w 医院 | yī yuàn | y viện | bệnh viện | 他 在 医院。 | Anh ấy ở bệnh viện.
+w 同意 | tóng yì | đồng ý | đồng ý | 我 同意。 | Tôi đồng ý.
+m 想 là muốn, 要 là phải hoặc nhất định sẽ | 想 nhẹ hơn, dùng khi bày tỏ mong muốn hoặc xin phép. 要 mạnh hơn. “Không cần” nói là 不用, còn 不要 lại có nghĩa “đừng”.
+e 我 想 请假。 | Tôi muốn xin nghỉ.
+e 我 要 去 医院。 | Tôi phải đi bệnh viện.
+e 你 不用 来。 | Bạn không cần đến.
+d Minh gõ cửa phòng sếp Vương.
+阮明: 王 经理，我 想 请假。 | Anh Vương, em muốn xin nghỉ.
+王经理: 你 怎么 了？ | Em sao thế?
+阮明: 我 身体 不 舒服，要 去 医院。 | Em không khỏe, phải đi bệnh viện.
+王经理: 你 想 休息 几 天？ | Em muốn nghỉ mấy ngày?
+阮明: 明天 一 天，可以 吗？ | Một ngày mai thôi, được không ạ?
+王经理: 可以，我 同意。你 回家 休息 吧。 | Được, tôi đồng ý. Em về nhà nghỉ đi.
+q Minh xin nghỉ mấy ngày? | Một ngày | Hai ngày | Nửa ngày
+k 想 | 相 + 心 | Có trái tim 心 ở dưới: nghĩ, nhớ, muốn đều là việc của lòng mình.
+t Nhắn xin nghỉ qua WeChat nên đủ ba ý: lý do, ngày nghỉ, ai làm thay việc.
+
+= 3.5 | 发 | Email và WeChat | Kết bạn, gửi tài liệu, báo đã nhận
+w 发 | fā | phát | gửi | 我 给 你 发 文件。 | Tôi gửi tài liệu cho bạn.
+w 邮件 | yóu jiàn | bưu kiện | email, thư | 我 马上 发 邮件。 | Tôi gửi email ngay.
+w 微信 | Wēi xìn | vi tín | WeChat | 你 有 微信 吗？ | Bạn có WeChat không?
+w 加 | jiā | gia | thêm, kết bạn | 我 加 你 微信。 | Tôi kết bạn WeChat với bạn.
+w 收到 | shōu dào | thu đáo | nhận được, đã nhận | 收到，谢谢！ | Đã nhận, cảm ơn!
+w 群 | qún | quần | nhóm (chat) | 我们 部门 有 一 个 群。 | Phòng mình có một nhóm chat.
+w 照片 | zhào piàn | chiếu phiến | ảnh | 他 发 了 两 张 照片。 | Anh ấy gửi hai tấm ảnh.
+w 回复 | huí fù | hồi phục | trả lời (tin nhắn) | 请 回复 邮件。 | Vui lòng trả lời email.
+m Làm gì cho ai: 给 + người + động từ | “Gửi email cho bạn” thành 给你发邮件. Người nhận đứng trước động từ, ngược với tiếng Việt.
+e 我 给 你 发 邮件。 | Tôi gửi email cho bạn.
+e 他 给 客户 打电话。 | Anh ấy gọi điện cho khách.
+e 请 给 我 发 照片。 | Gửi ảnh cho tôi nhé.
+d Phương thêm Minh vào nhóm làm việc.
+林芳: 我 加 你 微信，可以 吗？ | Mình kết bạn WeChat với bạn được không?
+阮明: 当然！这 是 我 的 微信。 | Tất nhiên! Đây là WeChat của mình.
+林芳: 好，我 给 你 发 一 份 文件。 | Rồi, mình gửi bạn một tài liệu.
+阮明: 收到 了，谢谢！ | Mình nhận được rồi, cảm ơn!
+林芳: 麻烦 你 也 给 客户 发 一 份。 | Phiền bạn gửi cho khách một bản nữa.
+阮明: 没问题，我 马上 发 邮件。 | Được, mình gửi email ngay.
+q Phương nhờ Minh gửi tài liệu cho ai? | Khách hàng | Sếp Vương | Trần Lan
+k 发 | hình vẽ | Viết theo thứ tự: ngang gập, phẩy, rồi 又 và chấm. Có trong 发邮件 (gửi email), 发货 (gửi hàng), 发财 (phát tài).
+t Trong nhóm công việc, sếp giao việc thì đáp 收到 là chuẩn nhất. Tránh gửi 呵呵 và mặt cười 🙂: nhiều người Trung Quốc hiểu là đang mỉa.
+
+= 3.6 | 喂 | Nghe điện thoại công việc | Hỏi ai gọi, xin đợi máy, nhận lời nhắn
+w 喂 | wéi | | a lô | 喂，你 好！ | A lô, xin chào!
+w 位 | wèi | vị | vị (lượng từ lịch sự cho người) | 您 是 哪 位？ | Xin hỏi ai đấy ạ?
+w 稍等 | shāo děng | sảo đẳng | đợi một lát (lịch sự) | 请 稍等。 | Xin đợi một lát.
+w 告诉 | gào su | cáo tố | nói cho biết | 请 告诉 他。 | Xin nói lại với anh ấy.
+w 留言 | liú yán | lưu ngôn | để lại lời nhắn | 您 要 留言 吗？ | Anh/chị muốn để lại lời nhắn không?
+w 回 | huí | hồi | về; gọi lại, trả lời | 我 给 您 回 电话。 | Tôi sẽ gọi lại cho anh/chị.
+w 方便 | fāng biàn | phương tiện | tiện, thuận tiện | 您 现在 方便 吗？ | Bây giờ anh/chị có tiện không?
+m 告诉 + ai + điều gì | Giống “nói cho anh ấy biết …”. Sau 告诉 là người nghe luôn, không cần thêm từ “cho”.
+e 请 告诉 我。 | Xin cho tôi biết.
+e 请 告诉 他 我 来 了。 | Nói với anh ấy là tôi đến rồi.
+e 我 告诉 你 他 的 号码。 | Tôi cho bạn biết số của anh ấy.
+d Chuông điện thoại reo, sếp Vương đang họp.
+阮明: 喂，您 好！请问 您 是 哪 位？ | A lô, xin chào! Cho hỏi ai đấy ạ?
+李总: 你 好，我 姓 李。王 经理 在 吗？ | Chào em, tôi họ Lý. Anh Vương có đó không?
+阮明: 请 稍等。对不起，他 在 开会。您 要 留言 吗？ | Anh đợi một lát ạ. Xin lỗi, anh ấy đang họp. Anh muốn để lại lời nhắn không ạ?
+李总: 请 告诉 他，我 下午 给 他 打电话。 | Nhắn anh ấy là chiều tôi gọi lại.
+阮明: 好的，我 告诉 他。您 的 电话 号码 是 多少？ | Vâng, em sẽ nhắn. Số điện thoại của anh là bao nhiêu ạ?
+李总: 他 有 我 的 号码。谢谢 你！ | Anh ấy có số tôi rồi. Cảm ơn em!
+q Ông Lý nhắn gì? | Chiều sẽ gọi lại | Mai tới công ty | Nhờ gửi email
+k 喂 | 口 + 畏 | Có miệng 口 bên trái: tiếng gọi. Chữ này gốc đọc wèi, khi nghe máy đọc lên giọng thành wéi.
+t 总 đặt sau họ là cách gọi lãnh đạo: 李总 là “sếp Lý”. Không rõ chức danh khách thì gọi 总 thường an toàn.
+
+= 3.7 | 觉 | Nêu ý kiến khi họp | Nói mình nghĩ gì, khen trước rồi góp ý
+w 觉得 | jué de | giác đắc | thấy, cho rằng | 我 觉得 很 好。 | Tôi thấy rất ổn.
+w 问题 | wèn tí | vấn đề | vấn đề, câu hỏi | 我 有 一 个 问题。 | Tôi có một câu hỏi.
+w 办法 | bàn fǎ | biện pháp | cách, giải pháp | 你 有 办法 吗？ | Bạn có cách nào không?
+w 但是 | dàn shì | đãn thị | nhưng | 我 想 去，但是 我 很 忙。 | Tôi muốn đi nhưng tôi rất bận.
+w 重要 | zhòng yào | trọng yếu | quan trọng | 这 个 会 很 重要。 | Cuộc họp này rất quan trọng.
+w 开始 | kāi shǐ | khai thủy | bắt đầu | 我们 开始 吧！ | Chúng ta bắt đầu thôi!
+w 怎么样 | zěn me yàng | | thế nào, ra sao | 你 觉得 怎么样？ | Bạn thấy thế nào?
+w 时间 | shí jiān | thời gian | thời gian | 我 没有 时间。 | Tôi không có thời gian.
+m 我觉得 + ý kiến | Mở đầu bằng 我觉得 là cách góp ý mềm mỏng nhất. Muốn góp ý, khen trước rồi thêm 但是.
+e 我 觉得 这 个 办法 很 好。 | Tôi thấy cách này rất hay.
+e 我 觉得 有 一 个 问题。 | Tôi thấy có một vấn đề.
+e 大家 觉得 怎么样？ | Mọi người thấy thế nào?
+d Họp phòng đầu tuần.
+王经理: 大家 好，我们 开始 吧。这 是 新 的 报告。 | Chào mọi người, ta bắt đầu nhé. Đây là báo cáo mới.
+王经理: 阮明，你 觉得 怎么样？ | Minh, em thấy thế nào?
+阮明: 我 觉得 很 好，但是 有 一 个 问题。 | Em thấy rất ổn, nhưng có một vấn đề.
+王经理: 什么 问题？请 说。 | Vấn đề gì? Em nói đi.
+阮明: 工作 很 多，但是 时间 不 多。 | Việc nhiều mà thời gian thì ít.
+林芳: 对，这 个 问题 很 重要。 | Đúng, vấn đề này quan trọng đấy.
+王经理: 好，我们 一起 想 办法。 | Được, chúng ta cùng nghĩ cách.
+q Minh nêu vấn đề gì? | Việc nhiều, thời gian ít | Báo cáo bị sai | Thiếu máy tính
+k 问 | 门 + 口 | Cái miệng 口 ở giữa cửa 门: đứng trước cửa mà hỏi.
+t Người Trung Quốc ngại phản đối thẳng trong họp. 我再想想 (để tôi nghĩ thêm) nhiều khi là “không”.
+
+= 3.8 | 完 | Báo cáo tiến độ | Nói việc nào xong, việc nào chưa
+w 已经 | yǐ jīng | dĩ kinh | đã | 他 已经 下班 了。 | Anh ấy tan làm rồi.
+w 完 | wán | hoàn | xong, hết | 我 写 完 了。 | Tôi viết xong rồi.
+w 没 | méi | một | chưa, không (việc đã qua) | 我 没 去。 | Tôi đã không đi.
+w 还 | hái | hoàn | vẫn, còn | 他 还 在 公司。 | Anh ấy vẫn ở công ty.
+w 合同 | hé tong | hợp đồng | hợp đồng | 合同 在 哪儿？ | Hợp đồng ở đâu?
+w 准备 | zhǔn bèi | chuẩn bị | chuẩn bị | 我 在 准备 合同。 | Tôi đang chuẩn bị hợp đồng.
+w 检查 | jiǎn chá | kiểm tra | kiểm tra | 请 检查 一下。 | Xin kiểm tra lại một chút.
+w 辛苦 | xīn kǔ | tân khổ | vất vả | 大家 辛苦 了！ | Mọi người vất vả rồi!
+m Đã làm: động từ + 了. Chưa làm: 没 + động từ | Đã dùng 没 thì bỏ 了. “Vẫn chưa” là 还没.
+e 我 写 完 了。 | Tôi viết xong rồi.
+e 我 没 写 完。 | Tôi chưa viết xong.
+e 他 还 没 来。 | Anh ấy vẫn chưa đến.
+d Cuối ngày, sếp Vương hỏi tiến độ.
+王经理: 报告 写 完 了 吗？ | Báo cáo viết xong chưa?
+阮明: 已经 写 完 了，昨天 给 您 发 了。 | Em viết xong rồi, hôm qua em gửi anh rồi ạ.
+王经理: 合同 呢？ | Còn hợp đồng?
+阮明: 合同 还 没 准备 好。 | Hợp đồng vẫn chưa chuẩn bị xong ạ.
+王经理: 什么时候 可以 准备 好？ | Khi nào thì xong?
+阮明: 今天 下午 四 点。我 再 检查 一下。 | Bốn giờ chiều nay ạ. Em kiểm tra lại chút nữa.
+王经理: 好，辛苦 了！ | Được, em vất vả rồi!
+q Việc nào chưa xong? | Hợp đồng | Báo cáo | Cả hai
+k 完 | 宀 + 元 | Mái nhà 宀 đã lợp ở trên: nhà làm xong. 宀 có trong 家 (nhà), 客 (khách), 室 (phòng).
+t 辛苦了 là lời ghi nhận công sức, nói với đồng nghiệp, tài xế, người giao hàng đều được. Đây là câu ghi điểm nhất ở công sở Trung Quốc.

@@ -1,0 +1,207 @@
+@ 5 | Làm việc với đối tác | Báo giá, đặt hàng, giao hàng, hợp đồng | Từ buổi giới thiệu công ty tới lúc ký hợp đồng với sếp Lý.
+
+= 5.1 | 产 | Giới thiệu công ty | Nói công ty làm gì, mình phụ trách gì
+w 介绍 | jiè shào | giới thiệu | giới thiệu | 我 来 介绍 一下。 | Để tôi giới thiệu một chút.
+w 产品 | chǎn pǐn | sản phẩm | sản phẩm | 这 是 我们 的 新 产品。 | Đây là sản phẩm mới của chúng tôi.
+w 生产 | shēng chǎn | sinh sản | sản xuất | 我们 生产 咖啡。 | Chúng tôi sản xuất cà phê.
+w 主要 | zhǔ yào | chủ yếu | chủ yếu, chính | 主要 客户 | khách hàng chính
+w 市场 | shì chǎng | thị trường | thị trường | 中国 市场 很 大。 | Thị trường Trung Quốc rất lớn.
+w 工厂 | gōng chǎng | công xưởng | nhà máy | 工厂 在 哪儿？ | Nhà máy ở đâu?
+w 员工 | yuán gōng | viên công | nhân viên, người lao động | 我们 有 三百 个 员工。 | Chúng tôi có 300 nhân viên.
+w 负责 | fù zé | phụ trách | phụ trách | 谁 负责 这 个 工作？ | Ai phụ trách việc này?
+m Để tôi …: 我来 + động từ | 来 ở đây không phải “đến” mà là tự nhận việc: 我来介绍 (để tôi giới thiệu), 我来做 (để tôi làm).
+e 我 来 介绍 一下 我们 公司。 | Để tôi giới thiệu công ty chúng tôi.
+e 我 来 付 钱。 | Để tôi trả tiền.
+e 我 来 帮 你。 | Để tôi giúp bạn.
+d Buổi gặp chính thức ở văn phòng sếp Lý.
+阮明: 李 总，我 来 介绍 一下 我们 公司。 | Anh Lý, để em giới thiệu công ty bên em.
+李总: 好，请。 | Được, mời em.
+阮明: 我们 主要 生产 咖啡，工厂 在 越南。 | Bên em chủ yếu sản xuất cà phê, nhà máy ở Việt Nam.
+李总: 你们 有 多少 员工？ | Bên em có bao nhiêu nhân viên?
+阮明: 三百 个 员工。我 负责 中国 市场。 | 300 nhân viên ạ. Em phụ trách thị trường Trung Quốc.
+李总: 很 好，我 想 看 一下 你们 的 产品。 | Tốt lắm, tôi muốn xem sản phẩm của bên em.
+q Minh phụ trách việc gì? | Thị trường Trung Quốc | Nhà máy ở Việt Nam | Tuyển nhân viên
+k 产 | 立 + 丿 | Trong 产品 (sản phẩm), 生产 (sản xuất). Hán Việt là “sản”, nên gặp từ mới có 产 cứ thử đọc “sản” là đoán được nghĩa.
+t Rất nhiều từ công việc có âm Hán Việt trùng với tiếng Việt: 市场 thị trường, 产品 sản phẩm, 介绍 giới thiệu. Đây là lợi thế lớn của người Việt.
+
+= 5.2 | 价 | Báo giá và mặc cả | Nói giá, đặt điều kiện giảm giá
+w 价格 | jià gé | giá cách | giá cả | 价格 是 多少？ | Giá là bao nhiêu?
+w 报价 | bào jià | báo giá | báo giá | 请 给 我 报价。 | Gửi báo giá cho tôi nhé.
+w 打折 | dǎ zhé | đả chiết | giảm giá | 可以 打折 吗？ | Giảm giá được không?
+w 高 | gāo | cao | cao | 价格 太 高 了。 | Giá cao quá.
+w 低 | dī | đê | thấp | 这 个 价格 很 低。 | Giá này rất thấp.
+w 最 | zuì | tối | nhất | 最 好 的 产品 | sản phẩm tốt nhất
+w 数量 | shù liàng | số lượng | số lượng | 数量 很 多。 | Số lượng rất nhiều.
+w 公斤 | gōng jīn | công cân | ki-lô-gam | 一 公斤 八十 块。 | 80 tệ một ki-lô.
+w 如果 | rú guǒ | như quả | nếu | 如果 你 有空 | nếu bạn rảnh
+w 就 | jiù | tựu | thì; ngay | 我 就 来。 | Tôi tới ngay đây.
+m Nếu … thì …: 如果…就… | 就 đứng sau chủ ngữ của vế thứ hai.
+e 如果 数量 多，就 可以 打折。 | Nếu số lượng nhiều thì có thể giảm giá.
+e 如果 太 贵，我 就 不 买。 | Nếu đắt quá thì tôi không mua.
+e 如果 你 有 事，就 告诉 我。 | Nếu bạn có việc thì báo tôi.
+d Hai bên bàn giá cà phê.
+李总: 你们 的 报价 是 多少？ | Báo giá của bên em là bao nhiêu?
+阮明: 一 公斤 八十 块。 | 80 tệ một ki-lô ạ.
+李总: 价格 太 高 了，可以 打折 吗？ | Giá cao quá, giảm được không?
+阮明: 如果 数量 多，就 可以 打折。 | Nếu số lượng nhiều thì giảm được ạ.
+李总: 我们 要 五百 公斤。 | Chúng tôi lấy 500 ki-lô.
+阮明: 五百 公斤，七十五 块，怎么样？ | 500 ki-lô thì 75 tệ, anh thấy sao?
+李总: 这 是 最 低 的 价格 吗？ | Đây là giá thấp nhất chưa?
+阮明: 对，最 低 了。 | Vâng, thấp nhất rồi ạ.
+q Giá sau khi giảm là bao nhiêu một ki-lô? | 75 tệ | 80 tệ | 50 tệ
+k 价 | 亻 + 介 | Người 亻 đứng giữa 介 hai bên mua bán: giá cả. Hán Việt cũng đọc “giá”.
+t Bẫy lớn: 打九折 là giảm 10% (còn chín phần), không phải giảm 90%. 打八折 là giảm 20%.
+
+= 5.3 | 品 | Hàng mẫu và chất lượng | So sánh hai sản phẩm
+w 样品 | yàng pǐn | dạng phẩm | hàng mẫu | 这 是 样品。 | Đây là hàng mẫu.
+w 质量 | zhì liàng | chất lượng | chất lượng | 质量 很 好。 | Chất lượng rất tốt.
+w 种 | zhǒng | chủng | loại | 两 种 咖啡 | hai loại cà phê
+w 比 | bǐ | tỉ | so với, hơn | 他 比 我 高。 | Anh ấy cao hơn tôi.
+w 更 | gèng | cánh | càng, … hơn nữa | 这 个 更 好。 | Cái này tốt hơn.
+w 一样 | yí yàng | nhất dạng | giống nhau, như nhau | 价格 一样。 | Giá như nhau.
+w 试 | shì | thí | thử | 您 试 一下。 | Anh/chị thử xem.
+w 满意 | mǎn yì | mãn ý | hài lòng | 客户 很 满意。 | Khách rất hài lòng.
+m So sánh: A 比 B + tính từ | “A đắt hơn B” là A 比 B 贵. Không thêm 很 vào trước tính từ. Muốn nói “hơn một chút” thì thêm 一点儿 ở sau.
+e 这 种 比 那 种 贵。 | Loại này đắt hơn loại kia.
+e 今天 比 昨天 忙。 | Hôm nay bận hơn hôm qua.
+e 这 个 比 那 个 便宜 一点儿。 | Cái này rẻ hơn cái kia một chút.
+d Minh pha hai loại cà phê mời sếp Lý.
+阮明: 李 总，这 是 样品，请 您 试 一下。 | Anh Lý, đây là hàng mẫu, mời anh thử.
+李总: 谢谢。这 两 种 一样 吗？ | Cảm ơn. Hai loại này giống nhau à?
+阮明: 不 一样。这 种 比 那 种 贵，但是 质量 更 好。 | Không giống ạ. Loại này đắt hơn loại kia nhưng chất lượng tốt hơn.
+李总: 我 觉得 这 种 更 好。 | Tôi thấy loại này ngon hơn.
+阮明: 您 满意 吗？ | Anh có hài lòng không ạ?
+李总: 很 满意！ | Rất hài lòng!
+q Loại sếp Lý thích thế nào? | Đắt hơn nhưng ngon hơn | Rẻ hơn | Hai loại như nhau
+k 品 | 口 + 口 + 口 | Ba cái miệng 口 cùng nếm thử: hàng hóa, phẩm chất. Có trong 产品, 样品.
+t Gửi hàng mẫu nên kèm giấy ghi tên sản phẩm, quy cách và người liên hệ bằng tiếng Trung.
+
+= 5.4 | 单 | Đặt hàng | Nhận đơn, kiểm tra tồn kho, xác nhận
+w 下单 | xià dān | hạ đơn | đặt hàng, lên đơn | 我 想 下单。 | Tôi muốn đặt hàng.
+w 订单 | dìng dān | đính đơn | đơn hàng | 我 给 您 发 订单。 | Tôi gửi anh/chị đơn hàng.
+w 箱 | xiāng | tương | thùng | 两百 箱 | hai trăm thùng
+w 库存 | kù cún | khố tồn | hàng tồn kho | 我们 没有 库存 了。 | Chúng tôi hết hàng tồn rồi.
+w 够 | gòu | cú | đủ | 时间 不 够。 | Không đủ thời gian.
+w 确认 | què rèn | xác nhận | xác nhận | 请 您 确认 一下。 | Mời anh/chị xác nhận.
+w 安排 | ān pái | an bài | sắp xếp | 我 来 安排。 | Để tôi sắp xếp.
+w 先 | xiān | tiên | trước (làm trước) | 我 先 走 了。 | Tôi về trước nhé.
+w 然后 | rán hòu | nhiên hậu | sau đó | 然后 呢？ | Rồi sao nữa?
+m Trước … rồi …: 先…然后… | Dùng để trình bày các bước, rất hợp khi báo cáo hoặc hướng dẫn.
+e 先 确认，然后 下单。 | Xác nhận trước, rồi đặt hàng.
+e 我 先 吃饭，然后 给 你 打电话。 | Tôi ăn cơm đã, rồi gọi cho bạn.
+e 我们 先 开会，然后 一起 吃 午饭。 | Mình họp trước rồi cùng ăn trưa.
+d Sếp Lý quyết định đặt hàng.
+李总: 我 想 下单，要 两百 箱。 | Tôi muốn đặt hàng, lấy 200 thùng.
+阮明: 好的！我 先 确认 一下 库存，然后 给 您 回复。 | Vâng! Em xác nhận tồn kho trước rồi trả lời anh.
+李总: 好，我 等 一会儿。 | Được, tôi đợi.
+阮明: 李 总，库存 够。我 给 您 发 订单，请 您 确认。 | Anh Lý, tồn kho đủ ạ. Em gửi đơn hàng, anh xác nhận giúp em.
+李总: 收到 了，没问题。 | Nhận được rồi, không vấn đề gì.
+阮明: 谢谢 您！我 马上 安排。 | Cảm ơn anh! Em sắp xếp ngay.
+q Minh làm gì trước khi gửi đơn hàng? | Kiểm tra tồn kho | Gọi cho nhà máy | Xin sếp Vương đồng ý
+k 单 | hình vẽ | Nghĩa là đơn, tờ kê. Có trong 菜单 (thực đơn), 买单 (tính tiền), 订单 (đơn hàng), 下单 (lên đơn).
+t Chốt đơn qua WeChat vẫn nên gửi file đơn hàng và chờ khách gõ 确认 rồi mới chạy hàng.
+
+= 5.5 | 货 | Giao hàng | Hẹn ngày giao, hỏi địa chỉ, nói ai trả phí
+w 货 | huò | hóa | hàng, hàng hóa | 货 到 了。 | Hàng tới rồi.
+w 发货 | fā huò | phát hóa | xuất hàng, gửi hàng | 什么时候 发货？ | Khi nào gửi hàng?
+w 仓库 | cāng kù | thương khố | nhà kho | 货 在 仓库 里。 | Hàng ở trong kho.
+w 下周 | xià zhōu | hạ chu | tuần sau | 下周 见！ | Tuần sau gặp!
+w 之前 | zhī qián | chi tiền | trước (một mốc) | 五 点 之前 | trước 5 giờ
+w 左右 | zuǒ yòu | tả hữu | khoảng, tầm | 三 天 左右 | khoảng ba ngày
+w 地址 | dì zhǐ | địa chỉ | địa chỉ | 请 发 地址 给 我。 | Gửi địa chỉ cho tôi nhé.
+w 运费 | yùn fèi | vận phí | phí vận chuyển | 谁 付 运费？ | Ai trả phí vận chuyển?
+w 问 | wèn | vấn | hỏi | 我 问 一下。 | Để tôi hỏi thử.
+m Mốc thời gian: 之前 và 左右 đặt ở sau | “Trước thứ Tư” là 星期三之前, “khoảng 5 giờ” là 五点左右. Tiếng Việt để trước, tiếng Trung để sau.
+e 星期五 之前 发货 | gửi hàng trước thứ Sáu
+e 下午 五 点 左右 | khoảng 5 giờ chiều
+e 请 在 明天 之前 回复。 | Vui lòng trả lời trước ngày mai.
+d Sếp Lý hỏi lịch giao.
+李总: 你们 什么时候 可以 发货？ | Khi nào bên em gửi hàng được?
+阮明: 下周 星期四 左右。 | Khoảng thứ Năm tuần sau ạ.
+李总: 能 不 能 在 星期四 之前 发货？ | Gửi trước thứ Năm được không?
+阮明: 我 先 问 一下 仓库。可以，星期二 发货。 | Em hỏi kho trước đã. Được ạ, thứ Ba gửi hàng.
+李总: 太 好 了！运费 是 多少？ | Tốt quá! Phí vận chuyển bao nhiêu?
+阮明: 运费 我们 付。请 告诉 我 您 的 地址。 | Phí vận chuyển bên em chịu. Anh cho em xin địa chỉ.
+李总: 好，我 发 微信 给 你。 | Được, tôi gửi WeChat cho em.
+q Hàng sẽ được gửi vào ngày nào? | Thứ Ba | Thứ Năm | Thứ Tư
+k 货 | 化 + 贝 | Bộ bối 贝 (vỏ sò, ngày xưa dùng làm tiền): hễ thấy 贝 là dính tới tiền của, như 贵 (đắt), 费 (phí).
+t Báo ngày giao nên nói 左右 khi chưa chắc, và nói 之前 khi đã cam kết. Khách Trung Quốc nhớ rất kỹ chữ 之前.
+
+= 5.6 | 签 | Hợp đồng và thanh toán | Nói đặt cọc bao nhiêu phần trăm, chuyển khoản, ký
+w 内容 | nèi róng | nội dung | nội dung | 请 看 一下 内容。 | Mời xem nội dung.
+w 改 | gǎi | cải | sửa | 这儿 要 改 一下。 | Chỗ này cần sửa một chút.
+w 签 | qiān | thiêm | ký | 请 在 这儿 签。 | Mời ký ở đây.
+w 付款 | fù kuǎn | phó khoản | thanh toán | 怎么 付款？ | Thanh toán thế nào?
+w 定金 | dìng jīn | định kim | tiền đặt cọc | 我们 先 付 定金。 | Chúng tôi đặt cọc trước.
+w 百分之 | bǎi fēn zhī | bách phân chi | phần trăm | 百分之 十 | 10%
+w 转账 | zhuǎn zhàng | chuyển trướng | chuyển khoản | 可以 转账 吗？ | Chuyển khoản được không?
+w 账号 | zhàng hào | trướng hiệu | số tài khoản | 这 是 公司 账号。 | Đây là số tài khoản công ty.
+w 以后 | yǐ hòu | dĩ hậu | sau khi; sau này | 下班 以后 | sau khi tan làm
+m Phần trăm đọc ngược: 百分之 + số | “30%” là 百分之三十, nghĩa đen “trong một trăm phần lấy ba mươi”.
+e 百分之 三十 | 30%
+e 百分之 百 | 100%
+e 发货 以后 付 百分之 七十。 | Sau khi gửi hàng thì trả 70%.
+d Hai bên ngồi lại với bản hợp đồng.
+阮明: 李 总，这 是 合同，请 您 看 一下 内容。 | Anh Lý, đây là hợp đồng, mời anh xem nội dung.
+李总: 好。付款 怎么 安排？ | Được. Thanh toán thế nào?
+阮明: 先 付 百分之 三十 的 定金，发货 以后 付 百分之 七十。 | Đặt cọc trước 30%, sau khi gửi hàng trả 70% ạ.
+李总: 可以 转账 吗？ | Chuyển khoản được không?
+阮明: 可以，这 是 我们 公司 的 账号。 | Được ạ, đây là số tài khoản công ty em.
+李总: 内容 没问题，不用 改。我 现在 签。 | Nội dung không vấn đề gì, không cần sửa. Tôi ký luôn.
+阮明: 谢谢 您！合作愉快！ | Cảm ơn anh! Hợp tác vui vẻ!
+q Đặt cọc bao nhiêu? | 30% | 70% | 100%
+k 合 | 人 + 一 + 口 | Cái nắp đậy khít lên miệng hộp: hợp lại. Có trong 合同 (hợp đồng), 合作 (hợp tác).
+t Hợp đồng với công ty Trung Quốc quan trọng nhất là con dấu 公章 (gōngzhāng). Có chữ ký mà chưa có dấu thì chưa chắc.
+
+= 5.7 | 错 | Khi hàng có sự cố | Xin lỗi, nhận lỗi và đưa cách giải quyết
+w 不好意思 | bù hǎo yì si | | ngại quá, xin lỗi | 不好意思，我 迟到 了。 | Ngại quá, tôi đến muộn.
+w 非常 | fēi cháng | phi thường | vô cùng, rất | 非常 对不起！ | Vô cùng xin lỗi!
+w 少 | shǎo | thiểu | ít; thiếu | 少 了 两 箱。 | Thiếu hai thùng.
+w 错 | cuò | thác | sai, nhầm | 我 写 错 了。 | Tôi viết sai rồi.
+w 换 | huàn | hoán | đổi | 可以 换 吗？ | Đổi được không?
+w 解决 | jiě jué | giải quyết | giải quyết | 我们 马上 解决。 | Chúng tôi giải quyết ngay.
+w 处理 | chǔ lǐ | xử lí | xử lý | 这 个 事 我 来 处理。 | Việc này để tôi xử lý.
+w 放心 | fàng xīn | phóng tâm | yên tâm | 请 您 放心。 | Anh/chị cứ yên tâm.
+w 一定 | yí dìng | nhất định | nhất định, chắc chắn | 我 一定 来。 | Tôi nhất định sẽ tới.
+m Làm ra kết quả gì: động từ + 错 / 完 / 好 / 到 | Chữ đứng sau cho biết kết quả: 发错了 (gửi nhầm), 写完了 (viết xong), 准备好了 (chuẩn bị xong), 收到了 (nhận được).
+e 我 打 错 电话 了。 | Tôi gọi nhầm số.
+e 文件 准备 好 了。 | Tài liệu chuẩn bị xong rồi.
+e 你们 发 错 货 了。 | Các bạn gửi nhầm hàng rồi.
+d Sếp Lý gọi, giọng không vui.
+李总: 阮明，你们 的 货 有 问题。 | Minh, hàng của bên em có vấn đề.
+阮明: 不好意思！什么 问题？ | Em xin lỗi! Vấn đề gì ạ?
+李总: 少 了 十 箱，还 有 五 箱 发 错 了。 | Thiếu mười thùng, lại còn năm thùng gửi nhầm.
+阮明: 非常 对不起！我 马上 检查。 | Vô cùng xin lỗi anh! Em kiểm tra ngay.
+李总: 你们 怎么 解决？ | Bên em giải quyết thế nào?
+阮明: 我们 明天 再 发 十 箱，发 错 的 可以 换。 | Mai bên em gửi thêm mười thùng, thùng gửi nhầm thì đổi ạ.
+李总: 好，麻烦 你们 了。 | Được, phiền bên em nhé.
+阮明: 请 您 放心，我们 一定 处理 好。 | Anh yên tâm, bên em nhất định xử lý ổn thỏa.
+q Hàng bị làm sao? | Thiếu mười thùng, nhầm năm thùng | Hỏng năm thùng | Tới muộn mười ngày
+k 错 | 钅 + 昔 | Bộ kim 钅 bên trái, giống 钱. Phân biệt: 错 là sai, 钱 là tiền.
+t Thứ tự nên theo: xin lỗi, nhận kiểm tra, đưa giải pháp kèm thời hạn. Đừng giải thích lý do trước khi xin lỗi.
+
+= 5.8 | 过 | Kể kinh nghiệm | Nói mình đã từng đi đâu, làm gì
+w 过 | guo | quá | từng, đã từng | 我 去 过 中国。 | Tôi từng đi Trung Quốc.
+w 次 | cì | thứ | lần | 去 过 一 次 | từng đi một lần
+w 以前 | yǐ qián | dĩ tiền | trước đây | 我 以前 是 会计。 | Trước đây tôi là kế toán.
+w 出差 | chū chāi | xuất sai | đi công tác | 他 出差 了。 | Anh ấy đi công tác rồi.
+w 经验 | jīng yàn | kinh nghiệm | kinh nghiệm | 她 很 有 经验。 | Cô ấy rất có kinh nghiệm.
+w 参观 | cān guān | tham quan | tham quan | 参观 工厂 | tham quan nhà máy
+w 北京 | Běi jīng | Bắc Kinh | Bắc Kinh | 北京 很 大。 | Bắc Kinh rất lớn.
+w 上海 | Shàng hǎi | Thượng Hải | Thượng Hải | 我 想 去 上海。 | Tôi muốn đi Thượng Hải.
+w 下个月 | xià ge yuè | | tháng sau | 我 下个月 出差。 | Tháng sau tôi đi công tác.
+m Đã từng: động từ + 过 | Phủ định là 没 + động từ + 过, vẫn giữ 过. Khác với 了: 去了 là đã đi (lần này), 去过 là từng đi (có trải nghiệm).
+e 我 吃 过 北京 菜。 | Tôi từng ăn món Bắc Kinh.
+e 我 没 去 过 上海。 | Tôi chưa từng đi Thượng Hải.
+e 你 来 过 越南 吗？ | Anh từng tới Việt Nam chưa?
+d Xong việc, sếp Lý trò chuyện thân mật hơn.
+李总: 你 以前 来 过 中国 吗？ | Trước đây em từng sang Trung Quốc chưa?
+阮明: 来 过 两 次，都 是 出差。 | Em sang hai lần rồi, đều là đi công tác.
+李总: 去 过 上海 吗？ | Đi Thượng Hải chưa?
+阮明: 没 去 过，我 去 过 北京 和 深圳。 | Em chưa, em đi Bắc Kinh và Thâm Quyến rồi.
+李总: 我们 上海 也 有 工厂，你 想 参观 吗？ | Bên tôi có nhà máy ở Thượng Hải nữa, em muốn tham quan không?
+阮明: 当然 想！我 下个月 去 上海 出差。 | Tất nhiên là muốn ạ! Tháng sau em đi công tác Thượng Hải.
+李总: 太 好 了，上海 见！ | Tuyệt quá, hẹn gặp ở Thượng Hải!
+q Minh từng tới đâu? | Bắc Kinh và Thâm Quyến | Thượng Hải | Chưa từng sang Trung Quốc
+k 过 | 寸 + 辶 | Bộ sước 辶 là bước đi: đi qua, từng trải. 辶 có trong 这, 还, 远, 近, 送.
+t Được mời tham quan nhà máy là dấu hiệu tốt. Mang theo quà nhỏ từ Việt Nam như cà phê hoặc hạt điều.

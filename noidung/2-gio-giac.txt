@@ -1,0 +1,200 @@
+@ 2 | Con số và lịch hẹn | Số, ngày, giờ, địa điểm | Hẹn được lịch họp, báo được là mình đến muộn.
+
+= 2.1 | 五 | Đếm số, cho số điện thoại | Đọc và nghe được số điện thoại
+w 三 | sān | tam | ba | 三 个 人 | ba người
+w 五 | wǔ | ngũ | năm | 五 个 人 | năm người
+w 六 | liù | lục | sáu | 六 个 人 | sáu người
+w 零 | líng | linh | số không
+w 电话 | diàn huà | điện thoại | điện thoại | 你 的 电话 | điện thoại của bạn
+w 号码 | hào mǎ | hiệu mã | số (điện thoại, phòng…) | 这 是 我 的 电话 号码。 | Đây là số điện thoại của tôi.
+w 多少 | duō shao | đa thiểu | bao nhiêu | 你 的 号码 是 多少？ | Số của bạn là bao nhiêu?
+m Số điện thoại đọc từng số một | Không gộp thành chục, thành trăm. Số 1 trong dãy số đọc là yāo để khỏi nghe nhầm với 7 (qī).
+e 零 九 八 七 | 0 9 8 7
+e 一{yāo} 三 八 | 1 3 8
+e 我 的 号码 是 零 九 一{yāo} 二。 | Số của tôi là 0912.
+d Phương muốn lưu số của Minh.
+林芳: 你 的 电话 号码 是 多少？ | Số điện thoại của bạn là bao nhiêu?
+阮明: 零 九 一{yāo} 二，三 四 五，六 七 八。 | 0912 345 678.
+林芳: 请 再 说 一遍。 | Bạn nói lại lần nữa đi.
+阮明: 零 九 一{yāo} 二，三 四 五，六 七 八。你 的 呢？ | 0912 345 678. Còn số của bạn?
+林芳: 一{yāo} 三 八，零 零 二 五，六 六 八 八。 | 138 0025 6688.
+阮明: 谢谢！ | Cảm ơn!
+q Số của Phương bắt đầu bằng gì? | 138 | 091 | 158
+k 五 | hình vẽ | Năm nét gạch được rút gọn lại. Khi viết: ngang trên, sổ, gập, rồi ngang dưới.
+t Số 6 và 8 được ưa chuộng (trôi chảy, phát tài), số 4 bị tránh vì đọc gần giống 死 (chết).
+
+= 2.2 | 几 | Hỏi số lượng | Nói công ty mình có bao nhiêu người, mấy phòng ban
+w 几 | jǐ | kỉ | mấy (số nhỏ, dưới mười) | 你们 几 个 人？ | Các bạn có mấy người?
+w 两 | liǎng | lưỡng | hai (đi với lượng từ) | 两 个 人 | hai người
+w 百 | bǎi | bách | trăm | 一百 个 人 | một trăm người
+w 有 | yǒu | hữu | có | 我 有 一 个 弟弟。 | Tôi có một em trai.
+w 没有 | méi yǒu | một hữu | không có | 我 没有 哥哥。 | Tôi không có anh trai.
+w 部门 | bù mén | bộ môn | phòng ban, bộ phận | 你 在 哪 个 部门？ | Bạn ở phòng ban nào?
+w 多 | duō | đa | nhiều | 今天 人 很 多。 | Hôm nay đông người.
+m Số + lượng từ + danh từ | Giống “ba người”, “hai cái bàn”. Chưa biết dùng lượng từ nào thì dùng 个. “Hai cái” là 两个, không nói 二个.
+e 三 个 部门 | ba phòng ban
+e 两 个 同事 | hai đồng nghiệp
+e 十二 个 人 | mười hai người
+m Phủ định của 有 là 没有 | Không bao giờ nói 不有.
+e 我 没有 名片。 | Tôi không có danh thiếp.
+e 你 有 名片 吗？ | Bạn có danh thiếp không?
+d Minh tìm hiểu công ty mới.
+阮明: 我们 公司 有 多少 人？ | Công ty mình có bao nhiêu người?
+陈兰: 有 一百 二十 个 人。 | Có 120 người.
+阮明: 有 几 个 部门？ | Có mấy phòng ban?
+陈兰: 六 个 部门。 | Sáu phòng ban.
+阮明: 你们 部门 有 几 个 人？ | Phòng bạn có mấy người?
+陈兰: 两 个 人，不 多。 | Hai người, không nhiều.
+q Phòng của Trần Lan có mấy người? | Hai người | Sáu người | Mười hai người
+k 有 | 又 + 月 | Dạng xưa vẽ bàn tay cầm miếng thịt: trong tay đang có đồ.
+t 几 dùng khi đoán là ít, 多少 dùng khi không đoán được hoặc đoán là nhiều.
+
+= 2.3 | 月 | Ngày tháng, thứ | Nói hôm nay ngày mấy, thứ mấy
+w 年 | nián | niên | năm | 今年 是 二零二六 年。 | Năm nay là năm 2026.
+w 月 | yuè | nguyệt | tháng | 三 个 月 | ba tháng
+w 号 | hào | hiệu | ngày (trong tháng), số | 今天 几 号？ | Hôm nay ngày mấy?
+w 星期 | xīng qī | tinh kì | tuần, thứ | 今天 星期 几？ | Hôm nay thứ mấy?
+w 昨天 | zuó tiān | tạc thiên | hôm qua | 昨天 星期三。 | Hôm qua thứ Tư.
+w 周末 | zhōu mò | chu mạt | cuối tuần | 我 周末 很 忙。 | Cuối tuần tôi rất bận.
+w 生日 | shēng rì | sinh nhật | sinh nhật | 今天 是 我 的 生日。 | Hôm nay là sinh nhật tôi.
+m Thứ trong tuần đếm từ thứ Hai | Thứ Hai là 星期一 (ngày số 1), thứ Ba là 星期二… thứ Bảy là 星期六, Chủ nhật là 星期天. Muốn ra số tiếng Trung thì lấy thứ tiếng Việt trừ một.
+e 星期一 | thứ Hai
+e 星期五 | thứ Sáu
+e 星期天 | Chủ nhật
+m Đơn vị lớn nói trước | Năm, rồi tháng, rồi ngày, ngược với tiếng Việt: ngày 24 tháng 12 là 十二月二十四号.
+e 五月 八号 | ngày 8 tháng 5
+e 十二月 二十四号 | ngày 24 tháng 12
+d Minh nhìn lịch trên bàn Phương.
+阮明: 今天 几 号？ | Hôm nay ngày mấy?
+林芳: 今天 十二月 二十四号。 | Hôm nay ngày 24 tháng 12.
+阮明: 星期 几？ | Thứ mấy?
+林芳: 星期四。 | Thứ Năm.
+阮明: 明天 是 你 的 生日 吗？ | Mai là sinh nhật bạn à?
+林芳: 不 是，我 的 生日 是 五月 八号。 | Không, sinh nhật mình là ngày 8 tháng 5.
+q Hôm nay thứ mấy? | Thứ Năm | Thứ Tư | Thứ Sáu
+k 月 | hình vẽ | Hình trăng khuyết. Một vòng trăng là một tháng.
+t Trong văn bản, ngày viết là 日 thay cho 号: 12月24日.
+
+= 2.4 | 点 | Mấy giờ rồi | Hỏi giờ và nói giờ họp
+w 现在 | xiàn zài | hiện tại | bây giờ | 我 现在 很 忙。 | Bây giờ tôi rất bận.
+w 点 | diǎn | điểm | giờ | 现在 八 点。 | Bây giờ là 8 giờ.
+w 分 | fēn | phân | phút | 九 点 十 分 | chín giờ mười phút
+w 半 | bàn | bán | rưỡi, nửa | 五 点 半 | năm giờ rưỡi
+w 上午 | shàng wǔ | thượng ngọ | buổi sáng (trước trưa) | 上午 十 点 | mười giờ sáng
+w 下午 | xià wǔ | hạ ngọ | buổi chiều | 下午 三 点 | ba giờ chiều
+w 对 | duì | đối | đúng | 对，今天 星期四。 | Đúng, hôm nay thứ Năm.
+w 开会 | kāi huì | khai hội | họp | 我们 下午 开会。 | Chiều chúng tôi họp.
+m Buổi nói trước, giờ nói sau | “Ba giờ chiều” là 下午三点, ngược với tiếng Việt. “Hai giờ” luôn là 两点, không nói 二点.
+e 上午 九 点 半 | chín rưỡi sáng
+e 下午 两 点 | hai giờ chiều
+e 现在 几 点？ | Bây giờ mấy giờ?
+d Minh lo trễ họp.
+阮明: 现在 几 点？ | Bây giờ mấy giờ?
+林芳: 九 点 十 分。 | Chín giờ mười.
+阮明: 我们 几 点 开会？ | Mấy giờ mình họp?
+林芳: 九 点 半 开会。 | Chín rưỡi họp.
+阮明: 下午 也 开会 吗？ | Chiều cũng họp à?
+林芳: 对，下午 两 点 也 开会。 | Đúng, hai giờ chiều cũng họp.
+阮明: 今天 很 忙！ | Hôm nay bận thật!
+q Buổi họp chiều lúc mấy giờ? | 2 giờ | 9 giờ rưỡi | 3 giờ
+k 点 | 占 + 灬 | Bốn chấm dưới 灬 là lửa. Hễ thấy 灬 thì chữ thường dính tới nóng, như 热 (nóng).
+t Giờ họp ghi trong lịch công ty thường dùng 24 giờ: 14:00.
+
+= 2.5 | 从 | Lịch làm việc hằng ngày | Kể mình làm từ mấy giờ tới mấy giờ
+w 每天 | měi tiān | mỗi thiên | mỗi ngày | 我 每天 学习 中文。 | Mỗi ngày tôi đều học tiếng Trung.
+w 从 | cóng | tòng | từ | 从 今天 到 明天 | từ hôm nay đến ngày mai
+w 到 | dào | đáo | đến | 从 八 点 到 五 点 | từ 8 giờ đến 5 giờ
+w 中午 | zhōng wǔ | trung ngọ | buổi trưa | 中午 我 回家。 | Trưa tôi về nhà.
+w 午饭 | wǔ fàn | ngọ phạn | bữa trưa | 一起 吃 午饭 吧！ | Cùng ăn trưa nhé!
+w 休息 | xiū xi | hưu tức | nghỉ | 我们 休息 吧。 | Mình nghỉ thôi.
+w 晚上 | wǎn shang | vãn thượng | buổi tối | 今天 晚上 我 加班。 | Tối nay tôi tăng ca.
+w 加班 | jiā bān | gia ban | tăng ca, làm thêm giờ | 他 今天 加班。 | Hôm nay anh ấy tăng ca.
+m Thời gian đứng trước động từ | Tiếng Việt: “Tôi đi làm lúc 8 giờ”. Tiếng Trung: 我八点上班, “tôi 8 giờ đi làm”. Ghi nhớ khung: ai, khi nào, ở đâu, làm gì.
+e 我 八 点 上班。 | Tôi đi làm lúc 8 giờ.
+e 她 每天 五 点 半 下班。 | Mỗi ngày cô ấy tan làm lúc 5 giờ rưỡi.
+e 我 中午 在 公司 休息。 | Buổi trưa tôi nghỉ ở công ty.
+d Trần Lan hỏi lịch của Minh.
+陈兰: 你 每天 几 点 上班？ | Mỗi ngày bạn đi làm lúc mấy giờ?
+阮明: 我 八 点 上班，下午 五 点 半 下班。 | Mình vào làm 8 giờ, 5 rưỡi chiều tan.
+陈兰: 中午 休息 吗？ | Trưa có nghỉ không?
+阮明: 从 十二 点 到 一 点 休息。 | Nghỉ từ 12 giờ đến 1 giờ.
+陈兰: 晚上 你 加班 吗？ | Tối bạn có tăng ca không?
+阮明: 今天 不 加班。 | Hôm nay thì không.
+q Minh nghỉ trưa bao lâu? | Một tiếng | Nửa tiếng | Hai tiếng
+k 休 | 亻 + 木 | Người 亻 dựa vào gốc cây 木: nghỉ ngơi. Chữ dễ nhớ nhất của bài.
+t 加班 là chuyện thường ở công ty Trung Quốc. Về đúng giờ thì chào mọi người một câu là đủ.
+
+= 2.6 | 见 | Hẹn lịch gặp | Hỏi người khác rảnh lúc nào và chốt giờ
+w 有空 | yǒu kòng | hữu không | rảnh | 你 明天 有空 吗？ | Mai bạn rảnh không?
+w 什么时候 | shén me shí hou | | khi nào, lúc nào | 你 什么时候 去？ | Khi nào bạn đi?
+w 可以 | kě yǐ | khả dĩ | có thể, được | 明天 可以 吗？ | Mai được không?
+w 事 | shì | sự | việc, chuyện | 我 今天 有 事。 | Hôm nay tôi có việc.
+w 后天 | hòu tiān | hậu thiên | ngày kia | 后天 是 星期六。 | Ngày kia là thứ Bảy.
+w 见面 | jiàn miàn | kiến diện | gặp mặt | 我们 什么时候 见面？ | Khi nào mình gặp nhau?
+w 行 | xíng | hành | được, ổn | 行，没问题！ | Được, không vấn đề gì!
+w 没问题 | méi wèn tí | một vấn đề | không vấn đề gì | 没问题！ | Không vấn đề gì!
+m Hỏi xin ý kiến bằng 可以吗 | Nói đề nghị trước, thêm 可以吗 ở cuối. Người kia đáp 可以, 行 hoặc 没问题.
+e 后天 上午 可以 吗？ | Sáng ngày kia được không?
+e 我 可以 去 吗？ | Tôi đi được không?
+e 九 点 见面，可以 吗？ | Chín giờ gặp, được không?
+d Sếp Vương muốn nói chuyện riêng với Minh.
+王经理: 你 明天 下午 有空 吗？ | Chiều mai em rảnh không?
+阮明: 对不起，明天 下午 我 有 事。 | Xin lỗi anh, chiều mai em có việc.
+王经理: 你 什么时候 有空？ | Khi nào em rảnh?
+阮明: 后天 上午 可以 吗？ | Sáng ngày kia được không ạ?
+王经理: 行。后天 上午 十 点 见。 | Được. 10 giờ sáng ngày kia gặp.
+阮明: 没问题！ | Vâng ạ!
+q Hai người hẹn lúc nào? | 10 giờ sáng ngày kia | Chiều mai | 10 giờ sáng mai
+k 时 | 日 + 寸 | Mặt trời 日 nhích từng tấc 寸: thời gian trôi.
+t Đừng chỉ nói 不行 rồi thôi. Từ chối giờ này thì đề nghị luôn giờ khác, như Minh vừa làm.
+
+= 2.7 | 里 | Phòng họp ở đâu | Hỏi và chỉ chỗ trong công ty
+w 哪儿 | nǎr | | ở đâu, đâu | 你 去 哪儿？ | Bạn đi đâu?
+w 这儿 | zhèr | | ở đây | 我 在 这儿。 | Tôi ở đây.
+w 那儿 | nàr | | ở kia, ở đó | 他 在 那儿。 | Anh ấy ở kia.
+w 会议室 | huì yì shì | hội nghị thất | phòng họp | 会议室 在 哪儿？ | Phòng họp ở đâu?
+w 洗手间 | xǐ shǒu jiān | tẩy thủ gian | nhà vệ sinh | 请问，洗手间 在 哪儿？ | Cho hỏi, nhà vệ sinh ở đâu?
+w 楼 | lóu | lâu | tầng, tòa nhà | 我 在 五 楼 上班。 | Tôi làm ở tầng 5.
+w 里 | lǐ | lí | trong | 办公室 里 没有 人。 | Trong văn phòng không có ai.
+w 前面 | qián miàn | tiền diện | phía trước | 洗手间 在 前面。 | Nhà vệ sinh ở phía trước.
+m Cái gì ở đâu: vật + 在 + chỗ | Từ chỉ vị trí đặt sau danh từ: “trong văn phòng” là 办公室里, “trước công ty” là 公司前面.
+e 会议室 在 三 楼。 | Phòng họp ở tầng 3.
+e 王 经理 在 办公室 里。 | Trưởng phòng Vương ở trong văn phòng.
+e 他 在 公司 前面。 | Anh ấy ở trước công ty.
+d Minh đi tìm phòng họp.
+阮明: 请问，会议室 在 哪儿？ | Cho hỏi, phòng họp ở đâu?
+林芳: 在 三 楼，办公室 前面。 | Ở tầng 3, trước văn phòng.
+阮明: 洗手间 呢？ | Còn nhà vệ sinh?
+林芳: 洗手间 也 在 那儿。 | Nhà vệ sinh cũng ở đó.
+阮明: 王 经理 在 办公室 里 吗？ | Trưởng phòng Vương có trong văn phòng không?
+林芳: 不 在，他 在 会议室 开会。 | Không, anh ấy đang họp ở phòng họp.
+q Trưởng phòng Vương đang ở đâu? | Phòng họp | Văn phòng | Nhà vệ sinh
+k 间 | 门 + 日 | Ánh mặt trời 日 lọt qua khe cửa 门: khoảng, gian phòng.
+t Tầng trệt ở Trung Quốc là 一楼 (tầng 1), tính như miền Bắc Việt Nam.
+
+= 2.8 | 等 | Xin lỗi vì đến muộn | Báo trễ, nói lý do và bao lâu nữa tới
+w 来 | lái | lai | đến, tới | 他 明天 来 公司。 | Mai anh ấy đến công ty.
+w 了 | le | | rồi, đã (việc đã xảy ra) | 他 来 了。 | Anh ấy đến rồi.
+w 迟到 | chí dào | trì đáo | đến muộn | 对不起，我 迟到 了。 | Xin lỗi, tôi đến muộn.
+w 堵车 | dǔ chē | đổ xa | tắc đường | 今天 堵车。 | Hôm nay tắc đường.
+w 因为 | yīn wèi | nhân vị | bởi vì | 因为 我 很 忙 | vì tôi rất bận
+w 所以 | suǒ yǐ | sở dĩ | cho nên | 所以 我 不 去。 | nên tôi không đi.
+w 等 | děng | đẳng | đợi | 请 等 我。 | Đợi tôi nhé.
+w 分钟 | fēn zhōng | phân chung | phút (độ dài) | 请 等 五 分钟。 | Xin đợi năm phút.
+w 马上 | mǎ shàng | mã thượng | ngay, lập tức | 我 马上 到！ | Tôi tới ngay!
+m Vì … nên … là 因为…所以… | Tiếng Trung hay nói đủ cả cặp. Nói nhanh có thể bỏ một vế.
+e 因为 堵车，所以 我 迟到 了。 | Vì tắc đường nên tôi đến muộn.
+e 因为 今天 很 累，所以 我 不 去。 | Vì hôm nay mệt nên tôi không đi.
+m Phân biệt 分 và 分钟 | 分 là điểm giờ (9 giờ 10 phút), 分钟 là khoảng thời gian (đợi 10 phút).
+e 九 点 十 分 | chín giờ mười phút
+e 等 十 分钟 | đợi mười phút
+d Chín giờ, Minh vẫn ở ngoài đường.
+王经理: 阮明，你 在 哪儿？ | Minh, em đang ở đâu?
+阮明: 对不起，王 经理，我 迟到 了。 | Xin lỗi anh Vương, em đến muộn.
+王经理: 怎么 了？ | Sao thế?
+阮明: 因为 堵车，所以 迟到 了。请 等 我 十 分钟。 | Vì tắc đường nên em trễ. Anh đợi em mười phút ạ.
+王经理: 没关系，我们 九 点 半 开会。 | Không sao, chín rưỡi mình mới họp.
+阮明: 谢谢 您！我 马上 到。 | Cảm ơn anh! Em tới ngay.
+q Vì sao Minh đến muộn? | Tắc đường | Dậy muộn | Quên giờ họp
+k 等 | 竹 + 寺 | Bộ trúc 竹 (tre) ở trên: ngày xưa sổ sách viết trên thẻ tre, xếp thứ tự rồi đợi đến lượt.
+t Báo trễ trước giờ hẹn, kèm số phút cụ thể. 马上 mà mười lăm phút sau mới tới thì mất điểm.

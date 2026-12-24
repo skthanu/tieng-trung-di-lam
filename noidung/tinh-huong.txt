@@ -1,0 +1,192 @@
+# x: mã | học xong chặng | tên | bối cảnh | vai của bạn; n: lời người kia | nghĩa; mỗi lượt có 3 lựa chọn:  + đúng / - chưa hợp, kèm nhận xét
+x sep | 1 | Gặp sếp ngày đầu | Phương đưa bạn vào phòng trưởng phòng Vương. | Nhân viên mới | 王经理 | nam
+n 你 好！请 喝 茶。你 叫 什么 名字？ | Chào em! Mời em uống trà. Em tên là gì?
++ 您 好！我 叫 阮明。 | Chào anh! Em tên là Nguyễn Minh. | Dùng 您 với sếp là đúng phép.
+- 我 是 越南 人。 | Em là người Việt Nam. | Sếp hỏi tên (名字), chưa hỏi quốc tịch.
+- 再见！ | Tạm biệt! | Đây là lời chào khi ra về.
+n 认识 你 很 高兴。你 会 说 中文 吗？ | Rất vui được quen em. Em biết nói tiếng Trung không?
++ 会 一点儿。请 说 慢 一点儿。 | Em biết một chút. Anh nói chậm giúp em ạ. | Vừa trả lời vừa xin nói chậm, rất khéo.
+- 我 很 好，谢谢！ | Em khỏe, cảm ơn anh! | Câu này trả lời cho 你好吗.
+- 我 在 公司 工作。 | Em làm việc ở công ty. | Sếp đang hỏi biết nói tiếng Trung không.
+n 这 是 我 的 名片。 | Đây là danh thiếp của tôi.
++ 谢谢 您！这 是 我 的 名片。 | Em cảm ơn anh! Đây là danh thiếp của em. | Nhận bằng hai tay rồi đưa lại danh thiếp của mình.
+- 这 是 什么？ | Cái gì đây? | Nghe hơi cộc. Nên cảm ơn trước.
+- 我 听不懂。 | Em nghe không hiểu. | Chỉ dùng khi thật sự không hiểu.
+n 那 是 陈兰，她 是 会计。 | Kia là Trần Lan, cô ấy là kế toán.
++ 陈兰，你 好！认识 你 很 高兴。 | Chào Trần Lan! Rất vui được quen bạn. | Chào đồng nghiệp ngang hàng thì dùng 你 là hợp.
+- 我 不 是 会计。 | Em không phải kế toán. | Sếp đang giới thiệu Trần Lan, không hỏi bạn.
+- 明天 见！ | Mai gặp! | Chưa tới lúc chào về.
+n 好，我们 去 办公室 吧！ | Được, mình qua văn phòng nhé!
++ 好的，谢谢 王 经理！ | Vâng, cảm ơn anh Vương! | Họ cộng chức danh là cách gọi chuẩn.
+- 不客气！ | Không có gì! | Dùng để đáp lời cảm ơn.
+- 你 走 吧。 | Anh đi đi. | Nghe như đuổi, rất dễ hiểu lầm.
+
+x hen | 2 | Chốt giờ họp | Phương nhắn tin hỏi lịch của bạn. | Đồng nghiệp | 林芳 | nữ
+n 你 明天 有空 吗？我们 开会 吧。 | Mai bạn rảnh không? Mình họp nhé.
++ 有空。几 点 开会？ | Rảnh. Mấy giờ họp? | Gọn và đúng ý.
+- 我 昨天 很 忙。 | Hôm qua mình rất bận. | Phương hỏi về ngày mai (明天).
+- 我 有 两 个 弟弟。 | Mình có hai em trai. | 有空 là rảnh, không phải “có”.
+n 上午 九 点，可以 吗？ | 9 giờ sáng được không?
++ 对不起，上午 我 有 事。下午 可以 吗？ | Xin lỗi, sáng mình có việc. Chiều được không? | Từ chối kèm đề nghị giờ khác, rất tốt.
+- 不行。 | Không được. | Đúng ngữ pháp nhưng cụt. Thêm lý do hoặc giờ khác.
+- 我 九 点 下班。 | 9 giờ mình tan làm. | Nhầm 上午 (sáng) với buổi tối.
+n 可以！下午 两 点 半，行 吗？ | Được! Hai rưỡi chiều nhé?
++ 行，没问题！在 哪儿 开会？ | Được, không vấn đề gì! Họp ở đâu? | Chốt giờ rồi hỏi tiếp địa điểm.
+- 二 点 半。 | Hai rưỡi. | “Hai giờ” luôn nói 两点, không nói 二点.
+- 两 个 人。 | Hai người. | Đang hỏi giờ, không hỏi số người.
+n 在 三 楼 的 会议室。 | Ở phòng họp tầng 3.
++ 好的，明天 下午 两 点 半 见！ | Được, hẹn 2 rưỡi chiều mai! | Nhắc lại giờ để khỏi nhầm.
+- 洗手间 在 哪儿？ | Nhà vệ sinh ở đâu? | Không liên quan lúc này.
+- 我 在 五 楼 上班。 | Mình làm ở tầng 5. | Phương chỉ cần bạn xác nhận.
+
+x goi | 3 | Nghe điện thoại hộ sếp | Khách gọi tới, sếp Vương đang họp. | Nhân viên | 李总 | nam2
+n 喂，你 好！请问 王 经理 在 吗？ | A lô, xin chào! Cho hỏi anh Vương có đó không?
++ 您 好！他 在 开会。请问 您 是 哪 位？ | Xin chào! Anh ấy đang họp. Cho hỏi ai đấy ạ? | 哪位 lịch sự hơn 谁 rất nhiều.
+- 你 是 谁？ | Mày là ai? | Hỏi qua điện thoại như vậy rất cộc.
+- 他 不 是 经理。 | Anh ấy không phải trưởng phòng. | Khách hỏi có ở đó không (在).
+n 我 姓 李。他 什么时候 有空？ | Tôi họ Lý. Khi nào anh ấy rảnh?
++ 他 下午 三 点 有空。您 要 留言 吗？ | 3 giờ chiều anh ấy rảnh. Anh muốn để lại lời nhắn không ạ? | Trả lời xong chủ động hỏi lời nhắn.
+- 我 有空。 | Em rảnh. | Khách hỏi sếp Vương, không hỏi bạn.
+- 我 想 请假。 | Em muốn xin nghỉ. | Câu này để nói với sếp mình.
+n 请 告诉 他，合同 有 一 个 问题。 | Nhắn anh ấy là hợp đồng có một vấn đề.
++ 好的，我 马上 告诉 他。 | Vâng, em nhắn anh ấy ngay ạ. | Xác nhận rõ ràng.
+- 没关系！ | Không sao! | Khách báo có vấn đề, nói “không sao” là sai chỗ.
+- 合同 在 哪儿？ | Hợp đồng ở đâu? | Khách chỉ nhờ nhắn lại.
+n 谢谢 你！我 给 你 发 邮件 吧。 | Cảm ơn em! Tôi gửi email cho em nhé.
++ 好的，我 看 一下，马上 给 您 回复。 | Vâng, em xem rồi trả lời anh ngay. | Hứa phản hồi, rất chuyên nghiệp.
+- 我 不 看 邮件。 | Em không xem email. | Mất khách như chơi.
+- 你 写 完 了 吗？ | Anh viết xong chưa? | Nghe như đang giục khách.
+
+x nghi | 3 | Xin nghỉ ốm | Sáng dậy bạn thấy mệt, gọi điện cho sếp Vương. | Nhân viên | 王经理 | nam
+n 喂，你 怎么 了？ | A lô, em sao thế?
++ 王 经理，我 身体 不 舒服，想 请假。 | Anh Vương, em không khỏe, em muốn xin nghỉ. | Đủ lý do và mục đích trong một câu.
+- 我 不 想 上班。 | Em không muốn đi làm. | Đúng ngữ pháp, nhưng đừng nói vậy với sếp.
+- 我 很 高兴。 | Em rất vui. | Không khớp với việc xin nghỉ.
+n 你 要 去 医院 吗？ | Em có phải đi bệnh viện không?
++ 要 去。我 上午 去 医院。 | Có ạ. Sáng nay em đi viện. | Lặp lại động từ để trả lời, rất tự nhiên.
+- 医院 很 大。 | Bệnh viện rất to. | Sếp hỏi bạn có đi hay không.
+- 我 不 会 去。 | Em sẽ không đi. | Nghe như cãi lời. Nếu không cần đi viện thì nói 不用去.
+n 你 想 休息 几 天？ | Em muốn nghỉ mấy ngày?
++ 今天 一 天，可以 吗？ | Một ngày hôm nay thôi, được không ạ? | Nêu số ngày rồi xin phép.
+- 我 每天 休息。 | Ngày nào em cũng nghỉ. | Nhầm 每天 (mỗi ngày) với số ngày xin nghỉ.
+- 两 点。 | Hai giờ. | 几天 hỏi số ngày, không hỏi giờ.
+n 可以。你 的 报告 呢？ | Được. Còn báo cáo của em?
++ 已经 写 完 了，我 发 给 您。 | Em viết xong rồi, em gửi anh ạ. | Bàn giao việc trước khi nghỉ.
+- 报告 是 什么 意思？ | Báo cáo nghĩa là gì? | Từ này quen thuộc rồi mà!
+- 我 没有 报告。 | Em không có báo cáo. | Dễ bị hiểu là bạn chưa làm gì.
+
+x khachsan | 4 | Nhận phòng khách sạn | Bạn vừa tới khách sạn ở Thâm Quyến. | Khách | 服务员 | nữ2
+n 您 好！请问 您 订 房间 了 吗？ | Xin chào! Anh/chị đặt phòng chưa ạ?
++ 订 了，我 姓 阮。 | Tôi đặt rồi, tôi họ Nguyễn. | Cho luôn họ để họ tra.
+- 我 要 点菜。 | Tôi muốn gọi món. | Đây là quầy lễ tân, chưa phải nhà hàng.
+- 房间 很 好。 | Phòng rất tốt. | Bạn chưa nhận phòng.
+n 请 给 我 看 一下 您 的 护照。 | Cho tôi xem hộ chiếu ạ.
++ 好的，这 是 我 的 护照。 | Vâng, hộ chiếu của tôi đây. | Chuẩn.
+- 这 是 我 的 名片。 | Đây là danh thiếp của tôi. | Lễ tân cần hộ chiếu (护照).
+- 我 没有 时间。 | Tôi không có thời gian. | Không khớp câu hỏi.
+n 您 住 几 个 晚上？ | Anh/chị ở mấy đêm?
++ 两 个 晚上。几 点 吃 早饭？ | Hai đêm. Mấy giờ ăn sáng? | Trả lời xong hỏi luôn điều mình cần.
+- 晚上 八 点。 | 8 giờ tối. | Họ hỏi mấy đêm (几个晚上), không hỏi giờ.
+- 二 个 晚上。 | Hai đêm. | Phải là 两个. 二 không đi với lượng từ.
+n 七 点 到 十 点。这 是 房卡。 | Từ 7 giờ đến 10 giờ. Đây là thẻ phòng.
++ 谢谢！密码 是 多少？ | Cảm ơn! Mật khẩu Wi-Fi là gì? | Câu ai đi công tác cũng cần.
+- 太 贵 了！ | Đắt quá! | Chưa ai nói tới tiền.
+- 我 不要 房卡。 | Tôi không lấy thẻ phòng. | Vậy thì mở cửa bằng gì?
+
+x quanan | 4 | Gọi món rồi tính tiền | Bạn vào một quán mì đông khách. | Khách | 服务员 | nữ2
+n 您 好，这 是 菜单。您 想 吃 什么？ | Chào anh/chị, thực đơn đây ạ. Anh/chị muốn ăn gì?
++ 来 一 碗 牛肉面，不要 太 辣。 | Cho một bát mì bò, đừng cay quá. | 来 là cách gọi món tự nhiên nhất.
+- 我 吃 菜单。 | Tôi ăn thực đơn. | 菜单 là thực đơn, 菜 mới là món ăn.
+- 我 不 喜欢 吃饭。 | Tôi không thích ăn cơm. | Vào quán mà nói vậy thì lạ lắm.
+n 好的。喝 什么？茶 还是 啤酒？ | Vâng. Uống gì ạ? Trà hay bia?
++ 茶，谢谢。 | Trà, cảm ơn. | Câu hỏi có 还是 thì chọn một thứ là đủ.
+- 是。 | Vâng. | Câu có 还是 không trả lời “vâng” được.
+- 干杯！ | Cạn ly! | Còn chưa có gì để cạn.
+n 还 要 什么？ | Còn gì nữa không ạ?
++ 不要 了，谢谢！ | Không ạ, cảm ơn! | Ngắn gọn, lịch sự.
+- 不客气！ | Không có gì! | Đây là câu đáp lời cảm ơn.
+- 你 要 什么？ | Em muốn gì? | Đảo vai mất rồi.
+n 一共 三十 八 块。您 怎么 付？ | Tổng cộng 38 tệ. Anh/chị trả thế nào ạ?
++ 我 扫码。可以 开 发票 吗？ | Tôi quét mã. Xuất hóa đơn được không? | Đi công tác nhớ lấy hóa đơn.
+- 太 好吃 了！ | Ngon quá! | Khen vui đấy, nhưng họ đang hỏi cách trả tiền.
+- 我 付 三 块。 | Tôi trả 3 tệ. | Còn thiếu 35 tệ nữa.
+
+x taxi | 4 | Ra sân bay | Bạn vừa lên một chiếc taxi. | Khách | 师傅 | nam2
+n 您 好，去 哪儿？ | Chào anh/chị, đi đâu ạ?
++ 师傅，我 去 机场。 | Bác tài, tôi ra sân bay. | Gọi 师傅 vừa lịch sự vừa gần gũi.
+- 我 在 这儿。 | Tôi ở đây. | Bác tài hỏi nơi đến.
+- 你 去 机场。 | Anh đi sân bay đi. | Nghe như ra lệnh, và sai chủ ngữ.
+n 几 点 的 飞机？ | Chuyến bay mấy giờ?
++ 五 点。到 机场 要 多长时间？ | Năm giờ. Tới sân bay mất bao lâu? | Hỏi để biết có kịp không.
+- 五 分钟。 | Năm phút. | 分钟 là khoảng thời gian, không phải giờ bay.
+- 飞机 很 快。 | Máy bay rất nhanh. | Đúng, nhưng không phải câu trả lời.
+n 现在 堵车，要 一 个 小时。 | Giờ đang tắc, mất một tiếng.
++ 麻烦 您 快 一点儿，谢谢！ | Phiền bác đi nhanh một chút, cảm ơn ạ! | Có 麻烦您 nên lời giục vẫn lịch sự.
+- 快！快！ | Nhanh! Nhanh! | Giục trống không như vậy dễ mất lòng.
+- 我 喜欢 堵车。 | Tôi thích tắc đường. | Chắc là không đâu.
+n 好的。到 了，一共 一百 二十 块。 | Vâng. Tới rồi, tổng cộng 120 tệ.
++ 我 扫码。谢谢 师傅，辛苦 了！ | Tôi quét mã. Cảm ơn bác, bác vất vả rồi! | 辛苦了 làm bác tài vui cả ngày.
+- 便宜 一点儿 吧！ | Bớt một chút đi! | Taxi tính theo đồng hồ, không trả giá.
+- 请 开门。 | Mở cửa giúp tôi. | Trả tiền trước đã.
+
+x giaca | 5 | Đàm phán giá | Sếp Lý muốn mua cà phê, đang chê đắt. | Người bán | 李总 | nam2
+n 你们 的 咖啡 很 好，但是 价格 太 高 了。 | Cà phê của em rất ngon, nhưng giá cao quá.
++ 价格 高，但是 质量 更 好。 | Giá cao nhưng chất lượng tốt hơn ạ. | Giữ giá bằng chất lượng trước đã.
+- 对，太 贵 了。 | Vâng, đắt quá. | Tự chê hàng mình thì khó bán.
+- 你 没有 钱 吗？ | Anh không có tiền à? | Cực kỳ mất lòng.
+n 可以 打折 吗？ | Giảm giá được không?
++ 如果 您 买 五百 箱，就 可以 打 九 折。 | Nếu anh mua 500 thùng thì giảm được 10%. | Đổi giảm giá lấy số lượng. 打九折 là giảm 10%.
+- 可以 打 一 折。 | Giảm còn 10% giá. | 打一折 nghĩa là chỉ còn một phần mười giá, lỗ nặng!
+- 不 可以。 | Không được. | Cụt quá, nên đưa điều kiện.
+n 五百 箱 太 多 了，三百 箱 呢？ | 500 thùng nhiều quá, 300 thì sao?
++ 三百 箱，打 九五 折，怎么样？ | 300 thùng thì giảm 5%, anh thấy sao? | Nhượng bộ từng chút một.
+- 三百 块。 | 300 tệ. | Khách nói 箱 (thùng), không phải 块 (tệ).
+- 太 少 了，我 不 卖。 | Ít quá, em không bán. | Đóng cửa cuộc đàm phán.
+n 行！什么时候 可以 发货？ | Được! Khi nào gửi hàng được?
++ 签 合同 以后，一 个 星期 左右 发货。 | Ký hợp đồng xong, khoảng một tuần thì gửi hàng. | Rõ điều kiện, rõ thời gian.
+- 昨天。 | Hôm qua. | Khách hỏi tương lai.
+- 我 不 知道。 | Em không biết. | Nên nói 我问一下 (để em hỏi lại).
+n 好，合作愉快！ | Được, hợp tác vui vẻ!
++ 谢谢 李 总！合作愉快！ | Cảm ơn sếp Lý! Hợp tác vui vẻ! | Chốt đơn thành công.
+- 再 来 一 杯！ | Thêm ly nữa! | Để dành cho bữa tối.
+- 没关系。 | Không sao. | Chỉ dùng khi người ta xin lỗi.
+
+x suco | 5 | Khách phàn nàn | Hàng giao thiếu, sếp Lý gọi tới. | Người bán | 李总 | nam2
+n 你们 的 货 少 了 十 箱！ | Hàng của bên em thiếu mười thùng!
++ 非常 对不起！我 马上 检查。 | Vô cùng xin lỗi anh! Em kiểm tra ngay. | Xin lỗi trước, hành động sau.
+- 没关系。 | Không sao. | Người có lỗi không được nói 没关系.
+- 不 是 我 的 问题。 | Không phải lỗi của em. | Đổ lỗi ngay câu đầu là mất khách.
+n 我 的 客户 在 等 货！ | Khách của tôi đang đợi hàng!
++ 请 您 放心，我们 今天 再 发 十 箱。 | Anh yên tâm, hôm nay bên em gửi thêm mười thùng. | Đưa giải pháp kèm thời hạn.
+- 请 等 一下。 | Xin đợi một chút. | Chưa đủ. Khách cần biết bao giờ có hàng.
+- 你 的 客户 是 谁？ | Khách của anh là ai? | Không giúp gì cho khách lúc này.
+n 运费 谁 付？ | Phí vận chuyển ai trả?
++ 当然 是 我们 付。 | Tất nhiên là bên em trả ạ. | Đáp dứt khoát lấy lại lòng tin.
+- 您 付。 | Anh trả. | Lỗi của mình mà bắt khách trả thì không ổn.
+- 运费 很 贵。 | Phí vận chuyển đắt lắm. | Khách không cần nghe than.
+n 好，到 了 以后 告诉 我。 | Được, hàng tới thì báo tôi.
++ 好的，我 给 您 发 微信。麻烦 您 了！ | Vâng, em nhắn WeChat cho anh. Phiền anh quá! | Kết thúc lịch sự, có hẹn báo lại.
+- 太 好 了！ | Tuyệt quá! | Vui không đúng lúc.
+- 你 告诉 我 吧。 | Anh báo em đi. | Đảo việc sang cho khách.
+
+x tet | 6 | Chúc Tết sếp và đồng nghiệp | Tiệc tất niên của công ty. | Nhân viên | 王经理 | nam
+n 阮明，新年 快乐！ | Minh, chúc mừng năm mới!
++ 新年 快乐！祝 您 身体 健康，万事如意！ | Chúc mừng năm mới! Chúc anh mạnh khỏe, vạn sự như ý! | Hai lời chúc bốn chữ là vừa đẹp.
+- 生日 快乐！ | Sinh nhật vui vẻ! | Hôm nay là năm mới.
+- 我 很 累。 | Em rất mệt. | Để dành câu này cho hôm khác.
+n 这 是 给 你 的 红包。 | Đây là lì xì cho em.
++ 谢谢 您！恭喜 发财！ | Em cảm ơn anh! Cung hỉ phát tài! | Nhận bằng hai tay, đừng mở ngay trước mặt.
+- 多少 钱？ | Bao nhiêu tiền? | Đừng bao giờ hỏi vậy.
+- 我 有 钱。 | Em có tiền. | Từ chối kiểu này làm sếp ngại.
+n 你 的 中文 越来越 好 了！ | Tiếng Trung của em ngày càng tốt đấy!
++ 哪里 哪里，谢谢 您 的 帮助！ | Đâu có đâu có, nhờ anh giúp cả ạ! | Khiêm tốn rồi chuyển công cho người khen.
+- 对，我 很 好。 | Vâng, em rất giỏi. | Hơi tự tin quá với văn hóa Trung Quốc.
+- 你 的 中文 也 很 好。 | Tiếng Trung của anh cũng tốt. | Sếp là người Trung Quốc mà!
+n 你 回家 过年 吗？ | Em về nhà ăn Tết à?
++ 对，明天 回家。这 是 越南 咖啡，送 给 您。 | Vâng, mai em về. Đây là cà phê Việt Nam, em tặng anh. | Quà quê nhà là món quà hợp nhất.
+- 不 回家，我 加班。 | Không về, em tăng ca. | Nghe như trách sếp.
+- 我 送 您 一 台 钟。 | Em tặng anh cái đồng hồ. | Tuyệt đối tránh: 送钟 nghe như “đưa tang”.
+n 太 好 了！一路平安！ | Tuyệt quá! Thượng lộ bình an!
++ 谢谢！明年 见！ | Cảm ơn anh! Sang năm gặp ạ! | Lời chào cuối năm dễ thương.
+- 我 迟到 了。 | Em đến muộn. | Không liên quan.
+- 请 扫码。 | Mời quét mã. | Đây không phải quầy thu ngân.

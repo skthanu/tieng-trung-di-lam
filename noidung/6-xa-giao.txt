@@ -1,0 +1,200 @@
+@ 6 | Xã giao và cuộc sống | Gia đình, sở thích, sức khỏe, lễ Tết | Từ đồng nghiệp thành bạn. Nói được chuyện ngoài công việc.
+
+= 6.1 | 家 | Gia đình | Kể nhà có mấy người, hỏi tuổi cho đúng
+w 家 | jiā | gia | nhà, gia đình | 我 家 在 越南。 | Nhà tôi ở Việt Nam.
+w 口 | kǒu | khẩu | người (lượng từ cho người trong nhà) | 四 口 人 | bốn người
+w 先生 | xiān sheng | tiên sinh | ông, chồng | 她 先生 是 工程师。 | Chồng cô ấy là kỹ sư.
+w 太太 | tài tai | thái thái | vợ, bà | 这 是 我 太太。 | Đây là vợ tôi.
+w 孩子 | hái zi | hài tử | con, trẻ con | 你 有 孩子 吗？ | Bạn có con chưa?
+w 儿子 | ér zi | nhi tử | con trai | 我 儿子 三 岁。 | Con trai tôi ba tuổi.
+w 女儿 | nǚ ér | nữ nhi | con gái | 他 有 两 个 女儿。 | Anh ấy có hai con gái.
+w 岁 | suì | tuế | tuổi | 她 五 岁 了。 | Bé năm tuổi rồi.
+w 结婚 | jié hūn | kết hôn | kết hôn | 你 结婚 了 吗？ | Bạn kết hôn chưa?
+m Hỏi tuổi | Với trẻ em hỏi 几岁, với người lớn hỏi 多大, với người già hỏi 多大年纪. Trả lời không cần 是: 我三十岁.
+e 你 女儿 几 岁 了？ | Con gái bạn mấy tuổi rồi?
+e 你 多大？ | Bạn bao nhiêu tuổi?
+e 我 三十 岁。 | Tôi ba mươi tuổi.
+d Giờ trưa, Phương và Minh khoe ảnh gia đình.
+林芳: 你 家 有 几 口 人？ | Nhà bạn có mấy người?
+阮明: 五 口 人：爸爸、妈妈、太太、女儿 和 我。 | Năm người: bố, mẹ, vợ, con gái và mình.
+林芳: 你 女儿 几 岁 了？ | Con gái bạn mấy tuổi rồi?
+阮明: 四 岁 了。你 结婚 了 吗？ | Bốn tuổi rồi. Bạn kết hôn chưa?
+林芳: 还 没 结婚。我 家 有 三 口 人。 | Mình chưa. Nhà mình có ba người.
+q Nhà Minh có mấy người? | Năm | Bốn | Ba
+k 家 | 宀 + 豕 | Dưới mái nhà 宀 có con lợn 豕: ngày xưa có nhà là có nuôi lợn.
+t Đồng nghiệp Trung Quốc hỏi chuyện gia đình, quê quán là bình thường, không phải tò mò. Hỏi lương thì có thể cười trừ cho qua.
+
+= 6.2 | 爱 | Sở thích | Nói mình thích gì, làm giỏi hay dở
+w 爱好 | ài hào | ái hiếu | sở thích | 你 有 什么 爱好？ | Bạn có sở thích gì?
+w 运动 | yùn dòng | vận động | thể thao; tập thể thao | 我 喜欢 运动。 | Tôi thích thể thao.
+w 踢足球 | tī + zú qiú | | đá bóng | 他们 在 踢足球。 | Họ đang đá bóng.
+w 跑步 | pǎo bù | bào bộ | chạy bộ | 我 早上 跑步。 | Buổi sáng tôi chạy bộ.
+w 电影 | diàn yǐng | điện ảnh | phim | 一起 看 电影 吧！ | Cùng xem phim nhé!
+w 音乐 | yīn yuè | âm nhạc | âm nhạc | 我 听 音乐。 | Tôi nghe nhạc.
+w 常常 | cháng cháng | thường thường | thường xuyên | 他 常常 加班。 | Anh ấy thường xuyên tăng ca.
+w 有时候 | yǒu shí hou | hữu thời hậu | đôi khi | 我 有时候 跑步。 | Đôi khi tôi chạy bộ.
+w 得 | de | đắc | (nối động từ với lời nhận xét) | 你 说 得 很 好！ | Bạn nói rất tốt!
+m Làm việc gì thế nào: động từ + 得 + nhận xét | “Nói rất hay” là 说得很好, “chạy rất nhanh” là 跑得很快. Chữ 得 này đọc nhẹ.
+e 她 说 得 很 快。 | Cô ấy nói rất nhanh.
+e 你 踢 得 怎么样？ | Bạn đá thế nào?
+e 我 做 得 不 太 好。 | Tôi làm không tốt lắm.
+d Chiều thứ Sáu, hai người bàn chuyện cuối tuần.
+林芳: 你 有 什么 爱好？ | Bạn có sở thích gì?
+阮明: 我 喜欢 运动，常常 踢足球。 | Mình thích thể thao, hay đá bóng.
+林芳: 你 踢 得 怎么样？ | Bạn đá thế nào?
+阮明: 踢 得 不 太 好。你 呢？ | Đá không giỏi lắm. Còn bạn?
+林芳: 我 喜欢 看 电影，有时候 听 音乐。 | Mình thích xem phim, đôi khi nghe nhạc.
+阮明: 周末 一起 看 电影 吧！ | Cuối tuần cùng đi xem phim nhé!
+q Minh đá bóng thế nào? | Không giỏi lắm | Rất giỏi | Chưa đá bao giờ
+k 爱 | 爫 + 冖 + 友 | Bàn tay 爫 che chở cho người bạn 友: yêu quý.
+t Rủ chơi thể thao cùng là cách thân nhanh nhất. Ở Trung Quốc cầu lông 羽毛球 (yǔmáoqiú) phổ biến hơn bóng đá.
+
+= 6.3 | 天 | Thời tiết | Mở đầu câu chuyện bằng thời tiết
+w 天气 | tiān qì | thiên khí | thời tiết | 今天 天气 很 好。 | Hôm nay thời tiết đẹp.
+w 冷 | lěng | lãnh | lạnh | 今天 很 冷。 | Hôm nay rất lạnh.
+w 热 | rè | nhiệt | nóng | 太 热 了！ | Nóng quá!
+w 下雨 | xià yǔ | hạ vũ | mưa | 下雨 了。 | Mưa rồi.
+w 雨伞 | yǔ sǎn | vũ tản | ô, dù | 我 没有 雨伞。 | Tôi không có ô.
+w 带 | dài | đới | mang theo | 带 雨伞 吧。 | Mang ô đi.
+w 穿 | chuān | xuyên | mặc | 你 穿 什么？ | Bạn mặc gì?
+w 真 | zhēn | chân | thật là | 真 冷！ | Lạnh thật!
+w 度 | dù | độ | độ | 今天 五 度。 | Hôm nay 5 độ.
+m Đoán việc sắp tới: 会 = sẽ | 会 ngoài nghĩa “biết” còn là “sẽ”, dùng để dự đoán.
+e 明天 会 下雨。 | Mai sẽ mưa.
+e 他 会 来 吗？ | Anh ấy sẽ đến chứ?
+e 今天 不 会 很 冷。 | Hôm nay sẽ không lạnh lắm.
+d Minh sắp bay lên Thượng Hải, gọi hỏi Phương.
+阮明: 上海 天气 怎么样？ | Thời tiết Thượng Hải thế nào?
+林芳: 很 冷，今天 五 度。 | Lạnh lắm, hôm nay 5 độ.
+阮明: 真 冷！明天 会 下雨 吗？ | Lạnh thật! Mai có mưa không?
+林芳: 会 下雨，你 要 带 雨伞。 | Sẽ mưa, bạn phải mang ô nhé.
+阮明: 越南 比 上海 热，我 没有 冷 天 的 衣服。 | Việt Nam nóng hơn Thượng Hải, mình không có đồ mùa lạnh.
+林芳: 那 多 买 一 件 吧！ | Vậy mua thêm một cái đi!
+q Phương dặn Minh mang gì? | Ô | Áo khoác | Hộ chiếu
+k 雨 | hình vẽ | Hình đám mây với bốn giọt nước rơi. Làm bộ trong 雪 (tuyết), 零 (số không).
+t Người Trung Quốc rất hay khuyên 多喝热水 (uống nhiều nước nóng) khi trời lạnh hoặc khi bạn ốm. Đó là quan tâm.
+
+= 6.4 | 药 | Bị ốm, mua thuốc | Tả triệu chứng, hiểu lời dặn uống thuốc
+w 感冒 | gǎn mào | cảm mạo | cảm, cảm cúm | 我 感冒 了。 | Tôi bị cảm rồi.
+w 头疼 | tóu téng | đầu đông | đau đầu | 我 头疼。 | Tôi đau đầu.
+w 发烧 | fā shāo | phát thiêu | sốt | 他 发烧 了。 | Anh ấy sốt rồi.
+w 咳嗽 | ké sou | khái thấu | ho | 你 咳嗽 吗？ | Bạn có ho không?
+w 有点儿 | yǒu diǎnr | hữu điểm | hơi (ý không thích) | 我 有点儿 累。 | Tôi hơi mệt.
+w 药 | yào | dược | thuốc | 吃 药 | uống thuốc
+w 药店 | yào diàn | dược điếm | nhà thuốc | 药店 在 哪儿？ | Nhà thuốc ở đâu?
+w 医生 | yī shēng | y sinh | bác sĩ | 去 看 医生 吧。 | Đi khám bác sĩ đi.
+w 饭后 | fàn hòu | phạn hậu | sau ăn | 饭后 吃 药。 | Uống thuốc sau khi ăn.
+m “Hơi” và “một chút”: 有点儿 đứng trước, 一点儿 đứng sau | 有点儿贵 là “hơi đắt” (chê). 便宜一点儿 là “rẻ hơn một chút” (xin).
+e 今天 有点儿 冷。 | Hôm nay hơi lạnh.
+e 我 有点儿 不 舒服。 | Tôi hơi khó chịu trong người.
+e 请 说 慢 一点儿。 | Xin nói chậm một chút.
+d Minh bị cảm ở Thượng Hải, ghé nhà thuốc.
+店员: 您 好，您 哪儿 不 舒服？ | Chào anh, anh khó chịu ở đâu ạ?
+阮明: 我 头疼，有点儿 发烧。 | Tôi đau đầu, hơi sốt.
+店员: 您 可能 感冒 了。这 个 药 一 天 吃 三 次，饭后 吃。 | Có lẽ anh bị cảm rồi. Thuốc này ngày uống ba lần, sau khi ăn.
+阮明: 如果 明天 还 发烧 呢？ | Nếu mai vẫn sốt thì sao?
+店员: 就 去 看 医生。多 喝 水，多 休息。 | Thì đi khám bác sĩ. Anh uống nhiều nước, nghỉ nhiều vào nhé.
+阮明: 好的，谢谢 您！ | Vâng, cảm ơn chị!
+q Thuốc uống thế nào? | Ngày ba lần, sau ăn | Ngày hai lần, trước ăn | Chỉ uống khi sốt
+k 药 | 艹 + 约 | Bộ thảo 艹 ở trên: thuốc ngày xưa làm từ cây cỏ.
+t Tiếng Trung nói 吃药 (ăn thuốc) chứ không nói uống thuốc.
+
+= 6.5 | 约 | Rủ đi chơi, từ chối khéo | Nhận lời, hoặc từ chối mà không mất lòng
+w 约 | yuē | ước | hẹn | 我 约 了 朋友。 | Tôi hẹn bạn rồi.
+w 聚餐 | jù cān | tụ xan | liên hoan, ăn chung | 我们 部门 聚餐。 | Phòng mình liên hoan.
+w 参加 | cān jiā | tham gia | tham gia | 你 参加 吗？ | Bạn có tham gia không?
+w 可惜 | kě xī | khả tích | tiếc là | 可惜 我 没有 时间。 | Tiếc là tôi không có thời gian.
+w 唱歌 | chàng gē | xướng ca | hát | 我们 去 唱歌 吧。 | Mình đi hát đi.
+w 有意思 | yǒu yì si | hữu ý tứ | thú vị, hay | 这 个 电影 很 有意思。 | Phim này rất hay.
+w 请客 | qǐng kè | thỉnh khách | khao, mời (trả tiền) | 今天 我 请客！ | Hôm nay tôi mời!
+w 下次 | xià cì | hạ thứ | lần sau | 下次 我 请 你。 | Lần sau tôi mời bạn.
+w 虽然 | suī rán | tuy nhiên | tuy, mặc dù | 虽然 很 贵 | tuy rất đắt
+m Tuy … nhưng …: 虽然…但是… | Tiếng Trung dùng đủ cả cặp, giống 因为…所以….
+e 虽然 很 累，但是 很 高兴。 | Tuy mệt nhưng rất vui.
+e 虽然 贵，但是 质量 好。 | Tuy đắt nhưng chất lượng tốt.
+e 虽然 我 说 得 慢，但是 我 能 说。 | Tuy tôi nói chậm nhưng tôi nói được.
+d Phương rủ Minh đi liên hoan.
+林芳: 星期五 晚上 部门 聚餐，你 参加 吗？ | Tối thứ Sáu phòng liên hoan, bạn tham gia không?
+阮明: 谢谢 你！可惜 我 星期五 要 加班。 | Cảm ơn bạn! Tiếc là thứ Sáu mình phải tăng ca.
+林芳: 星期六 呢？我们 去 唱歌。 | Còn thứ Bảy? Bọn mình đi hát.
+阮明: 虽然 我 唱 得 不 好，但是 我 想 参加！ | Tuy mình hát không hay nhưng mình muốn tham gia!
+林芳: 太 好 了，一定 很 有意思！我 请客。 | Tuyệt quá, chắc chắn sẽ vui! Mình mời.
+阮明: 下次 我 请 你！ | Lần sau mình mời bạn!
+q Minh sẽ đi hôm nào? | Thứ Bảy | Thứ Sáu | Không đi được
+k 约 | 纟 + 勺 | Bộ mịch 纟 (sợi tơ) buộc lại: hẹn ước là buộc nhau bằng lời.
+t Từ chối đủ ba bước: cảm ơn, nêu lý do, hẹn dịp khác 改天吧 (gǎitiān ba, để hôm khác nhé).
+
+= 6.6 | 福 | Chúc mừng, chúc Tết | Chúc sinh nhật, chúc Tết sếp và khách hàng
+w 快乐 | kuài lè | khoái lạc | vui vẻ | 生日 快乐！ | Sinh nhật vui vẻ!
+w 新年 | xīn nián | tân niên | năm mới | 新年 快乐！ | Chúc mừng năm mới!
+w 恭喜 | gōng xǐ | cung hỉ | chúc mừng | 恭喜 你！ | Chúc mừng bạn!
+w 发财 | fā cái | phát tài | phát tài | 恭喜 发财！ | Cung hỉ phát tài!
+w 健康 | jiàn kāng | kiện khang | mạnh khỏe | 祝 您 身体 健康！ | Chúc anh/chị mạnh khỏe!
+w 万事如意 | wàn shì + rú yì | vạn sự như ý | vạn sự như ý | 祝 大家 万事如意！ | Chúc mọi người vạn sự như ý!
+w 红包 | hóng bāo | hồng bao | lì xì, phong bao đỏ | 这 是 红包。 | Đây là lì xì.
+w 礼物 | lǐ wù | lễ vật | quà | 这 是 我 的 礼物。 | Đây là quà của tôi.
+w 送 | sòng | tống | tặng; tiễn | 我 送 你 一 个 礼物。 | Tôi tặng bạn một món quà.
+w 过年 | guò nián | quá niên | ăn Tết | 你 回家 过年 吗？ | Bạn có về nhà ăn Tết không?
+m Chúc ai điều gì: 祝 + người + lời chúc | Có thể nối nhiều lời chúc bốn chữ liền nhau. Người nhận đáp 谢谢，也祝你….
+e 祝 您 新年 快乐！ | Chúc anh/chị năm mới vui vẻ!
+e 祝 你 工作 顺利！ | Chúc bạn công việc thuận lợi!
+e 祝 我们 合作愉快！ | Chúc chúng ta hợp tác vui vẻ!
+d Ngày làm việc cuối cùng trước Tết.
+阮明: 王 经理，新年 快乐！祝 您 身体 健康，万事如意！ | Anh Vương, chúc mừng năm mới! Chúc anh mạnh khỏe, vạn sự như ý!
+王经理: 新年 快乐！这 是 给 你 的 红包。 | Năm mới vui vẻ! Đây là lì xì cho em.
+阮明: 谢谢 您！这 是 越南 咖啡，送 给 您。 | Em cảm ơn anh! Đây là cà phê Việt Nam, em tặng anh.
+王经理: 太 好 了，谢谢！你 回家 过年 吗？ | Tuyệt quá, cảm ơn em! Em về nhà ăn Tết à?
+阮明: 对，明天 回家。恭喜 发财！ | Vâng, mai em về. Cung hỉ phát tài!
+q Minh tặng sếp Vương món gì? | Cà phê Việt Nam | Lì xì | Trà
+k 福 | 礻 + 一口田 | Bộ thị 礻 (cầu cúng), bên phải là 一口田: một miệng ăn có một thửa ruộng, thế là phúc.
+t Đừng tặng đồng hồ (送钟 nghe như “đưa tang”), ô (伞 gần âm “tan”), và tránh số 4. Quà nên đi theo cặp.
+
+= 6.7 | 起 | Kể một ngày của mình | Nói liền mạch được sáu, bảy câu
+w 起床 | qǐ chuáng | khởi sàng | ngủ dậy | 我 六 点 起床。 | Tôi dậy lúc 6 giờ.
+w 洗澡 | xǐ zǎo | tẩy táo | tắm | 他 在 洗澡。 | Anh ấy đang tắm.
+w 睡觉 | shuì jiào | thụy giác | ngủ | 我 想 睡觉。 | Tôi muốn ngủ.
+w 晚饭 | wǎn fàn | vãn phạn | bữa tối | 晚饭 吃 什么？ | Bữa tối ăn gì?
+w 骑 | qí | kị | cưỡi, đi (xe máy, xe đạp) | 我 骑 车 上班。 | Tôi đi xe máy đi làm.
+w 摩托车 | mó tuō chē | ma thác xa | xe máy | 越南 有 很 多 摩托车。 | Việt Nam có rất nhiều xe máy.
+w 聊天 | liáo tiān | liêu thiên | tán gẫu, trò chuyện | 我们 常常 聊天。 | Chúng tôi hay trò chuyện.
+w 一边 | yì biān | nhất biên | vừa … (vừa …) | 一边 吃 一边 说 | vừa ăn vừa nói
+w 差不多 | chà bu duō | sai bất đa | gần như, khoảng chừng | 差不多 十 点 | khoảng mười giờ
+m Vừa … vừa …: 一边…一边… | Đặt trước hai động từ làm cùng lúc.
+e 我 一边 喝 咖啡 一边 工作。 | Tôi vừa uống cà phê vừa làm việc.
+e 他 一边 走 一边 打电话。 | Anh ấy vừa đi vừa gọi điện.
+e 不要 一边 吃 一边 看 手机。 | Đừng vừa ăn vừa xem điện thoại.
+d Minh viết bài kể một ngày để nộp cho lớp tiếng Trung.
+阮明: 我 每天 六 点 半 起床。 | Mỗi ngày tôi dậy lúc 6 rưỡi.
+阮明: 我 骑 摩托车 去 公司，八 点 开始 上班。 | Tôi đi xe máy tới công ty, 8 giờ bắt đầu làm.
+阮明: 上午 我 给 客户 打电话、写 邮件。 | Buổi sáng tôi gọi điện cho khách, viết email.
+阮明: 中午 我 和 同事 一边 吃 午饭 一边 聊天。 | Buổi trưa tôi với đồng nghiệp vừa ăn trưa vừa trò chuyện.
+阮明: 下午 五 点 半 下班，有时候 加班。 | 5 rưỡi chiều tan làm, đôi khi tăng ca.
+阮明: 晚上 我 学习 中文，差不多 十一 点 睡觉。 | Buổi tối tôi học tiếng Trung, khoảng 11 giờ đi ngủ.
+q Minh đi làm bằng gì? | Xe máy | Taxi | Tàu điện
+k 起 | 走 + 己 | Bộ tẩu 走 (đi) đỡ chữ 己 (mình): tự mình đứng dậy.
+t Thử thay giờ và việc của chính bạn vào bài này rồi đọc to mỗi ngày. Đây là bài tự giới thiệu tốt nhất.
+
+= 6.8 | 联 | Chia tay, giữ liên lạc | Cảm ơn, tạm biệt và hẹn hợp tác tiếp
+w 联系 | lián xì | liên hệ | liên lạc | 我们 常 联系！ | Giữ liên lạc nhé!
+w 帮助 | bāng zhù | bang trợ | giúp đỡ | 谢谢 你 的 帮助。 | Cảm ơn sự giúp đỡ của bạn.
+w 感谢 | gǎn xiè | cảm tạ | cảm ơn (trang trọng) | 非常 感谢！ | Vô cùng cảm ơn!
+w 希望 | xī wàng | hi vọng | hy vọng | 希望 再 见面。 | Hy vọng lại được gặp.
+w 机会 | jī huì | cơ hội | cơ hội | 有 机会 来 越南 吧！ | Có dịp thì sang Việt Nam nhé!
+w 进步 | jìn bù | tiến bộ | tiến bộ | 你 进步 很 快！ | Bạn tiến bộ rất nhanh!
+w 越来越 | yuè lái yuè | việt lai việt | càng ngày càng | 越来越 好 | càng ngày càng tốt
+w 一路平安 | yí lù + píng ān | nhất lộ bình an | thượng lộ bình an | 祝 你 一路平安！ | Chúc bạn thượng lộ bình an!
+w 哪里 | nǎ lǐ | | đâu có (đáp lời khen) | 哪里 哪里！ | Đâu có đâu có!
+m Càng ngày càng …: 越来越 + tính từ | Không thêm 很. Cuối câu thường có 了 để chỉ sự thay đổi.
+e 天气 越来越 冷 了。 | Trời càng ngày càng lạnh.
+e 你 的 中文 越来越 好 了。 | Tiếng Trung của bạn càng ngày càng tốt.
+e 我们 的 客户 越来越 多。 | Khách hàng của chúng tôi ngày càng nhiều.
+d Ở sân bay, mọi người tiễn Minh về nước.
+林芳: 阮明，你 的 中文 越来越 好 了！ | Minh, tiếng Trung của bạn ngày càng tốt đấy!
+阮明: 哪里 哪里！谢谢 你 的 帮助。 | Đâu có đâu có! Cảm ơn bạn đã giúp mình.
+王经理: 感谢 你 的 工作，希望 有 机会 再 一起 出差。 | Cảm ơn em đã làm việc vất vả, hy vọng có dịp lại đi công tác cùng nhau.
+阮明: 一定！有 机会 来 越南，我 请客！ | Nhất định rồi ạ! Có dịp mọi người sang Việt Nam, em mời!
+林芳: 好，常 联系！ | Được, giữ liên lạc nhé!
+王经理: 一路平安！ | Thượng lộ bình an!
+q Minh hứa điều gì? | Mời mọi người khi sang Việt Nam | Quay lại vào tháng sau | Gửi cà phê cho mọi người
+k 越 | 走 + 戉 | Cũng là chữ Việt trong 越南 (Việt Nam). 越来越 là “càng ngày càng”: đi vượt lên mãi.
+t Đi hết chặng này bạn có hơn 430 từ, gồm khoảng 8 phần 10 từ của HSK 1, 6 phần 10 từ của HSK 2 và nhiều từ công việc mà HSK không dạy. Muốn thi HSK 1, học thêm nhóm “Bổ sung cho đủ HSK 1” trong Sổ tay.

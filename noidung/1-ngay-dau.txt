@@ -1,0 +1,194 @@
+@ 1 | Ngày đầu đi làm | Chào hỏi, giới thiệu, xin nói lại | Minh vào làm ở một công ty cà phê có đồng nghiệp và sếp người Trung Quốc.
+
+= 1.1 | 您 | Chào hỏi ở công ty | Chào đồng nghiệp, chào sếp và hỏi thăm một câu
+w 您 | nín | | ông, bà, anh, chị (lịch sự) | 您 好！ | Chào anh/chị ạ!
+w 早上 | zǎo shang | tảo thượng | buổi sáng | 早上 好！ | Chào buổi sáng!
+w 你们 | nǐ men | | các bạn | 你们 好！ | Chào các bạn!
+w 大家 | dà jiā | đại gia | mọi người | 大家 好！ | Chào mọi người!
+w 吗 | ma | | … không? (đặt cuối câu hỏi) | 你 忙 吗？ | Bạn có bận không?
+w 也 | yě | dã | cũng | 我 也 很 忙。 | Tôi cũng rất bận.
+w 呢 | ne | | còn … thì sao? | 我 很 好，你 呢？ | Tôi khỏe, còn bạn?
+w 累 | lèi | lụy | mệt | 我 不 累。 | Tôi không mệt.
+m Thêm 吗 là thành câu hỏi | Giữ nguyên câu kể, đặt 吗 vào cuối. Trật tự từ không đổi, giống hệt thêm “không?” trong tiếng Việt.
+e 你 累。 | Bạn mệt.
+e 你 累 吗？ | Bạn có mệt không?
+e 他 也 忙 吗？ | Anh ấy cũng bận à?
+m Tả tính chất thì không dùng 是 | Tiếng Việt nói “tôi rất khỏe”, tiếng Trung cũng vậy: 我很好. Đừng chen 是 vào giữa. Khi khẳng định thường có 很 đứng trước tính từ.
+e 我 很 好。 | Tôi khỏe.
+e 茶 很 好。 | Trà ngon lắm.
+d Sáng đầu tiên, Minh gặp Phương ở cửa văn phòng.
+阮明: 早上 好！你 好 吗？ | Chào buổi sáng! Bạn khỏe không?
+林芳: 我 很 好，谢谢。你 呢？ | Mình khỏe, cảm ơn. Còn bạn?
+阮明: 我 也 很 好。 | Mình cũng khỏe.
+林芳: 你 忙 吗？ | Bạn có bận không?
+阮明: 我 不 忙。你 累 吗？ | Mình không bận. Bạn có mệt không?
+林芳: 我 不 累。 | Mình không mệt.
+q Minh trả lời thế nào khi được hỏi có bận không? | Không bận | Rất bận | Hơi mệt
+k 您 | 你 + 心 | Chữ 你 (bạn) đặt trên chữ 心 (trái tim): gọi ai đó bằng cả tấm lòng, nên là cách xưng hô kính trọng.
+t Đồng nghiệp gặp nhau buổi sáng thường chỉ nói “早！”. Câu 你好吗 đúng nhưng người Trung Quốc ít dùng hằng ngày.
+
+= 1.2 | 名 | Hỏi tên, tự giới thiệu | Nói tên mình và hỏi tên người khác cho lịch sự
+w 叫 | jiào | khiếu | tên là, gọi là | 我 叫 阮明。 | Tôi tên là Nguyễn Minh.
+w 什么 | shén me | | gì, cái gì | 你 吃 什么？ | Bạn ăn gì?
+w 名字 | míng zi | danh tự | tên | 你 叫 什么 名字？ | Bạn tên là gì?
+w 姓 | xìng | tính | họ (là) | 我 姓 林。 | Tôi họ Lâm.
+w 贵姓 | guì xìng | quý tính | quý danh (hỏi họ, lịch sự) | 您 贵姓？ | Xin hỏi anh/chị họ gì ạ?
+w 请问 | qǐng wèn | thỉnh vấn | xin hỏi, cho hỏi | 请问，您 贵姓？ | Cho hỏi, anh/chị họ gì ạ?
+w 认识 | rèn shi | nhận thức | quen, biết (người) | 我 认识 他。 | Tôi quen anh ấy.
+w 高兴 | gāo xìng | cao hứng | vui | 我 很 高兴。 | Tôi rất vui.
+m Từ hỏi đứng đúng chỗ của câu trả lời | Tiếng Việt cũng vậy: “Bạn tên là gì?” và “Tôi tên là Minh”. Chỉ cần thay chỗ 什么 bằng câu trả lời, không đảo từ như tiếng Anh. Đã có từ hỏi thì thôi 吗.
+e 你 喝 什么？ | Bạn uống gì?
+e 我 喝 茶。 | Tôi uống trà.
+e 他 叫 什么 名字？ | Anh ấy tên là gì?
+d Phương hỏi tên người đồng nghiệp mới.
+林芳: 请问，您 贵姓？ | Cho hỏi, anh họ gì ạ?
+阮明: 我 姓 阮，叫 阮明。你 叫 什么 名字？ | Tôi họ Nguyễn, tên là Nguyễn Minh. Bạn tên là gì?
+林芳: 我 叫 林芳。认识 你 很 高兴！ | Mình tên là Lâm Phương. Rất vui được quen bạn!
+阮明: 认识 你，我 也 很 高兴！ | Mình cũng rất vui được quen bạn!
+q Phương họ gì? | Họ Lâm | Họ Nguyễn | Họ Vương
+k 名 | 夕 + 口 | Trời tối 夕 không thấy mặt nhau nên phải dùng miệng 口 xưng tên.
+t Tên tiếng Trung nói họ trước, tên sau, giống tiếng Việt. Nguyễn là 阮, Trần là 陈, Lê là 黎, Phạm là 范. Vào Sổ tay, mục “Tên tiếng Trung của bạn” để tra tên mình.
+
+= 1.3 | 国 | Bạn là người nước nào | Nói mình đến từ đâu và hỏi lại
+w 哪 | nǎ | nả | nào | 哪 个 人？ | Người nào?
+w 国 | guó | quốc | nước, quốc gia | 你 是 哪 国 人？ | Bạn là người nước nào?
+w 人 | rén | nhân | người | 他 是 好 人。 | Anh ấy là người tốt.
+w 中国 | Zhōng guó | Trung Quốc | Trung Quốc | 我 去 中国。 | Tôi đi Trung Quốc.
+w 越南 | Yuè nán | Việt Nam | Việt Nam | 我 是 越南 人。 | Tôi là người Việt Nam.
+w 她 | tā | | cô ấy, chị ấy, bà ấy | 她 是 中国 人。 | Cô ấy là người Trung Quốc.
+w 来自 | lái zì | lai tự | đến từ | 我 来自 越南。 | Tôi đến từ Việt Nam.
+w 朋友 | péng you | bằng hữu | bạn, bạn bè | 她 是 我 朋友。 | Cô ấy là bạn tôi.
+m Câu “A là B” dùng 是 | 是 đứng giữa hai danh từ, giống “là”. Phủ định thêm 不 ở trước: 不是, đọc là bú shì.
+e 我 是 越南 人。 | Tôi là người Việt Nam.
+e 我 不 是 中国 人。 | Tôi không phải người Trung Quốc.
+e 她 是 你 朋友 吗？ | Cô ấy là bạn của bạn à?
+d Giờ nghỉ, Minh làm quen thêm người.
+林芳: 你 是 哪 国 人？ | Bạn là người nước nào?
+阮明: 我 是 越南 人。你 呢？ | Mình là người Việt Nam. Còn bạn?
+林芳: 我 是 中国 人，来自 深圳。 | Mình là người Trung Quốc, đến từ Thâm Quyến.
+阮明: 她 也 是 中国 人 吗？ | Chị ấy cũng là người Trung Quốc à?
+林芳: 不 是，她 叫 陈兰，是 越南 人。 | Không phải, chị ấy tên Trần Lan, là người Việt Nam.
+阮明: 陈兰，你 好！认识 你 很 高兴！ | Chào Trần Lan! Rất vui được quen bạn!
+q Trần Lan là người nước nào? | Việt Nam | Trung Quốc | Không nói tới
+k 国 | 囗 + 玉 | Viên ngọc 玉 quý được bao quanh bằng đường biên 囗: đất nước.
+t 他 (anh ấy) và 她 (cô ấy) đọc giống hệt nhau, chỉ khác khi viết: 亻 là người, 女 là phụ nữ.
+
+= 1.4 | 工 | Bạn làm nghề gì | Nói nghề nghiệp và nơi làm việc
+w 做 | zuò | tố | làm | 你 做 什么？ | Bạn làm gì?
+w 工作 | gōng zuò | công tác | công việc; làm việc | 你 做 什么 工作？ | Bạn làm nghề gì?
+w 公司 | gōng sī | công ti | công ty | 公司 很 大。 | Công ty rất lớn.
+w 在 | zài | tại | ở, tại | 他 在 公司。 | Anh ấy ở công ty.
+w 职员 | zhí yuán | chức viên | nhân viên | 我 是 公司 职员。 | Tôi là nhân viên công ty.
+w 会计 | kuài jì | kế toán | kế toán | 陈兰 是 会计。 | Trần Lan là kế toán.
+w 工程师 | gōng chéng shī | công trình sư | kỹ sư | 他 是 工程师。 | Anh ấy là kỹ sư.
+w 经理 | jīng lǐ | kinh lí | giám đốc, trưởng bộ phận | 他 是 经理。 | Anh ấy là trưởng bộ phận.
+m Nơi chốn đứng trước động từ | Tiếng Việt: “làm việc ở công ty”. Tiếng Trung đảo lại: 在公司工作, tức “ở công ty làm việc”. Đây là khác biệt lớn nhất về trật tự từ, nên tập cho quen ngay từ đầu.
+e 我 在 公司 工作。 | Tôi làm việc ở công ty.
+e 她 在 越南 工作。 | Cô ấy làm việc ở Việt Nam.
+e 你 在 哪 个 公司 工作？ | Bạn làm việc ở công ty nào?
+d Minh nói chuyện với Trần Lan lúc pha trà.
+陈兰: 你 做 什么 工作？ | Bạn làm công việc gì?
+阮明: 我 是 职员，在 越南 工作。你 也 是 职员 吗？ | Mình là nhân viên, làm việc ở Việt Nam. Bạn cũng là nhân viên à?
+陈兰: 不 是，我 是 会计。 | Không, mình là kế toán.
+阮明: 他 是 工程师 吗？ | Anh ấy là kỹ sư à?
+陈兰: 不 是，他 是 经理，他 姓 王。 | Không, anh ấy là trưởng bộ phận, họ Vương.
+q Trần Lan làm nghề gì? | Kế toán | Kỹ sư | Trưởng bộ phận
+k 工 | hình vẽ | Hình cây thước thợ: việc cần làm. Có mặt trong 工作 (công việc), 工程师 (kỹ sư).
+t Gọi sếp bằng họ cộng chức danh: 王经理. Đừng gọi trống tên.
+
+= 1.5 | 的 | Đây là ai, cái này của ai | Giới thiệu đồng nghiệp và trao danh thiếp
+w 这 | zhè | giá | đây, này | 这 是 茶。 | Đây là trà.
+w 那 | nà | na | kia, đó | 那 是 我 哥哥。 | Kia là anh trai tôi.
+w 谁 | shéi | thùy | ai | 他 是 谁？ | Anh ấy là ai?
+w 的 | de | đích | của | 我 的 公司 | công ty của tôi
+w 同事 | tóng shì | đồng sự | đồng nghiệp | 他们 是 我 的 同事。 | Họ là đồng nghiệp của tôi.
+w 名片 | míng piàn | danh phiến | danh thiếp | 这 是 我 的 名片。 | Đây là danh thiếp của tôi.
+w 我们 | wǒ men | | chúng tôi, chúng ta | 我们 是 同事。 | Chúng tôi là đồng nghiệp.
+w 办公室 | bàn gōng shì | biện công thất | văn phòng | 他 在 办公室。 | Anh ấy ở văn phòng.
+m “B của A” nói ngược lại thành A 的 B | “Danh thiếp của tôi” là 我的名片: người sở hữu đứng trước. Với người thân và công ty mình thì thường bỏ 的: 我妈妈, 我们公司.
+e 我 的 名片 | danh thiếp của tôi
+e 王 经理 的 办公室 | văn phòng của trưởng phòng Vương
+e 我 妈妈 | mẹ tôi
+d Phương đưa Minh đi gặp sếp.
+林芳: 阮明，这 是 王 经理。 | Minh, đây là trưởng phòng Vương.
+阮明: 王 经理，您 好！我 是 阮明。 | Chào anh Vương! Em là Nguyễn Minh.
+王经理: 你 好！认识 你 很 高兴。这 是 我 的 名片。 | Chào em! Rất vui được quen em. Đây là danh thiếp của tôi.
+阮明: 谢谢 您！这 是 我 的 名片。 | Em cảm ơn anh! Đây là danh thiếp của em.
+王经理: 那 是 谁？ | Kia là ai?
+阮明: 那 是 我 的 同事，她 叫 陈兰。 | Kia là đồng nghiệp của em, chị ấy tên Trần Lan.
+q Người Minh vừa gặp là ai? | Trưởng phòng Vương | Trần Lan | Một khách hàng
+k 的 | 白 + 勺 | Chữ gặp nhiều nhất trong tiếng Trung. Nhìn nhanh: trắng 白 ở trái, cái thìa 勺 ở phải.
+t Đưa và nhận danh thiếp bằng hai tay, nhìn qua một lượt rồi mới cất.
+
+= 1.6 | 说 | Nói một chút tiếng Trung | Trả lời khi có người hỏi “Bạn biết tiếng Trung không?”
+w 会 | huì | hội | biết (nhờ học mà làm được) | 我 会 做。 | Tôi biết làm.
+w 说 | shuō | thuyết | nói | 他 说 什么？ | Anh ấy nói gì?
+w 中文 | Zhōng wén | Trung văn | tiếng Trung | 我 会 说 中文。 | Tôi biết nói tiếng Trung.
+w 越南语 | Yuè nán yǔ | Việt Nam ngữ | tiếng Việt | 她 会 说 越南语。 | Cô ấy biết nói tiếng Việt.
+w 一点儿 | yì diǎnr | nhất điểm | một chút | 我 会 说 一点儿。 | Tôi biết nói một chút.
+w 学习 | xué xí | học tập | học | 我 学习 中文。 | Tôi học tiếng Trung.
+w 和 | hé | hòa | và | 我 和 同事 | tôi và đồng nghiệp
+w 都 | dōu | đô | đều | 我们 都 很 好。 | Chúng tôi đều khỏe.
+m 会 đứng trước động từ | 会 cộng động từ là “biết làm gì đó nhờ học”: nói tiếng, lái xe, nấu ăn. Chưa biết thì nói 不会.
+e 我 会 说 中文。 | Tôi biết nói tiếng Trung.
+e 他 不 会 说 越南语。 | Anh ấy không biết nói tiếng Việt.
+e 你 会 说 中文 吗？ | Bạn biết nói tiếng Trung không?
+d Sếp Vương ghé bàn của Minh.
+王经理: 阮明，你 会 说 中文 吗？ | Minh, em biết nói tiếng Trung không?
+阮明: 会 一点儿。您 会 说 越南语 吗？ | Em biết một chút. Anh biết nói tiếng Việt không ạ?
+王经理: 我 也 会 一点儿。 | Tôi cũng biết một chút.
+阮明: 我 学习 中文，林芳 学习 越南语。 | Em học tiếng Trung, còn Phương học tiếng Việt.
+王经理: 很 好！你 和 林芳 都 很 好！ | Tốt lắm! Em và Phương đều rất giỏi!
+q Sếp Vương có biết tiếng Việt không? | Biết một chút | Không biết | Nói rất giỏi
+k 说 | 讠 + 兑 | Bộ ngôn 讠 (lời nói) ở bên trái: thấy 讠 là biết chữ liên quan tới nói, như 谢, 认识, 请.
+t Được khen thì đáp 哪里哪里 (đâu có đâu có), nghe khiêm tốn và rất Trung Quốc.
+
+= 1.7 | 听 | Khi nghe không hiểu | Bốn câu cứu nguy để không bao giờ bị đứng hình
+w 听 | tīng | thính | nghe | 请 听 我 说。 | Hãy nghe tôi nói.
+w 懂 | dǒng | đổng | hiểu | 我 不 懂。 | Tôi không hiểu.
+w 听不懂 | tīng bu dǒng | | nghe không hiểu | 对不起，我 听不懂。 | Xin lỗi, tôi nghe không hiểu.
+w 请 | qǐng | thỉnh | mời, xin, làm ơn | 请 喝 茶。 | Mời uống trà.
+w 再 | zài | tái | lại, thêm lần nữa | 请 再 说。 | Xin nói lại.
+w 一遍 | yí biàn | nhất biến | một lượt, một lần | 请 再 说 一遍。 | Xin nói lại một lần nữa.
+w 慢 | màn | mạn | chậm | 他 说 中文 很 慢。 | Anh ấy nói tiếng Trung rất chậm.
+w 怎么 | zěn me | | thế nào, làm sao | 这 个 怎么 说？ | Cái này nói thế nào?
+w 意思 | yì si | ý tứ | ý nghĩa | 这 是 什么 意思？ | Cái này nghĩa là gì?
+m Hỏi cách làm: 怎么 + động từ | 怎么说 là “nói thế nào”, 怎么做 là “làm thế nào”, 怎么吃 là “ăn thế nào”. Chỉ cần thay động từ.
+e 中文 怎么 说？ | Tiếng Trung nói thế nào?
+e 这 个 怎么 做？ | Cái này làm thế nào?
+e 你 的 名字 怎么 说？ | Tên bạn đọc thế nào?
+d Sếp Vương nói hơi nhanh.
+阮明: 对不起，我 听不懂。请 您 再 说 一遍。 | Xin lỗi, em nghe không hiểu. Anh nói lại một lần nữa ạ.
+王经理: 好。这 是 我 的 名片。 | Được. Đây là danh thiếp của tôi.
+阮明: 请 说 慢 一点儿。“名片” 是 什么 意思？ | Anh nói chậm một chút ạ. “Míngpiàn” nghĩa là gì?
+王经理: 名片，这 个 是 名片。 | Danh thiếp, cái này là danh thiếp.
+阮明: 我 懂！谢谢 您。这 个 中文 怎么 说？ | Em hiểu rồi! Cảm ơn anh. Cái này tiếng Trung nói thế nào ạ?
+王经理: 这 是 茶。请 喝 茶！ | Đây là trà. Mời uống trà!
+q Minh nhờ sếp làm gì? | Nói lại và nói chậm hơn | Viết ra giấy | Nói bằng tiếng Việt
+k 听 | 口 + 斤 | Có miệng 口 nói thì mới có cái để nghe. Trong 听, 吃, 喝, 叫 đều có 口 đứng bên trái.
+t Đừng gật đầu khi chưa hiểu. Đồng nghiệp Trung Quốc coi việc hỏi lại là cẩn thận, không phải kém.
+
+= 1.8 | 走 | Tan làm, chào ra về | Rủ nhau về và hẹn mai gặp
+w 今天 | jīn tiān | kim thiên | hôm nay | 今天 我 很 累。 | Hôm nay tôi rất mệt.
+w 明天 | míng tiān | minh thiên | ngày mai | 明天 见！ | Mai gặp nhé!
+w 上班 | shàng bān | thượng ban | đi làm, vào ca | 我 明天 上班。 | Mai tôi đi làm.
+w 下班 | xià bān | hạ ban | tan làm | 你 下班 吗？ | Bạn tan làm à?
+w 回家 | huí jiā | hồi gia | về nhà | 我 回家。 | Tôi về nhà.
+w 一起 | yì qǐ | nhất khởi | cùng nhau | 我们 一起 去。 | Chúng ta cùng đi.
+w 走 | zǒu | tẩu | đi, đi khỏi | 一起 走！ | Cùng đi nào!
+w 好的 | hǎo de | | được, vâng ạ | 好的，明天 见！ | Vâng, mai gặp ạ!
+w 吧 | ba | | nhé, đi (rủ, đề nghị) | 我们 走 吧！ | Mình đi thôi!
+m Thêm 吧 cho câu nhẹ đi | Đặt 吧 ở cuối câu để rủ hoặc đề nghị, như “nhé”, “đi” trong tiếng Việt. Không có 吧 nghe giống ra lệnh.
+e 一起 喝 茶 吧！ | Cùng uống trà nhé!
+e 明天 去 吧。 | Mai hãy đi.
+e 我们 回家 吧！ | Mình về nhà thôi!
+d Năm rưỡi chiều, mọi người thu dọn đồ.
+林芳: 阮明，你 下班 吗？ | Minh, bạn tan làm chưa?
+阮明: 下班。你 呢？ | Tan rồi. Còn bạn?
+林芳: 我 也 下班。一起 走 吧！ | Mình cũng tan rồi. Cùng về nhé!
+阮明: 好！今天 你 累 吗？ | Được! Hôm nay bạn có mệt không?
+林芳: 很 累！我 回家 喝 茶。明天 见！ | Mệt lắm! Mình về nhà uống trà đây. Mai gặp nhé!
+阮明: 明天 见！ | Mai gặp!
+q Phương về nhà để làm gì? | Uống trà | Ăn cơm | Học tiếng Trung
+k 走 | 土 + 止 | Phần trên là người vung tay, phần dưới là bàn chân 止 đang bước: đi.
+t Về trước đồng nghiệp thì nói 我先走了 (tôi về trước nhé). Tiễn khách thì nói 慢走 (đi cẩn thận nhé).

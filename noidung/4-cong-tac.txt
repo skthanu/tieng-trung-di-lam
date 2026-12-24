@@ -1,0 +1,203 @@
+@ 4 | Chuyến công tác | Khách sạn, ăn uống, mua sắm, đi lại | Minh sang Thâm Quyến. Bạn đi cùng và tự lo được mọi việc.
+
+= 4.1 | 住 | Nhận phòng khách sạn | Đưa hộ chiếu, hỏi bữa sáng, hỏi mật khẩu Wi-Fi
+w 酒店 | jiǔ diàn | tửu điếm | khách sạn | 酒店 在 哪儿？ | Khách sạn ở đâu?
+w 订 | dìng | đính | đặt (phòng, vé, bàn) | 我 订 了 房间。 | Tôi đã đặt phòng.
+w 房间 | fáng jiān | phòng gian | phòng | 一 个 房间 | một phòng
+w 护照 | hù zhào | hộ chiếu | hộ chiếu | 这 是 我 的 护照。 | Đây là hộ chiếu của tôi.
+w 住 | zhù | trú | ở, trọ | 我 住 在 酒店。 | Tôi ở khách sạn.
+w 早饭 | zǎo fàn | tảo phạn | bữa sáng | 几 点 吃 早饭？ | Mấy giờ ăn sáng?
+w 房卡 | fáng kǎ | phòng ca | thẻ phòng | 这 是 您 的 房卡。 | Đây là thẻ phòng của anh/chị.
+w 密码 | mì mǎ | mật mã | mật khẩu | 密码 是 多少？ | Mật khẩu là gì?
+m Làm gì bao lâu: động từ + khoảng thời gian | Giống tiếng Việt: “ở ba tối” là 住三个晚上. Khoảng thời gian đứng sau động từ, còn thời điểm thì đứng trước.
+e 我 住 两 个 晚上。 | Tôi ở hai đêm.
+e 休息 十 分钟 | nghỉ mười phút
+e 我 等 了 一会儿。 | Tôi đã đợi một lát.
+d Minh tới quầy lễ tân.
+阮明: 你 好，我 订 了 一 个 房间，我 叫 阮明。 | Xin chào, tôi có đặt một phòng, tên tôi là Nguyễn Minh.
+服务员: 您 好！请 给 我 看 一下 您 的 护照。 | Chào anh! Cho tôi xem hộ chiếu của anh ạ.
+阮明: 好的，这 是 我 的 护照。 | Vâng, hộ chiếu của tôi đây.
+服务员: 您 住 三 个 晚上，对 吗？ | Anh ở ba đêm, đúng không ạ?
+阮明: 对。几 点 吃 早饭？ | Đúng. Mấy giờ ăn sáng?
+服务员: 早上 七 点 到 九 点 半。这 是 您 的 房卡。 | Từ 7 giờ đến 9 rưỡi sáng. Đây là thẻ phòng của anh.
+阮明: 密码 是 多少？ | Mật khẩu Wi-Fi là gì?
+服务员: 八 个 八。 | Tám số tám ạ.
+q Minh ở mấy đêm? | Ba đêm | Hai đêm | Tám đêm
+k 住 | 亻 + 主 | Người 亻 và chủ 主: chỗ mình làm chủ, tức là nơi ở.
+t Khách sạn thường thu tiền đặt cọc 押金 (yājīn), trả lại khi trả phòng 退房 (tuìfáng).
+
+= 4.2 | 饭 | Ăn gì bây giờ | Rủ đi ăn và chọn món
+w 饿 | è | ngạ | đói | 我 很 饿。 | Tôi đói lắm.
+w 米饭 | mǐ fàn | mễ phạn | cơm | 我 吃 米饭。 | Tôi ăn cơm.
+w 面条 | miàn tiáo | miến điều | mì sợi | 她 吃 面条。 | Cô ấy ăn mì.
+w 饺子 | jiǎo zi | giảo tử | sủi cảo | 这儿 的 饺子 很 好。 | Sủi cảo ở đây ngon.
+w 菜 | cài | thái | món ăn; rau | 中国 菜 | món Trung Quốc
+w 好吃 | hǎo chī | hảo cật | ngon | 这 个 菜 很 好吃。 | Món này rất ngon.
+w 喜欢 | xǐ huan | hỉ hoan | thích | 我 喜欢 吃 越南 菜。 | Tôi thích ăn món Việt.
+w 还是 | hái shi | hoàn thị | hay là (câu hỏi chọn một) | 喝 茶 还是 喝 水？ | Uống trà hay uống nước?
+m Hỏi chọn một trong hai: A 还是 B | Giống “cơm hay mì?”. Đã có 还是 thì không thêm 吗.
+e 你 吃 米饭 还是 面条？ | Bạn ăn cơm hay mì?
+e 今天 去 还是 明天 去？ | Hôm nay đi hay mai đi?
+e 你 喜欢 茶 还是 水？ | Bạn thích trà hay nước?
+d Phương cũng đi công tác cùng Minh.
+林芳: 你 饿 吗？我们 一起 去 吃饭 吧！ | Bạn đói không? Mình cùng đi ăn đi!
+阮明: 好！我 很 饿。 | Được! Mình đói lắm.
+林芳: 你 想 吃 米饭 还是 面条？ | Bạn muốn ăn cơm hay mì?
+阮明: 我 想 吃 面条。你 呢？ | Mình muốn ăn mì. Còn bạn?
+林芳: 我 喜欢 吃 饺子。 | Mình thích ăn sủi cảo.
+阮明: 这儿 的 饺子 好吃 吗？ | Sủi cảo ở đây ngon không?
+林芳: 很 好吃！ | Ngon lắm!
+q Phương thích ăn gì? | Sủi cảo | Mì | Cơm
+k 饭 | 饣 + 反 | Bộ thực 饣 (ăn) bên trái, chữ 反 cho âm “phản”, gần với Hán Việt “phạn”. 饣 có trong 饿, 饺, 馆.
+t 你吃了吗？ (Bạn ăn chưa?) là lời chào, không phải lời mời. Đáp 吃了，你呢？ là được.
+
+= 4.3 | 菜 | Gọi món | Gọi món, dặn không cay, gọi thêm
+w 服务员 | fú wù yuán | phục vụ viên | người phục vụ | 服务员，你 好！ | Em ơi!
+w 菜单 | cài dān | thái đơn | thực đơn | 请 给 我 菜单。 | Cho tôi thực đơn.
+w 点菜 | diǎn cài | điểm thái | gọi món | 我们 点菜 吧。 | Mình gọi món đi.
+w 辣 | là | lạt | cay | 这 个 菜 辣 吗？ | Món này cay không?
+w 不要 | bú yào | bất yếu | đừng, không lấy | 不要 太 辣。 | Đừng cay quá.
+w 太 | tài | thái | quá, lắm | 太 好 了！ | Tuyệt quá!
+w 牛肉面 | niú ròu miàn | ngưu nhục miến | mì bò (牛肉 là thịt bò) | 一 碗 牛肉面 | một bát mì bò
+w 鱼 | yú | ngư | cá | 我 不 吃 鱼。 | Tôi không ăn cá.
+w 碗 | wǎn | oản | bát | 两 碗 米饭 | hai bát cơm
+m Gọi món bằng 来 | 来 + số lượng + món nghĩa là “cho tôi …”. Gọi thêm thì nói 再来.
+e 来 一 碗 牛肉面。 | Cho một bát mì bò.
+e 再 来 两 碗 米饭。 | Cho thêm hai bát cơm.
+e 不要 辣。 | Đừng cho cay.
+d Trong quán ăn đông khách.
+阮明: 服务员，点菜！ | Em ơi, cho gọi món!
+服务员: 您 好，这 是 菜单。您 想 吃 什么？ | Chào anh, thực đơn đây ạ. Anh muốn ăn gì?
+阮明: 来 一 碗 牛肉面，不要 太 辣。 | Cho một bát mì bò, đừng cay quá.
+服务员: 好的。还 要 什么？ | Vâng. Còn gì nữa không ạ?
+阮明: 这 个 鱼 辣 吗？ | Món cá này cay không?
+服务员: 不 辣，很 好吃！ | Không cay, ngon lắm ạ!
+阮明: 好，再 来 一 个 鱼，两 碗 米饭。 | Được, thêm một món cá, hai bát cơm.
+q Minh dặn gì về bát mì? | Đừng cay quá | Thêm thịt | Không lấy mì
+k 菜 | 艹 + 采 | Bộ thảo 艹 (cỏ cây) ở trên, 采 là hái: rau hái về để ăn. 艹 có trong 茶 (trà), 药 (thuốc).
+t Bát mì bò cay hay không cay hỏi trước cho chắc. Ở Tứ Xuyên, 微辣 (cay nhẹ) vẫn rất cay.
+
+= 4.4 | 杯 | Mời rượu và từ chối khéo | Nâng ly chúc hợp tác, xin chuyển sang trà
+w 杯 | bēi | bôi | cốc, ly | 一 杯 茶 | một cốc trà
+w 咖啡 | kā fēi | | cà phê | 越南 咖啡 很 好。 | Cà phê Việt Nam rất ngon.
+w 啤酒 | pí jiǔ | ti tửu | bia | 我 喝 一 杯 啤酒。 | Tôi uống một cốc bia.
+w 酒 | jiǔ | tửu | rượu | 我 不 会 喝 酒。 | Tôi không biết uống rượu.
+w 能 | néng | năng | có thể (đủ sức, đủ điều kiện) | 我 不 能 喝 酒。 | Tôi không uống rượu được.
+w 祝 | zhù | chúc | chúc | 祝 大家 身体 好！ | Chúc mọi người khỏe mạnh!
+w 干杯 | gān bēi | can bôi | cạn ly | 大家 干杯！ | Mọi người cạn ly!
+w 合作愉快 | hé zuò + yú kuài | hợp tác du khoái | hợp tác vui vẻ | 祝 我们 合作愉快！ | Chúc chúng ta hợp tác vui vẻ!
+m Ba chữ “có thể”: 会, 能, 可以 | 会: đã học nên biết làm. 能: đủ sức, đủ điều kiện. 可以: được phép, xin phép. Nói “tôi không uống được nữa” là 我不能喝了.
+e 我 会 说 中文。 | Tôi biết nói tiếng Trung.
+e 我 今天 不 能 去。 | Hôm nay tôi không đi được.
+e 这儿 可以 喝 酒 吗？ | Ở đây uống rượu được không?
+d Sếp Lý mời cơm tối.
+李总: 阮明，你 喝 酒 吗？ | Minh, em uống rượu không?
+阮明: 我 能 喝 一点儿 啤酒。 | Em uống được một chút bia ạ.
+李总: 来，我们 喝 一 杯！ | Nào, ta uống một ly!
+阮明: 谢谢 李 总！祝 我们 合作愉快！ | Cảm ơn sếp Lý! Chúc chúng ta hợp tác vui vẻ!
+李总: 干杯！再 来 一 杯 吧！ | Cạn ly! Thêm ly nữa nhé!
+阮明: 对不起，我 不 能 喝 了。我 喝 茶，可以 吗？ | Xin lỗi anh, em không uống thêm được. Em uống trà được không ạ?
+李总: 当然 可以！ | Tất nhiên là được!
+q Minh từ chối ly thứ hai thế nào? | Xin uống trà thay | Bỏ về trước | Nói rượu dở
+k 酒 | 氵 + 酉 | Nước 氵 đựng trong cái vò 酉: rượu.
+t Cụng ly với người lớn tuổi hơn thì hạ miệng ly mình thấp hơn. Không uống được thì nói 我以茶代酒 (em xin lấy trà thay rượu).
+
+= 4.5 | 钱 | Hỏi giá, trả giá | Mua đồ và xin bớt
+w 钱 | qián | tiền | tiền | 多少 钱？ | Bao nhiêu tiền?
+w 块 | kuài | khối | đồng (nhân dân tệ, nói miệng) | 二十 块 钱 | hai mươi tệ
+w 买 | mǎi | mãi | mua | 我 想 买 这 个。 | Tôi muốn mua cái này.
+w 东西 | dōng xi | đông tây | đồ, thứ | 我 去 买 东西。 | Tôi đi mua đồ.
+w 衣服 | yī fu | y phục | quần áo | 新 衣服 | quần áo mới
+w 件 | jiàn | kiện | cái, chiếc (áo, sự việc) | 一 件 衣服 | một cái áo
+w 贵 | guì | quý | đắt | 太 贵 了！ | Đắt quá!
+w 便宜 | pián yi | tiện nghi | rẻ | 便宜 一点儿 吧！ | Bớt một chút đi!
+m Quá …: 太 + tính từ + 了 | 太贵了 (đắt quá), 太好了 (tuyệt quá). Muốn xin “… hơn một chút” thì để 一点儿 sau tính từ.
+e 太 贵 了！ | Đắt quá!
+e 便宜 一点儿，可以 吗？ | Rẻ hơn chút được không?
+e 今天 太 累 了。 | Hôm nay mệt quá.
+d Minh ghé chợ quần áo.
+阮明: 你 好，这 件 衣服 多少 钱？ | Chào chị, cái áo này bao nhiêu tiền?
+店员: 三百 八十 块。 | 380 tệ.
+阮明: 太 贵 了！便宜 一点儿，可以 吗？ | Đắt quá! Bớt một chút được không?
+店员: 三百 五十 块，怎么样？ | 350 tệ, được không?
+阮明: 三百 块，我 买 两 件。 | 300 tệ, tôi mua hai cái.
+店员: 好 吧，两 件 六百 块。 | Thôi được, hai cái 600 tệ.
+q Cuối cùng Minh mua mỗi cái áo giá bao nhiêu? | 300 tệ | 350 tệ | 380 tệ
+k 钱 | 钅 + 戋 | Bộ kim 钅 (kim loại) ở bên trái: tiền xưa đúc bằng kim loại. 钅 có trong 银 (bạc), 铁 (sắt).
+t Nói miệng dùng 块, viết trên giá dùng 元 hoặc ký hiệu ¥. Cửa hàng niêm yết giá và siêu thị thì không trả giá.
+
+= 4.6 | 付 | Thanh toán, lấy hóa đơn | Tính tiền, quét mã, xin hóa đơn công ty
+w 买单 | mǎi dān | mãi đơn | tính tiền | 服务员，买单！ | Em ơi, tính tiền!
+w 一共 | yí gòng | nhất cộng | tổng cộng | 一共 多少 钱？ | Tổng cộng bao nhiêu tiền?
+w 付 | fù | phó | trả, thanh toán | 我 付 钱。 | Tôi trả tiền.
+w 现金 | xiàn jīn | hiện kim | tiền mặt | 我 没有 现金。 | Tôi không có tiền mặt.
+w 刷卡 | shuā kǎ | loát ca | quẹt thẻ | 可以 刷卡 吗？ | Quẹt thẻ được không?
+w 扫码 | sǎo mǎ | tảo mã | quét mã | 请 扫码。 | Mời quét mã.
+w 发票 | fā piào | phát phiếu | hóa đơn | 我 要 发票。 | Tôi cần hóa đơn.
+w 开 | kāi | khai | mở; xuất (hóa đơn), lái (xe) | 请 开 一 张 发票。 | Xuất giúp tôi một hóa đơn.
+m Hỏi kiểu “có … không”: động từ + 不 + động từ | 能不能, 是不是, 有没有, 去不去. Tương đương câu có 吗, nhưng không dùng 吗 nữa.
+e 能 不 能 刷卡？ | Quẹt thẻ được không?
+e 你 去 不 去？ | Bạn có đi không?
+e 他 是 不 是 经理？ | Anh ấy có phải trưởng phòng không?
+d Ăn xong, Minh gọi tính tiền.
+阮明: 服务员，买单！一共 多少 钱？ | Em ơi, tính tiền! Tổng cộng bao nhiêu?
+服务员: 一共 二百 六十 块。您 扫码 还是 付 现金？ | Tổng cộng 260 tệ. Anh quét mã hay trả tiền mặt ạ?
+阮明: 能 不 能 刷卡？ | Quẹt thẻ được không?
+服务员: 对不起，这儿 不 能 刷卡。 | Xin lỗi anh, ở đây không quẹt thẻ được.
+阮明: 没关系，我 扫码。可以 开 发票 吗？ | Không sao, tôi quét mã. Xuất hóa đơn được không?
+服务员: 可以。请 告诉 我 公司 的 名字。 | Được ạ. Anh cho em xin tên công ty.
+q Minh trả tiền bằng cách nào? | Quét mã | Tiền mặt | Quẹt thẻ
+k 买 | 乛 + 头 | 买 (mua) và 卖 (bán) chỉ khác nhau phần đầu: bán có thêm chữ thập ở trên, ý là có hàng để bán.
+t Trung Quốc gần như chỉ trả bằng Alipay (支付宝) hoặc WeChat Pay (微信支付). Hãy cài và liên kết thẻ trước khi bay.
+
+= 4.7 | 车 | Đi taxi, đi tàu điện | Nói nơi đến và hỏi mất bao lâu
+w 师傅 | shī fu | sư phụ | bác tài, bác thợ | 师傅，你 好！ | Chào bác tài!
+w 出租车 | chū zū chē | xuất tô xa | taxi | 我 坐 出租车 去。 | Tôi đi bằng taxi.
+w 地铁 | dì tiě | địa thiết | tàu điện ngầm | 地铁 很 快。 | Tàu điện ngầm rất nhanh.
+w 机场 | jī chǎng | cơ trường | sân bay | 我 去 机场。 | Tôi ra sân bay.
+w 飞机 | fēi jī | phi cơ | máy bay | 我 坐 飞机 去 中国。 | Tôi đi Trung Quốc bằng máy bay.
+w 坐 | zuò | tọa | ngồi; đi (xe, tàu) | 请 坐！ | Mời ngồi!
+w 快 | kuài | khoái | nhanh | 快 一点儿！ | Nhanh lên một chút!
+w 多长时间 | duō cháng + shí jiān | đa trường thời gian | bao lâu | 要 多长时间？ | Mất bao lâu?
+w 小时 | xiǎo shí | tiểu thời | tiếng, giờ (độ dài) | 一 个 小时 | một tiếng
+m Đi bằng gì: 坐 + xe + 去 + nơi | Phương tiện nói trước, nơi đến nói sau: 坐地铁去机场 là “đi tàu điện ra sân bay”.
+e 我 坐 地铁 去 公司。 | Tôi đi làm bằng tàu điện.
+e 他 坐 飞机 去 越南。 | Anh ấy đi Việt Nam bằng máy bay.
+e 我们 坐 出租车 回 酒店 吧。 | Mình đi taxi về khách sạn đi.
+d Minh bắt taxi ra sân bay đón khách.
+阮明: 师傅，我 去 机场。 | Bác tài, cháu ra sân bay.
+师傅: 好的。你 几 点 的 飞机？ | Được. Cháu bay mấy giờ?
+阮明: 下午 三 点。到 机场 要 多长时间？ | Ba giờ chiều ạ. Tới sân bay mất bao lâu?
+师傅: 现在 堵车，要 一 个 小时。 | Giờ đang tắc, mất một tiếng.
+阮明: 坐 地铁 快 吗？ | Đi tàu điện có nhanh không ạ?
+师傅: 坐 地铁 四十 分钟，但是 人 很 多。 | Tàu điện thì 40 phút, nhưng đông lắm.
+阮明: 没关系，我 有 时间。走 吧！ | Không sao, cháu có thời gian. Đi thôi!
+q Đi taxi ra sân bay mất bao lâu? | Một tiếng | 40 phút | Ba tiếng
+k 车 | hình vẽ | Dạng xưa vẽ xe nhìn từ trên xuống: trục dọc và hai bánh. Chữ phồn thể là 車.
+t Gọi xe bằng ứng dụng 滴滴 (Didi) thì đỡ phải nói địa chỉ. Tài xế hay gọi lại hỏi 您在哪儿？, chỉ cần tả chỗ đứng.
+
+= 4.8 | 路 | Hỏi đường | Hiểu được “đi thẳng, rẽ trái, bên cạnh”
+w 往 | wǎng | vãng | về phía | 往 前面 走。 | Đi về phía trước.
+w 一直 | yì zhí | nhất trực | thẳng; suốt | 一直 走。 | Đi thẳng.
+w 拐 | guǎi | quải | rẽ | 往 左边 拐。 | Rẽ trái.
+w 左边 | zuǒ bian | tả biên | bên trái | 银行 在 左边。 | Ngân hàng ở bên trái.
+w 右边 | yòu bian | hữu biên | bên phải | 酒店 在 右边。 | Khách sạn ở bên phải.
+w 旁边 | páng biān | bàng biên | bên cạnh | 在 公司 旁边 | ở cạnh công ty
+w 银行 | yín háng | ngân hàng | ngân hàng | 我 要 去 银行。 | Tôi phải ra ngân hàng.
+w 离 | lí | li | cách | 公司 离 酒店 很 远。 | Công ty cách khách sạn rất xa.
+w 远 | yuǎn | viễn | xa | 远 吗？ | Có xa không?
+m A cách B xa hay gần: A 离 B + 远 / 不远 | 离 đứng giữa hai địa điểm, giống “cách”.
+e 酒店 离 机场 很 远。 | Khách sạn cách sân bay rất xa.
+e 银行 离 这儿 不 远。 | Ngân hàng cách đây không xa.
+e 机场 离 这儿 远 吗？ | Sân bay cách đây có xa không?
+d Minh hỏi một người đi đường.
+阮明: 请问，银行 怎么 走？ | Cho hỏi, đến ngân hàng đi thế nào ạ?
+路人: 一直 走，往 左边 拐。 | Đi thẳng, rẽ trái.
+阮明: 离 这儿 远 吗？ | Cách đây có xa không ạ?
+路人: 不 远，走 五 分钟。 | Không xa, đi bộ năm phút.
+阮明: 银行 在 酒店 旁边 吗？ | Ngân hàng ở cạnh khách sạn ạ?
+路人: 对，在 酒店 右边。 | Đúng rồi, bên phải khách sạn.
+阮明: 谢谢 您！ | Cảm ơn bác!
+q Ngân hàng ở đâu? | Bên phải khách sạn | Bên trái khách sạn | Trước khách sạn
+k 路 | 足 + 各 | Bộ túc 足 (chân) và 各 (mỗi, từng): mỗi bàn chân đi qua thì thành đường.
+t 走 trong 走五分钟 là đi bộ. Người Bắc Kinh hay chỉ đường bằng hướng đông tây nam bắc: 东 dōng, 西 xī, 南 nán, 北 běi.

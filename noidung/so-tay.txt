@@ -1,0 +1,220 @@
+# g: nhóm từ công sở; w: từ | phiên âm | Hán Việt | nghĩa
+g phong | Phòng ban
+w 人事部 | rén shì bù | nhân sự bộ | phòng nhân sự
+w 行政部 | xíng zhèng bù | hành chính bộ | phòng hành chính
+w 财务部 | cái wù bù | tài vụ bộ | phòng tài chính, kế toán
+w 市场部 | shì chǎng bù | thị trường bộ | phòng marketing
+w 销售部 | xiāo shòu bù | tiêu thụ bộ | phòng kinh doanh
+w 采购部 | cǎi gòu bù | thái cấu bộ | phòng mua hàng
+w 生产部 | shēng chǎn bù | sinh sản bộ | phòng sản xuất
+w 技术部 | jì shù bù | kĩ thuật bộ | phòng kỹ thuật
+w 客服部 | kè fú bù | khách phục bộ | phòng chăm sóc khách hàng
+g chucdanh | Chức danh
+w 董事长 | dǒng shì zhǎng | đổng sự trưởng | chủ tịch hội đồng quản trị
+w 总经理 | zǒng jīng lǐ | tổng kinh lí | tổng giám đốc
+w 副总经理 | fù zǒng jīng lǐ | phó tổng kinh lí | phó tổng giám đốc
+w 厂长 | chǎng zhǎng | xưởng trưởng | giám đốc nhà máy
+w 主任 | zhǔ rèn | chủ nhiệm | chủ nhiệm, trưởng ban
+w 主管 | zhǔ guǎn | chủ quản | quản lý phụ trách
+w 组长 | zǔ zhǎng | tổ trưởng | tổ trưởng, trưởng nhóm
+w 助理 | zhù lǐ | trợ lí | trợ lý
+w 秘书 | mì shū | bí thư | thư ký
+w 翻译 | fān yì | phiên dịch | phiên dịch
+w 技术员 | jì shù yuán | kĩ thuật viên | kỹ thuật viên
+w 实习生 | shí xí shēng | thực tập sinh | thực tập sinh
+w 保安 | bǎo ān | bảo an | bảo vệ
+g nhansu | Lương, nghỉ, nhân sự
+w 工资 | gōng zī | công tư | tiền lương
+w 奖金 | jiǎng jīn | tưởng kim | tiền thưởng
+w 保险 | bǎo xiǎn | bảo hiểm | bảo hiểm
+w 面试 | miàn shì | diện thí | phỏng vấn
+w 简历 | jiǎn lì | giản lịch | sơ yếu lý lịch, CV
+w 招聘 | zhāo pìn | chiêu sính | tuyển dụng
+w 入职 | rù zhí | nhập chức | nhận việc
+w 辞职 | cí zhí | từ chức | xin nghỉ việc
+w 试用期 | shì yòng qī | thí dụng kì | thời gian thử việc
+w 打卡 | dǎ kǎ | | chấm công
+w 白班 | bái bān | bạch ban | ca ngày
+w 夜班 | yè bān | dạ ban | ca đêm
+g thietbi | Máy móc văn phòng
+w 复印机 | fù yìn jī | phức ấn cơ | máy photocopy
+w 投影仪 | tóu yǐng yí | đầu ảnh nghi | máy chiếu
+w 键盘 | jiàn pán | kiện bàn | bàn phím
+w 鼠标 | shǔ biāo | thử tiêu | chuột máy tính
+w 耳机 | ěr jī | nhĩ cơ | tai nghe
+w 充电器 | chōng diàn qì | sung điện khí | cục sạc
+w 空调 | kōng tiáo | không điều | điều hòa
+w 椅子 | yǐ zi | ỷ tử | ghế
+w 桌子 | zhuō zi | trác tử | bàn
+w 笔 | bǐ | bút | bút
+w 纸 | zhǐ | chỉ | giấy
+g khohang | Đơn hàng, kho, xưởng
+w 出口 | chū kǒu | xuất khẩu | xuất khẩu; lối ra
+w 进口 | jìn kǒu | tiến khẩu | nhập khẩu
+w 海关 | hǎi guān | hải quan | hải quan
+w 包装 | bāo zhuāng | bao trang | đóng gói, bao bì
+w 尺寸 | chǐ cùn | xích thốn | kích thước
+w 颜色 | yán sè | nhan sắc | màu sắc
+w 材料 | cái liào | tài liệu | nguyên vật liệu
+w 出货单 | chū huò dān | xuất hóa đơn | phiếu xuất kho
+w 收货 | shōu huò | thu hóa | nhận hàng
+w 退货 | tuì huò | thoái hóa | trả hàng
+w 验收 | yàn shōu | nghiệm thu | nghiệm thu
+w 加工 | jiā gōng | gia công | gia công
+w 供应商 | gōng yìng shāng | cung ứng thương | nhà cung cấp
+w 代理商 | dài lǐ shāng | đại lí thương | đại lý
+g nghe | Nghề nghiệp
+w 老师 | lǎo shī | lão sư | giáo viên
+w 律师 | lǜ shī | luật sư | luật sư
+w 警察 | jǐng chá | cảnh sát | cảnh sát
+w 护士 | hù shi | hộ sĩ | y tá
+w 司机 | sī jī | ti cơ | tài xế
+w 厨师 | chú shī | trù sư | đầu bếp
+w 工人 | gōng rén | công nhân | công nhân
+w 农民 | nóng mín | nông dân | nông dân
+w 学生 | xué sheng | học sinh | học sinh, sinh viên
+w 老板 | lǎo bǎn | lão bản | ông chủ, bà chủ
+g noichon | Nơi chốn
+w 学校 | xué xiào | học hiệu | trường học
+w 超市 | chāo shì | siêu thị | siêu thị
+w 商场 | shāng chǎng | thương trường | trung tâm thương mại
+w 饭店 | fàn diàn | phạn điếm | nhà hàng; khách sạn
+w 火车站 | huǒ chē zhàn | hỏa xa trạm | ga tàu
+w 公园 | gōng yuán | công viên | công viên
+w 图书馆 | tú shū guǎn | đồ thư quán | thư viện
+w 邮局 | yóu jú | bưu cục | bưu điện
+w 停车场 | tíng chē chǎng | đình xa trường | bãi đỗ xe
+w 加油站 | jiā yóu zhàn | gia du trạm | cây xăng
+w 电梯 | diàn tī | điện thê | thang máy
+g monan | Món ăn, trái cây
+w 包子 | bāo zi | bao tử | bánh bao
+w 北京烤鸭 | Běi jīng + kǎo yā | Bắc Kinh khảo áp | vịt quay Bắc Kinh
+w 麻辣烫 | má là tàng | ma lạt năng | lẩu cay ma lạt thang
+w 羊肉串 | yáng ròu chuàn | dương nhục xuyến | thịt cừu xiên
+w 珍珠奶茶 | zhēn zhū + nǎi chá | trân châu nãi trà | trà sữa trân châu
+w 火锅 | huǒ guō | hỏa oa | lẩu
+w 鸡蛋 | jī dàn | kê đản | trứng gà
+w 蔬菜 | shū cài | sơ thái | rau
+w 西瓜 | xī guā | tây qua | dưa hấu
+w 苹果 | píng guǒ | bình quả | táo
+w 香蕉 | xiāng jiāo | hương tiêu | chuối
+w 榴莲 | liú lián | lưu liên | sầu riêng
+g nuoc | Các nước
+w 泰国 | Tài guó | Thái Quốc | Thái Lan
+w 日本 | Rì běn | Nhật Bản | Nhật Bản
+w 韩国 | Hán guó | Hàn Quốc | Hàn Quốc
+w 新加坡 | Xīn jiā pō | Tân Gia Ba | Singapore
+w 美国 | Měi guó | Mĩ Quốc | Mỹ
+w 英国 | Yīng guó | Anh Quốc | Anh
+w 法国 | Fǎ guó | Pháp Quốc | Pháp
+w 德国 | Dé guó | Đức Quốc | Đức
+g hsk1 | Bổ sung cho đủ HSK 1
+w 上 | shàng | thượng | trên; lên
+w 下 | xià | hạ | dưới; xuống
+w 时候 | shí hou | thời hậu | lúc, khi
+w 爱 | ài | ái | yêu
+w 些 | xiē | ta | vài, những
+w 狗 | gǒu | cẩu | chó
+w 猫 | māo | miêu | mèo
+w 看见 | kàn jiàn | khán kiến | nhìn thấy
+w 漂亮 | piào liang | phiêu lượng | đẹp
+w 本 | běn | bản | quyển (lượng từ cho sách)
+w 书 | shū | thư | sách
+w 读 | dú | độc | đọc
+w 字 | zì | tự | chữ
+w 汉语 | Hàn yǔ | Hán ngữ | tiếng Hán, tiếng Trung
+w 小姐 | xiǎo jiě | tiểu thư | cô (cách gọi)
+w 同学 | tóng xué | đồng học | bạn học
+w 电视 | diàn shì | điện thị | tivi
+w 后面 | hòu miàn | hậu diện | phía sau
+w 商店 | shāng diàn | thương điếm | cửa hàng
+w 水果 | shuǐ guǒ | thủy quả | trái cây
+w 杯子 | bēi zi | bôi tử | cốc, ly
+
+# p: nhóm câu dùng ngay; c: câu | nghĩa | lúc dùng
+p gap | Gặp gỡ, xã giao
+c 好久不见！{hǎo jiǔ bú jiàn} | Lâu quá không gặp! | Gặp lại người quen
+c 你 最近 怎么样？ | Dạo này bạn thế nào? | Hỏi thăm
+c 还 不错。 | Cũng ổn. | Đáp lời hỏi thăm
+c 久仰 久仰！ | Nghe danh đã lâu! | Gặp đối tác lần đầu, rất trang trọng
+c 请 多 关照。 | Mong anh/chị giúp đỡ. | Sau khi tự giới thiệu
+c 让 您 见笑 了。 | Để anh/chị chê cười rồi. | Khiêm tốn sau khi trình bày
+c 一点儿 小 意思。 | Chút quà mọn thôi ạ. | Khi tặng quà
+c 您 太 客气 了。 | Anh/chị khách sáo quá. | Khi nhận quà, được mời
+c 我 先 走 了。 | Tôi về trước nhé. | Rời văn phòng trước
+c 慢 走！ | Đi cẩn thận nhé! | Tiễn khách
+p hieu | Khi chưa hiểu
+c 请 再 说 一遍。 | Xin nói lại lần nữa. | Nghe chưa kịp
+c 请 说 慢 一点儿。 | Xin nói chậm một chút. | Người kia nói nhanh
+c 这 个 字 怎么 读？ | Chữ này đọc thế nào? | Gặp chữ lạ
+c 您 能 写 一下 吗？ | Anh/chị viết ra được không? | Tên riêng, con số
+c 我 的 中文 不 好。 | Tiếng Trung của tôi chưa tốt. | Nói trước để người kia nói chậm
+c 我 用 手机 翻译 一下。 | Để tôi dùng điện thoại dịch thử. | Khi bí quá
+p chat | Nhắn tin công việc
+c 收到！ | Đã nhận! | Đáp lời giao việc
+c 好的，马上 处理。 | Vâng, tôi xử lý ngay. | Nhận việc gấp
+c 辛苦 了！ | Vất vả rồi! | Khi người khác làm xong việc
+c 不好意思，刚 看到。 | Xin lỗi, giờ tôi mới thấy tin. | Trả lời trễ
+c 方便 接 电话 吗？ | Bạn tiện nghe điện thoại không? | Trước khi gọi
+c 请 查收。 | Vui lòng kiểm tra và nhận. | Kèm file gửi đi
+c 有 问题 随时 联系 我。 | Có gì cứ liên hệ tôi bất cứ lúc nào. | Kết thư
+c 请 尽快 回复。 | Mong sớm hồi âm. | Nhắc nhẹ
+p hop | Trong cuộc họp
+c 我 同意 您 的 意见。 | Tôi đồng ý với ý kiến của anh/chị. | Tán thành
+c 我 有 不同 的 看法。 | Tôi có cách nhìn khác. | Phản đối lịch sự
+c 我 想 补充 一下。 | Tôi muốn bổ sung một chút. | Thêm ý
+c 话 不 能 这么 说。 | Không thể nói như vậy được. | Phản bác nhẹ
+c 丑话 说 在 前头。 | Tôi nói trước để khỏi mất lòng sau. | Trước khi nêu điều kiện khó nghe
+c 让 我 想想。 | Để tôi nghĩ đã. | Cần thời gian
+c 今天 就 到 这儿 吧。 | Hôm nay đến đây thôi. | Kết thúc họp
+p viec | Nhận việc, động viên
+c 包 在 我 身上！ | Cứ để tôi lo! | Nhận việc chắc chắn
+c 交给 我 吧。 | Giao cho tôi. | Nhận việc
+c 我 试试 看。 | Để tôi thử xem. | Chưa chắc chắn
+c 这 次 看 你 的 了！ | Lần này trông vào bạn đấy! | Giao việc quan trọng
+c 别 着急。 | Đừng vội. | Trấn an
+c 加油！ | Cố lên! | Cổ vũ
+c 不用 担心。 | Không cần lo. | Trấn an
+p gap2 | Khi cần giúp gấp
+c 请 帮帮 我！ | Giúp tôi với! | Cần giúp
+c 我 迷路 了。 | Tôi bị lạc đường. | Đi lạc
+c 我 的 护照 丢 了。 | Tôi mất hộ chiếu. | Mất giấy tờ
+c 请 叫 救护车！ | Xin gọi xe cấp cứu! | Số cấp cứu ở Trung Quốc là 120
+c 请 报警！ | Xin báo cảnh sát! | Số cảnh sát ở Trung Quốc là 110
+c 我 对 海鲜 过敏。 | Tôi dị ứng hải sản. | Khi gọi món
+
+# r: bộ thủ | Hán Việt | nghĩa | ví dụ chữ:nghĩa
+r 亻 | nhân | người | 你:bạn, 他:anh ấy, 住:ở, 休:nghỉ
+r 女 | nữ | phụ nữ | 妈:mẹ, 她:cô ấy, 好:tốt, 姓:họ
+r 口 | khẩu | miệng | 吃:ăn, 喝:uống, 叫:gọi, 听:nghe
+r 讠 | ngôn | lời nói | 说:nói, 请:mời, 谢:cảm ơn, 认:nhận
+r 氵 | thủy | nước | 没:không, 酒:rượu, 洗:rửa, 清:trong
+r 冫 | băng | lạnh | 冷:lạnh, 次:lần, 准:chuẩn
+r 灬 | hỏa | lửa | 点:giờ, 热:nóng, 照:chiếu
+r 火 | hỏa | lửa | 烧:sốt, 烟:khói, 炒:xào
+r 日 | nhật | mặt trời, ngày | 早:sớm, 明:sáng, 时:giờ, 昨:hôm qua
+r 月 | nguyệt, nhục | trăng; thân thể | 朋:bạn, 服:quần áo, 脑:não, 期:kỳ
+r 木 | mộc | cây, gỗ | 休:nghỉ, 样:dạng, 楼:lầu, 杯:cốc
+r 艹 | thảo | cỏ cây | 茶:trà, 菜:món, 药:thuốc, 英:anh
+r 竹 | trúc | tre | 等:đợi, 笔:bút, 箱:thùng, 签:ký
+r 宀 | miên | mái nhà | 家:nhà, 客:khách, 室:phòng, 完:xong
+r 广 | nghiễm | nhà lớn | 店:tiệm, 库:kho, 度:độ, 康:khang
+r 门 | môn | cửa | 问:hỏi, 间:gian, 闻:nghe, 们:các
+r 辶 | sước | đi | 这:này, 还:còn, 远:xa, 送:tặng
+r 走 | tẩu | chạy, đi | 起:dậy, 越:vượt, 超:siêu
+r 足 | túc | chân | 路:đường, 跑:chạy, 踢:đá
+r 忄 | tâm | trái tim, cảm xúc | 忙:bận, 慢:chậm, 快:nhanh, 惯:quen
+r 心 | tâm | trái tim | 想:nghĩ, 您:ngài, 意:ý, 思:nghĩ
+r 扌 | thủ | tay | 打:đánh, 找:tìm, 换:đổi, 拐:rẽ
+r 钅 | kim | kim loại | 钱:tiền, 银:bạc, 错:sai, 铁:sắt
+r 贝 | bối | tiền của | 贵:đắt, 货:hàng, 费:phí, 账:sổ
+r 饣 | thực | ăn | 饭:cơm, 饿:đói, 饺:sủi cảo, 馆:quán
+r 纟 | mịch | tơ sợi | 给:cho, 经:kinh, 约:hẹn, 红:đỏ
+r 衤 | y | áo | 初:đầu, 衬:lót, 裤:quần
+r 礻 | thị | cầu cúng | 福:phúc, 祝:chúc, 礼:lễ
+r 车 | xa | xe | 辆:chiếc, 较:so, 转:chuyển
+r 目 | mục | mắt | 看:xem, 睡:ngủ, 眼:mắt
+r 疒 | nạch | bệnh | 病:bệnh, 疼:đau, 疗:chữa
+r 阝 | phụ, ấp | gò đất; thành ấp | 院:viện, 都:đều, 部:bộ, 邮:bưu
+r 田 | điền | ruộng | 男:nam, 电:điện, 留:lưu, 福:phúc
+r 囗 | vi | bao quanh | 国:nước, 回:về, 因:vì, 四:bốn
