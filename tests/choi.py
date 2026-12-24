@@ -1,7 +1,8 @@
 """Tự chơi trọn các bài học như người dùng, cố ý trả lời sai một số câu.
 
-python tests/choi.py [chromium|webkit] [chặng ...]     ví dụ: python tests/choi.py webkit 0 1
-Báo lỗi nếu: có lỗi JavaScript, kẹt ở một bước, thiếu tiếng, tràn ngang, nút bị che, hoặc bài không lưu.
+python tests/choi.py [chromium|webkit] [chặng ...]     ví dụ: python tests/choi.py webkit 0 1     (p = luyện phát âm)
+Báo lỗi nếu: có lỗi JavaScript, kẹt ở một bước, thiếu tiếng, tràn ngang, nút bị che, bài không lưu,
+hoặc đáp án có từ người học chưa gặp.
 """
 import json, sys, time
 from chung import *
@@ -19,6 +20,7 @@ async (sai) => {
     const nut = qa('.chon'), chu = nut.map(n => n.textContent);
     if (new Set(chu).size !== chu.length) ra.loi.push('lựa chọn trùng: ' + chu.join(' | '));
     if (nut.length < 2) ra.loi.push('ít lựa chọn');
+    if (c.bai && b.biet) { const la = NH.filter(w => !(b.biet.includes(w.i) || BAI.get(w.l).stt < c.bai.stt)); if (la.length) ra.loi.push('đáp án có từ chưa học: ' + la.map(w => w.z)); }
     // thử sai: bấm một nút rồi xem app tô nút nào đúng
     nut[sai ? 1 : 0].click();
     if (qa('.la-dung').length !== 1) ra.loi.push('số đáp án đúng: ' + qa('.la-dung').length);
@@ -44,11 +46,12 @@ async (sai) => {
   return ra;
 }
 """
+NGHE = "window.NH=[];{const o=nhieu;nhieu=(...a)=>(NH=o(...a));}0"      # nghe lén các từ gây nhiễu app chọn
 may = next((a for a in sys.argv[1:] if a in ("chromium", "webkit")), "chromium")
-chang = [a for a in sys.argv[1:] if a.isdigit()] or list("0123456")
+chang = [a for a in sys.argv[1:] if a.isdigit() or a == "p"] or list("p0123456")
 hong = 0
 with trang(may, 360, 640, DA_BAT) as t:
-    t.goto(t.goc); bai = t.evaluate("D.bai.map(b=>b.id)")
+    t.goto(t.goc); bai = t.evaluate("[...D.bai,...D.am].map(b=>b.id)"); t.evaluate(NGHE)
     for id in [b for b in bai if b[0] in chang]:
         t.goto(t.goc + "#bai/" + id); t.wait_for_selector(".choi"); buoc, loi, kieu, t0 = 0, [], {}, time.time()
         t.evaluate("clearInterval(CH.dem)")

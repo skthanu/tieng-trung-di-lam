@@ -5,17 +5,15 @@ w 您 | nín | | ông, bà, anh, chị (lịch sự) | 您 好！ | Chào anh/ch
 w 早上 | zǎo shang | tảo thượng | buổi sáng | 早上 好！ | Chào buổi sáng!
 w 你们 | nǐ men | | các bạn | 你们 好！ | Chào các bạn!
 w 大家 | dà jiā | đại gia | mọi người | 大家 好！ | Chào mọi người!
-w 吗 | ma | | … không? (đặt cuối câu hỏi) | 你 忙 吗？ | Bạn có bận không?
 w 也 | yě | dã | cũng | 我 也 很 忙。 | Tôi cũng rất bận.
 w 呢 | ne | | còn … thì sao? | 我 很 好，你 呢？ | Tôi khỏe, còn bạn?
 w 累 | lèi | lụy | mệt | 我 不 累。 | Tôi không mệt.
-m Thêm 吗 là thành câu hỏi | Giữ nguyên câu kể, đặt 吗 vào cuối. Trật tự từ không đổi, giống hệt thêm “không?” trong tiếng Việt.
-e 你 累。 | Bạn mệt.
-e 你 累 吗？ | Bạn có mệt không?
-e 他 也 忙 吗？ | Anh ấy cũng bận à?
-m Tả tính chất thì không dùng 是 | Tiếng Việt nói “tôi rất khỏe”, tiếng Trung cũng vậy: 我很好. Đừng chen 是 vào giữa. Khi khẳng định thường có 很 đứng trước tính từ.
-e 我 很 好。 | Tôi khỏe.
-e 茶 很 好。 | Trà ngon lắm.
+m Thêm 也 để nói “cũng” | 也 đứng ngay trước 很, 不 và việc được nói tới, như chữ “cũng”.
+e 我 也 很 忙。 | Tôi cũng rất bận.
+e 他 也 不 去。 | Anh ấy cũng không đi.
+m Hỏi lại cho gọn với 呢 | Trả lời xong, thêm 你呢 là hỏi ngược lại được, khỏi nhắc lại cả câu.
+e 我 很 好，你 呢？ | Tôi khỏe, còn bạn?
+e 我 不 累，你 呢？ | Tôi không mệt, còn bạn?
 d Sáng đầu tiên, Minh gặp Phương ở cửa văn phòng.
 阮明: 早上 好！你 好 吗？ | Chào buổi sáng! Bạn khỏe không?
 林芳: 我 很 好，谢谢。你 呢？ | Mình khỏe, cảm ơn. Còn bạn?

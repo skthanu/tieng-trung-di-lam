@@ -11,8 +11,12 @@ class H(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 
 
+class May(http.server.ThreadingHTTPServer):
+    request_queue_size = 128      # một màn có thể xin vài chục hình cùng lúc
+
+
 def server():
-    s = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, directory=str(ROOT)))
+    s = May(("127.0.0.1", 0), functools.partial(H, directory=str(ROOT)))
     threading.Thread(target=s.serve_forever, daemon=True).start()
     return s, f"http://127.0.0.1:{s.server_address[1]}/"
 

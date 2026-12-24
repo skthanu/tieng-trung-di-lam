@@ -1,26 +1,4 @@
 {
-"wf6a6671fa": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"你",
-"nǐ"
-]
-],
-"kind": "w"
-},
-"w60bb21a81": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"好",
-"hǎo"
-]
-],
-"kind": "w"
-},
 "w89ad27de9": {
 "pack": "tu0",
 "voice": "phuong",
@@ -28,137 +6,6 @@
 [
 "你好",
 "nǐ hǎo"
-]
-],
-"kind": "w"
-},
-"c724a76a6b": {
-"pack": "bai0.1",
-"voice": "lan",
-"sent": [
-[
-"你好",
-"nǐ hǎo"
-],
-"！"
-],
-"kind": "c"
-},
-"w528cea618": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"妈妈",
-"mā ma"
-]
-],
-"kind": "w"
-},
-"wbf36559c1": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"爸爸",
-"bà ba"
-]
-],
-"kind": "w"
-},
-"wff89e1c5f": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"不",
-"bù"
-]
-],
-"kind": "w"
-},
-"w5931a4bbf": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"大",
-"dà"
-]
-],
-"kind": "w"
-},
-"w6b2d82725": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"他",
-"tā"
-]
-],
-"kind": "w"
-},
-"cb4971b4da": {
-"pack": "bai0.2",
-"voice": "lan",
-"sent": [
-[
-"他",
-"tā"
-],
-[
-"不",
-"bú"
-],
-[
-"大",
-"dà"
-],
-"。"
-],
-"kind": "c"
-},
-"w0fe1c0381": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"哥哥",
-"gē ge"
-]
-],
-"kind": "w"
-},
-"wb4c8c039c": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"弟弟",
-"dì di"
-]
-],
-"kind": "w"
-},
-"w0bcb5fd07": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"喝",
-"hē"
-]
-],
-"kind": "w"
-},
-"wd55a6890b": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"八",
-"bā"
 ]
 ],
 "kind": "w"
@@ -174,112 +21,182 @@
 ],
 "kind": "w"
 },
-"c3bfe22280": {
-"pack": "bai0.3",
-"voice": "lan",
+"w4824dc3b2": {
+"pack": "tu0",
+"voice": "phuong",
 "sent": [
 [
-"谢谢",
-"xiè xie"
+"再见",
+"zài jiàn"
+]
 ],
+"kind": "w"
+},
+"w0edc2af50": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"不客气",
+"bú kè qi"
+]
+],
+"kind": "w"
+},
+"w811ed0f2b": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"对不起",
+"duì bu qǐ"
+]
+],
+"kind": "w"
+},
+"w41ac12729": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"没关系",
+"méi guān xi"
+]
+],
+"kind": "w"
+},
+"wd3e01e4b3": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"我",
+"wǒ"
+]
+],
+"kind": "w"
+},
+"wf6a6671fa": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
 [
 "你",
 "nǐ"
-],
-"！"
-],
-"kind": "c"
-},
-"w6695bc118": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"小",
-"xiǎo"
 ]
 ],
 "kind": "w"
 },
-"w4b05dfe60": {
+"w862d7182c": {
 "pack": "tu0",
 "voice": "phuong",
 "sent": [
 [
-"去",
-"qù"
+"很",
+"hěn"
 ]
 ],
 "kind": "w"
 },
-"c563634722": {
+"w60bb21a81": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"好",
+"hǎo"
+]
+],
+"kind": "w"
+},
+"c2ec84245a": {
 "pack": "bai0.3",
 "voice": "lan",
 "sent": [
 [
-"他",
-"tā"
+"我",
+"wǒ"
 ],
 [
-"不",
-"bú"
+"很",
+"hěn"
 ],
 [
-"去",
-"qù"
+"好",
+"hǎo"
 ],
 "。"
 ],
 "kind": "c"
 },
-"w83d82b494": {
+"w0bcb5fd07": {
 "pack": "tu0",
 "voice": "phuong",
 "sent": [
 [
-"七",
-"qī"
+"喝",
+"hē"
 ]
 ],
 "kind": "w"
 },
-"wdf3e35f4a": {
+"w43b68b7d5": {
 "pack": "tu0",
 "voice": "phuong",
 "sent": [
 [
-"九",
-"jiǔ"
+"茶",
+"chá"
 ]
 ],
 "kind": "w"
 },
-"wce95180c1": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"是",
-"shì"
-]
-],
-"kind": "w"
-},
-"c9f8a07881": {
+"c82d6a0bc3": {
 "pack": "bai0.4",
 "voice": "lan",
 "sent": [
 [
-"他",
-"tā"
+"我",
+"wǒ"
 ],
 [
-"是",
-"shì"
+"喝",
+"hē"
 ],
 [
-"哥哥",
-"gē ge"
+"茶",
+"chá"
+],
+"。"
+],
+"kind": "c"
+},
+"w23ea5974f": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"水",
+"shuǐ"
+]
+],
+"kind": "w"
+},
+"cc01de5d7b": {
+"pack": "bai0.4",
+"voice": "lan",
+"sent": [
+[
+"我",
+"wǒ"
+],
+[
+"喝",
+"hē"
+],
+[
+"水",
+"shuǐ"
 ],
 "。"
 ],
@@ -296,36 +213,100 @@
 ],
 "kind": "w"
 },
-"w43b68b7d5": {
+"wff89e1c5f": {
 "pack": "tu0",
 "voice": "phuong",
 "sent": [
 [
-"茶",
-"chá"
+"不",
+"bù"
 ]
 ],
 "kind": "w"
 },
-"c570b692bc": {
-"pack": "bai0.4",
+"c6a338bd20": {
+"pack": "bai0.5",
 "voice": "lan",
 "sent": [
 [
-"他",
-"tā"
+"我",
+"wǒ"
 ],
 [
-"喝",
-"hē"
+"不",
+"bù"
 ],
 [
-"茶",
-"chá"
+"吃",
+"chī"
 ],
 "。"
 ],
 "kind": "c"
+},
+"w4b05dfe60": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"去",
+"qù"
+]
+],
+"kind": "w"
+},
+"cf2f1f170a": {
+"pack": "bai0.5",
+"voice": "lan",
+"sent": [
+[
+"我",
+"wǒ"
+],
+[
+"不",
+"bú"
+],
+[
+"去",
+"qù"
+],
+"。"
+],
+"kind": "c"
+},
+"w516bbf216": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"一",
+"yī"
+]
+],
+"kind": "w"
+},
+"w63ff0c798": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"二",
+"èr"
+]
+],
+"kind": "w"
+},
+"wf564a5963": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"三",
+"sān"
+]
+],
+"kind": "w"
 },
 "w2ce02e540": {
 "pack": "tu0",
@@ -334,6 +315,61 @@
 [
 "四",
 "sì"
+]
+],
+"kind": "w"
+},
+"w5d0db5cf3": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"五",
+"wǔ"
+]
+],
+"kind": "w"
+},
+"wffece6f55": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"六",
+"liù"
+]
+],
+"kind": "w"
+},
+"w83d82b494": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"七",
+"qī"
+]
+],
+"kind": "w"
+},
+"wd55a6890b": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"八",
+"bā"
+]
+],
+"kind": "w"
+},
+"wdf3e35f4a": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"九",
+"jiǔ"
 ]
 ],
 "kind": "w"
@@ -349,24 +385,179 @@
 ],
 "kind": "w"
 },
-"wd3e01e4b3": {
+"wbf36559c1": {
 "pack": "tu0",
 "voice": "phuong",
 "sent": [
 [
-"我",
-"wǒ"
+"爸爸",
+"bà ba"
 ]
 ],
 "kind": "w"
 },
-"c9602d2c76": {
-"pack": "bai0.5",
+"c2f3c9c16b": {
+"pack": "bai0.8",
 "voice": "lan",
 "sent": [
 [
-"我",
-"wǒ"
+"爸爸",
+"bà ba"
+],
+[
+"喝",
+"hē"
+],
+[
+"茶",
+"chá"
+],
+"。"
+],
+"kind": "c"
+},
+"w528cea618": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"妈妈",
+"mā ma"
+]
+],
+"kind": "w"
+},
+"c920f754f8": {
+"pack": "bai0.8",
+"voice": "lan",
+"sent": [
+[
+"妈妈",
+"mā ma"
+],
+[
+"很",
+"hěn"
+],
+[
+"好",
+"hǎo"
+],
+"。"
+],
+"kind": "c"
+},
+"w0fe1c0381": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"哥哥",
+"gē ge"
+]
+],
+"kind": "w"
+},
+"c3a2054fa8": {
+"pack": "bai0.8",
+"voice": "lan",
+"sent": [
+[
+"哥哥",
+"gē ge"
+],
+[
+"不",
+"bú"
+],
+[
+"去",
+"qù"
+],
+"。"
+],
+"kind": "c"
+},
+"wb4c8c039c": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"弟弟",
+"dì di"
+]
+],
+"kind": "w"
+},
+"c750568375": {
+"pack": "bai0.8",
+"voice": "lan",
+"sent": [
+[
+"弟弟",
+"dì di"
+],
+[
+"喝",
+"hē"
+],
+[
+"水",
+"shuǐ"
+],
+"。"
+],
+"kind": "c"
+},
+"w6b2d82725": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"他",
+"tā"
+]
+],
+"kind": "w"
+},
+"c563634722": {
+"pack": "bai0.9",
+"voice": "lan",
+"sent": [
+[
+"他",
+"tā"
+],
+[
+"不",
+"bú"
+],
+[
+"去",
+"qù"
+],
+"。"
+],
+"kind": "c"
+},
+"wce95180c1": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"是",
+"shì"
+]
+],
+"kind": "w"
+},
+"c9f8a07881": {
+"pack": "bai0.9",
+"voice": "lan",
+"sent": [
+[
+"他",
+"tā"
 ],
 [
 "是",
@@ -380,47 +571,90 @@
 ],
 "kind": "c"
 },
-"wc816138ad": {
+"wbe0a30d02": {
 "pack": "tu0",
 "voice": "phuong",
 "sent": [
 [
-"早",
-"zǎo"
+"个",
+"gè"
 ]
 ],
 "kind": "w"
 },
-"c05c641193": {
-"pack": "bai0.5",
+"c2c0272e33": {
+"pack": "bai0.9",
 "voice": "lan",
 "sent": [
 [
-"早",
-"zǎo"
+"一",
+"yí"
 ],
-"！"
+[
+"个",
+"ge"
+],
+[
+"哥哥",
+"gē ge"
+]
 ],
 "kind": "c"
 },
-"w862d7182c": {
+"w5931a4bbf": {
 "pack": "tu0",
 "voice": "phuong",
 "sent": [
 [
-"很",
-"hěn"
+"大",
+"dà"
 ]
 ],
 "kind": "w"
 },
-"c040a717ba": {
-"pack": "bai0.5",
+"cc4d154fa2": {
+"pack": "bai0.10",
 "voice": "lan",
 "sent": [
 [
 "他",
 "tā"
+],
+[
+"大",
+"dà"
+],
+"，",
+[
+"我",
+"wǒ"
+],
+[
+"小",
+"xiǎo"
+],
+"。"
+],
+"kind": "c"
+},
+"w6695bc118": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"小",
+"xiǎo"
+]
+],
+"kind": "w"
+},
+"cd40ffa9e7": {
+"pack": "bai0.10",
+"voice": "lan",
+"sent": [
+[
+"弟弟",
+"dì di"
 ],
 [
 "很",
@@ -446,7 +680,7 @@
 "kind": "w"
 },
 "c6a73da28f": {
-"pack": "bai0.5",
+"pack": "bai0.10",
 "voice": "lan",
 "sent": [
 [
@@ -465,179 +699,45 @@
 ],
 "kind": "c"
 },
-"w23ea5974f": {
+"wc816138ad": {
 "pack": "tu0",
 "voice": "phuong",
 "sent": [
 [
-"水",
-"shuǐ"
+"早",
+"zǎo"
 ]
 ],
 "kind": "w"
 },
-"cc01de5d7b": {
-"pack": "bai0.5",
+"w8dbe39510": {
+"pack": "tu0",
+"voice": "phuong",
+"sent": [
+[
+"吗",
+"ma"
+]
+],
+"kind": "w"
+},
+"c68fb8df99": {
+"pack": "bai0.11",
 "voice": "lan",
 "sent": [
 [
-"我",
-"wǒ"
+"你",
+"nǐ"
 ],
 [
-"喝",
-"hē"
+"忙",
+"máng"
 ],
 [
-"水",
-"shuǐ"
+"吗",
+"ma"
 ],
-"。"
-],
-"kind": "c"
-},
-"w63ff0c798": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"二",
-"èr"
-]
-],
-"kind": "w"
-},
-"w516bbf216": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"一",
-"yī"
-]
-],
-"kind": "w"
-},
-"wbe0a30d02": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"个",
-"gè"
-]
-],
-"kind": "w"
-},
-"ce03914d58": {
-"pack": "bai0.6",
-"voice": "lan",
-"sent": [
-[
-"一",
-"yí"
-],
-[
-"个",
-"ge"
-],
-[
-"哥哥",
-"gē ge"
-],
-"。"
-],
-"kind": "c"
-},
-"w811ed0f2b": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"对不起",
-"duì bu qǐ"
-]
-],
-"kind": "w"
-},
-"cf3628f336": {
-"pack": "bai0.6",
-"voice": "lan",
-"sent": [
-[
-"对不起",
-"duì bu qǐ"
-],
-"！"
-],
-"kind": "c"
-},
-"w41ac12729": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"没关系",
-"méi guān xi"
-]
-],
-"kind": "w"
-},
-"c8b5d33d9d": {
-"pack": "bai0.6",
-"voice": "lan",
-"sent": [
-[
-"没关系",
-"méi guān xi"
-],
-"！"
-],
-"kind": "c"
-},
-"w0edc2af50": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"不客气",
-"bú kè qi"
-]
-],
-"kind": "w"
-},
-"c342c2f2bf": {
-"pack": "bai0.6",
-"voice": "lan",
-"sent": [
-[
-"不客气",
-"bú kè qi"
-],
-"！"
-],
-"kind": "c"
-},
-"w4824dc3b2": {
-"pack": "tu0",
-"voice": "phuong",
-"sent": [
-[
-"再见",
-"zài jiàn"
-]
-],
-"kind": "w"
-},
-"c95b9bbefa": {
-"pack": "bai0.6",
-"voice": "lan",
-"sent": [
-[
-"再见",
-"zài jiàn"
-],
-"！"
+"？"
 ],
 "kind": "c"
 },
@@ -746,37 +846,6 @@
 "hǎo"
 ],
 "！"
-],
-"kind": "c"
-},
-"w8dbe39510": {
-"pack": "tu1",
-"voice": "phuong",
-"sent": [
-[
-"吗",
-"ma"
-]
-],
-"kind": "w"
-},
-"c68fb8df99": {
-"pack": "bai1.1",
-"voice": "lan",
-"sent": [
-[
-"你",
-"nǐ"
-],
-[
-"忙",
-"máng"
-],
-[
-"吗",
-"ma"
-],
-"？"
 ],
 "kind": "c"
 },
@@ -2766,96 +2835,6 @@
 "ba"
 ],
 "！"
-],
-"kind": "c"
-},
-"wf564a5963": {
-"pack": "tu2",
-"voice": "phuong",
-"sent": [
-[
-"三",
-"sān"
-]
-],
-"kind": "w"
-},
-"ca94b208c6": {
-"pack": "bai2.1",
-"voice": "lan",
-"sent": [
-[
-"三",
-"sān"
-],
-[
-"个",
-"ge"
-],
-[
-"人",
-"rén"
-]
-],
-"kind": "c"
-},
-"w5d0db5cf3": {
-"pack": "tu2",
-"voice": "phuong",
-"sent": [
-[
-"五",
-"wǔ"
-]
-],
-"kind": "w"
-},
-"c3acba6eb2": {
-"pack": "bai2.1",
-"voice": "lan",
-"sent": [
-[
-"五",
-"wǔ"
-],
-[
-"个",
-"ge"
-],
-[
-"人",
-"rén"
-]
-],
-"kind": "c"
-},
-"wffece6f55": {
-"pack": "tu2",
-"voice": "phuong",
-"sent": [
-[
-"六",
-"liù"
-]
-],
-"kind": "w"
-},
-"c0db5ccfd2": {
-"pack": "bai2.1",
-"voice": "lan",
-"sent": [
-[
-"六",
-"liù"
-],
-[
-"个",
-"ge"
-],
-[
-"人",
-"rén"
-]
 ],
 "kind": "c"
 },
@@ -13767,644 +13746,104 @@
 ],
 "kind": "c"
 },
-"s-ma1": {
-"pack": "am",
-"voice": "am",
-"sent": "ma1",
-"kind": "s"
-},
-"s-ma2": {
-"pack": "am",
-"voice": "am",
-"sent": "ma2",
-"kind": "s"
-},
-"s-ma3": {
-"pack": "am",
-"voice": "am",
-"sent": "ma3",
-"kind": "s"
-},
-"s-ma4": {
-"pack": "am",
-"voice": "am",
-"sent": "ma4",
-"kind": "s"
-},
-"s-ba1": {
-"pack": "am",
-"voice": "am",
-"sent": "ba1",
-"kind": "s"
-},
-"s-ba2": {
-"pack": "am",
-"voice": "am",
-"sent": "ba2",
-"kind": "s"
-},
-"s-ba3": {
-"pack": "am",
-"voice": "am",
-"sent": "ba3",
-"kind": "s"
-},
-"s-ba4": {
-"pack": "am",
-"voice": "am",
-"sent": "ba4",
-"kind": "s"
-},
-"s-yi1": {
-"pack": "am",
-"voice": "am",
-"sent": "yi1",
-"kind": "s"
-},
-"s-yi2": {
-"pack": "am",
-"voice": "am",
-"sent": "yi2",
-"kind": "s"
-},
-"s-yi3": {
-"pack": "am",
-"voice": "am",
-"sent": "yi3",
-"kind": "s"
-},
-"s-yi4": {
-"pack": "am",
-"voice": "am",
-"sent": "yi4",
-"kind": "s"
-},
-"s-wu1": {
-"pack": "am",
-"voice": "am",
-"sent": "wu1",
-"kind": "s"
-},
-"s-wu2": {
-"pack": "am",
-"voice": "am",
-"sent": "wu2",
-"kind": "s"
-},
-"s-wu3": {
-"pack": "am",
-"voice": "am",
-"sent": "wu3",
-"kind": "s"
-},
-"s-wu4": {
-"pack": "am",
-"voice": "am",
-"sent": "wu4",
-"kind": "s"
-},
-"s-da1": {
-"pack": "am",
-"voice": "am",
-"sent": "da1",
-"kind": "s"
-},
-"s-da2": {
-"pack": "am",
-"voice": "am",
-"sent": "da2",
-"kind": "s"
-},
-"s-da3": {
-"pack": "am",
-"voice": "am",
-"sent": "da3",
-"kind": "s"
-},
-"s-da4": {
-"pack": "am",
-"voice": "am",
-"sent": "da4",
-"kind": "s"
-},
-"s-pa1": {
-"pack": "am",
-"voice": "am",
-"sent": "pa1",
-"kind": "s"
-},
-"s-ta1": {
-"pack": "am",
-"voice": "am",
-"sent": "ta1",
-"kind": "s"
-},
-"s-ge1": {
-"pack": "am",
-"voice": "am",
-"sent": "ge1",
-"kind": "s"
-},
-"s-ke1": {
-"pack": "am",
-"voice": "am",
-"sent": "ke1",
-"kind": "s"
-},
-"s-bi3": {
-"pack": "am",
-"voice": "am",
-"sent": "bi3",
-"kind": "s"
-},
-"s-pi3": {
-"pack": "am",
-"voice": "am",
-"sent": "pi3",
-"kind": "s"
-},
-"s-du4": {
-"pack": "am",
-"voice": "am",
-"sent": "du4",
-"kind": "s"
-},
-"s-tu4": {
-"pack": "am",
-"voice": "am",
-"sent": "tu4",
-"kind": "s"
-},
-"s-gu3": {
-"pack": "am",
-"voice": "am",
-"sent": "gu3",
-"kind": "s"
-},
-"s-ku3": {
-"pack": "am",
-"voice": "am",
-"sent": "ku3",
-"kind": "s"
-},
-"s-bo1": {
-"pack": "am",
-"voice": "am",
-"sent": "bo1",
-"kind": "s"
-},
-"s-po1": {
-"pack": "am",
-"voice": "am",
-"sent": "po1",
-"kind": "s"
-},
-"s-he1": {
-"pack": "am",
-"voice": "am",
-"sent": "he1",
-"kind": "s"
-},
-"s-di4": {
-"pack": "am",
-"voice": "am",
-"sent": "di4",
-"kind": "s"
-},
-"s-ti4": {
-"pack": "am",
-"voice": "am",
-"sent": "ti4",
-"kind": "s"
-},
-"s-bu4": {
-"pack": "am",
-"voice": "am",
-"sent": "bu4",
-"kind": "s"
-},
-"s-pu4": {
-"pack": "am",
-"voice": "am",
-"sent": "pu4",
-"kind": "s"
-},
-"s-ji1": {
-"pack": "am",
-"voice": "am",
-"sent": "ji1",
-"kind": "s"
-},
-"s-qi1": {
-"pack": "am",
-"voice": "am",
-"sent": "qi1",
-"kind": "s"
-},
-"s-xi1": {
-"pack": "am",
-"voice": "am",
-"sent": "xi1",
-"kind": "s"
-},
-"s-ju3": {
-"pack": "am",
-"voice": "am",
-"sent": "ju3",
-"kind": "s"
-},
-"s-qu3": {
-"pack": "am",
-"voice": "am",
-"sent": "qu3",
-"kind": "s"
-},
-"s-xu1": {
-"pack": "am",
-"voice": "am",
-"sent": "xu1",
-"kind": "s"
-},
-"s-ju1": {
-"pack": "am",
-"voice": "am",
-"sent": "ju1",
-"kind": "s"
-},
-"s-jian4": {
-"pack": "am",
-"voice": "am",
-"sent": "jian4",
-"kind": "s"
-},
-"s-qian4": {
-"pack": "am",
-"voice": "am",
-"sent": "qian4",
-"kind": "s"
-},
-"s-xiao3": {
-"pack": "am",
-"voice": "am",
-"sent": "xiao3",
-"kind": "s"
-},
-"s-jiao3": {
-"pack": "am",
-"voice": "am",
-"sent": "jiao3",
-"kind": "s"
-},
-"s-jie1": {
-"pack": "am",
-"voice": "am",
-"sent": "jie1",
-"kind": "s"
-},
-"s-qie1": {
-"pack": "am",
-"voice": "am",
-"sent": "qie1",
-"kind": "s"
-},
-"s-qu4": {
-"pack": "am",
-"voice": "am",
-"sent": "qu4",
-"kind": "s"
-},
-"s-chu4": {
-"pack": "am",
-"voice": "am",
-"sent": "chu4",
-"kind": "s"
-},
-"s-xue2": {
-"pack": "am",
-"voice": "am",
-"sent": "xue2",
-"kind": "s"
-},
-"s-jue2": {
-"pack": "am",
-"voice": "am",
-"sent": "jue2",
-"kind": "s"
-},
-"s-jiu3": {
-"pack": "am",
-"voice": "am",
-"sent": "jiu3",
-"kind": "s"
-},
-"s-xiu3": {
-"pack": "am",
-"voice": "am",
-"sent": "xiu3",
-"kind": "s"
-},
-"s-zhi1": {
-"pack": "am",
-"voice": "am",
-"sent": "zhi1",
-"kind": "s"
-},
-"s-chi1": {
-"pack": "am",
-"voice": "am",
-"sent": "chi1",
-"kind": "s"
-},
-"s-zi1": {
-"pack": "am",
-"voice": "am",
-"sent": "zi1",
-"kind": "s"
-},
-"s-ci1": {
-"pack": "am",
-"voice": "am",
-"sent": "ci1",
-"kind": "s"
-},
-"s-shi1": {
-"pack": "am",
-"voice": "am",
-"sent": "shi1",
-"kind": "s"
-},
-"s-si1": {
-"pack": "am",
-"voice": "am",
-"sent": "si1",
-"kind": "s"
-},
-"s-shi4": {
-"pack": "am",
-"voice": "am",
-"sent": "shi4",
-"kind": "s"
-},
-"s-si4": {
-"pack": "am",
-"voice": "am",
-"sent": "si4",
-"kind": "s"
-},
-"s-zhu1": {
-"pack": "am",
-"voice": "am",
-"sent": "zhu1",
-"kind": "s"
-},
-"s-chu1": {
-"pack": "am",
-"voice": "am",
-"sent": "chu1",
-"kind": "s"
-},
-"s-za2": {
-"pack": "am",
-"voice": "am",
-"sent": "za2",
-"kind": "s"
-},
-"s-zha2": {
-"pack": "am",
-"voice": "am",
-"sent": "zha2",
-"kind": "s"
-},
-"s-cha2": {
-"pack": "am",
-"voice": "am",
-"sent": "cha2",
-"kind": "s"
-},
-"s-ru4": {
-"pack": "am",
-"voice": "am",
-"sent": "ru4",
-"kind": "s"
-},
-"s-lu4": {
-"pack": "am",
-"voice": "am",
-"sent": "lu4",
-"kind": "s"
-},
-"s-shan1": {
-"pack": "am",
-"voice": "am",
-"sent": "shan1",
-"kind": "s"
-},
-"s-shang1": {
-"pack": "am",
-"voice": "am",
-"sent": "shang1",
-"kind": "s"
-},
-"s-men2": {
-"pack": "am",
-"voice": "am",
-"sent": "men2",
-"kind": "s"
-},
-"s-meng2": {
-"pack": "am",
-"voice": "am",
-"sent": "meng2",
-"kind": "s"
-},
-"s-hou4": {
-"pack": "am",
-"voice": "am",
-"sent": "hou4",
-"kind": "s"
-},
-"s-huo4": {
-"pack": "am",
-"voice": "am",
-"sent": "huo4",
-"kind": "s"
-},
-"s-hai2": {
-"pack": "am",
-"voice": "am",
-"sent": "hai2",
-"kind": "s"
-},
-"s-hei1": {
-"pack": "am",
-"voice": "am",
-"sent": "hei1",
-"kind": "s"
-},
-"s-gong1": {
-"pack": "am",
-"voice": "am",
-"sent": "gong1",
-"kind": "s"
-},
-"s-gang1": {
-"pack": "am",
-"voice": "am",
-"sent": "gang1",
-"kind": "s"
-},
-"s-min2": {
-"pack": "am",
-"voice": "am",
-"sent": "min2",
-"kind": "s"
-},
-"s-ming2": {
-"pack": "am",
-"voice": "am",
-"sent": "ming2",
-"kind": "s"
-},
-"s-dou1": {
-"pack": "am",
-"voice": "am",
-"sent": "dou1",
-"kind": "s"
-},
-"s-duo1": {
-"pack": "am",
-"voice": "am",
-"sent": "duo1",
-"kind": "s"
-},
-"s-shui3": {
-"pack": "am",
-"voice": "am",
-"sent": "shui3",
-"kind": "s"
-},
-"s-shou3": {
-"pack": "am",
-"voice": "am",
-"sent": "shou3",
-"kind": "s"
-},
-"s-lun2": {
-"pack": "am",
-"voice": "am",
-"sent": "lun2",
-"kind": "s"
-},
-"s-long2": {
-"pack": "am",
-"voice": "am",
-"sent": "long2",
-"kind": "s"
-},
-"s-gan1": {
-"pack": "am",
-"voice": "am",
-"sent": "gan1",
-"kind": "s"
-},
-"s-mai3": {
-"pack": "am",
-"voice": "am",
-"sent": "mai3",
-"kind": "s"
-},
-"s-mai4": {
-"pack": "am",
-"voice": "am",
-"sent": "mai4",
-"kind": "s"
-},
-"s-tang1": {
-"pack": "am",
-"voice": "am",
-"sent": "tang1",
-"kind": "s"
-},
-"s-tang2": {
-"pack": "am",
-"voice": "am",
-"sent": "tang2",
-"kind": "s"
-},
-"s-shui4": {
-"pack": "am",
-"voice": "am",
-"sent": "shui4",
-"kind": "s"
-},
-"s-qing3": {
-"pack": "am",
-"voice": "am",
-"sent": "qing3",
-"kind": "s"
-},
-"s-qing2": {
-"pack": "am",
-"voice": "am",
-"sent": "qing2",
-"kind": "s"
-},
-"s-wen4": {
-"pack": "am",
-"voice": "am",
-"sent": "wen4",
-"kind": "s"
-},
-"s-wen2": {
-"pack": "am",
-"voice": "am",
-"sent": "wen2",
-"kind": "s"
-},
-"s-xiang3": {
-"pack": "am",
-"voice": "am",
-"sent": "xiang3",
-"kind": "s"
-},
-"s-xiang4": {
-"pack": "am",
-"voice": "am",
-"sent": "xiang4",
-"kind": "s"
-},
-"s-ji3": {
-"pack": "am",
-"voice": "am",
-"sent": "ji3",
-"kind": "s"
-},
-"s-yan2": {
-"pack": "am",
-"voice": "am",
-"sent": "yan2",
-"kind": "s"
-},
-"s-yan1": {
-"pack": "am",
-"voice": "am",
-"sent": "yan1",
-"kind": "s"
-},
-"s-hua1": {
-"pack": "am",
-"voice": "am",
-"sent": "hua1",
-"kind": "s"
-},
-"s-hua4": {
-"pack": "am",
-"voice": "am",
-"sent": "hua4",
-"kind": "s"
-},
-"c4b4776b84": {
-"pack": "bai1.1",
+"cb250966ae": {
+"pack": "bai0.1",
+"voice": "phuong",
+"sent": [
+[
+"你好",
+"nǐ hǎo"
+],
+"！"
+],
+"kind": "c"
+},
+"c8bd00571e": {
+"pack": "bai0.1",
+"voice": "minh",
+"sent": [
+[
+"你好",
+"nǐ hǎo"
+],
+"！"
+],
+"kind": "c"
+},
+"c52dafc1a3": {
+"pack": "bai0.1",
+"voice": "phuong",
+"sent": [
+[
+"谢谢",
+"xiè xie"
+],
+"！"
+],
+"kind": "c"
+},
+"c5ee7f1d3f": {
+"pack": "bai0.1",
+"voice": "minh",
+"sent": [
+[
+"再见",
+"zài jiàn"
+],
+"！"
+],
+"kind": "c"
+},
+"c8b535031f": {
+"pack": "bai0.1",
+"voice": "phuong",
+"sent": [
+[
+"再见",
+"zài jiàn"
+],
+"！"
+],
+"kind": "c"
+},
+"cda68bd942": {
+"pack": "bai0.2",
+"voice": "minh",
+"sent": [
+[
+"不客气",
+"bú kè qi"
+],
+"！"
+],
+"kind": "c"
+},
+"c3d508e0dd": {
+"pack": "bai0.2",
+"voice": "minh",
+"sent": [
+[
+"对不起",
+"duì bu qǐ"
+],
+"！"
+],
+"kind": "c"
+},
+"c6c348823d": {
+"pack": "bai0.2",
+"voice": "phuong",
+"sent": [
+[
+"没关系",
+"méi guān xi"
+],
+"！"
+],
+"kind": "c"
+},
+"ccd52dea0e": {
+"pack": "bai0.3",
 "voice": "lan",
 "sent": [
 [
@@ -14412,15 +13851,77 @@
 "nǐ"
 ],
 [
-"累",
-"lèi"
+"很",
+"hěn"
+],
+[
+"好",
+"hǎo"
 ],
 "。"
 ],
 "kind": "c"
 },
-"c7c15913bc": {
-"pack": "bai1.1",
+"cc3433c808": {
+"pack": "bai0.3",
+"voice": "phuong",
+"sent": [
+[
+"你好",
+"nǐ hǎo"
+],
+"！",
+[
+"谢谢",
+"xiè xie"
+],
+[
+"你",
+"nǐ"
+],
+"！"
+],
+"kind": "c"
+},
+"c335728d2a": {
+"pack": "bai0.3",
+"voice": "phuong",
+"sent": [
+[
+"你",
+"nǐ"
+],
+[
+"很",
+"hěn"
+],
+[
+"好",
+"hǎo"
+],
+"！"
+],
+"kind": "c"
+},
+"c2d8c92f50": {
+"pack": "bai0.3",
+"voice": "minh",
+"sent": [
+[
+"谢谢",
+"xiè xie"
+],
+"！",
+[
+"再见",
+"zài jiàn"
+],
+"！"
+],
+"kind": "c"
+},
+"c179a00df0": {
+"pack": "bai0.4",
 "voice": "lan",
 "sent": [
 [
@@ -14428,19 +13929,462 @@
 "nǐ"
 ],
 [
-"累",
-"lèi"
+"喝",
+"hē"
 ],
 [
-"吗",
-"ma"
+"水",
+"shuǐ"
+],
+"。"
+],
+"kind": "c"
+},
+"cab5e01eae": {
+"pack": "bai0.4",
+"voice": "minh",
+"sent": [
+[
+"你",
+"nǐ"
+],
+[
+"喝",
+"hē"
+],
+[
+"茶",
+"chá"
 ],
 "？"
 ],
 "kind": "c"
 },
-"cd9235d792": {
-"pack": "bai1.1",
+"c86e143b05": {
+"pack": "bai0.4",
+"voice": "phuong",
+"sent": [
+[
+"谢谢",
+"xiè xie"
+],
+"！",
+[
+"我",
+"wǒ"
+],
+[
+"喝",
+"hē"
+],
+[
+"水",
+"shuǐ"
+],
+"。"
+],
+"kind": "c"
+},
+"c4778277e6": {
+"pack": "bai0.4",
+"voice": "minh",
+"sent": [
+[
+"好",
+"hǎo"
+],
+"！"
+],
+"kind": "c"
+},
+"ce9795c451": {
+"pack": "bai0.4",
+"voice": "phuong",
+"sent": [
+[
+"谢谢",
+"xiè xie"
+],
+[
+"你",
+"nǐ"
+],
+"！"
+],
+"kind": "c"
+},
+"caf3792c20": {
+"pack": "bai0.5",
+"voice": "lan",
+"sent": [
+[
+"我",
+"wǒ"
+],
+[
+"不",
+"bù"
+],
+[
+"喝",
+"hē"
+],
+[
+"水",
+"shuǐ"
+],
+"。"
+],
+"kind": "c"
+},
+"c8ff95e683": {
+"pack": "bai0.5",
+"voice": "phuong",
+"sent": [
+[
+"你",
+"nǐ"
+],
+[
+"去",
+"qù"
+],
+[
+"不",
+"bu"
+],
+[
+"去",
+"qù"
+],
+"？"
+],
+"kind": "c"
+},
+"c096b10f09": {
+"pack": "bai0.5",
+"voice": "minh",
+"sent": [
+[
+"我",
+"wǒ"
+],
+[
+"不",
+"bú"
+],
+[
+"去",
+"qù"
+],
+"。"
+],
+"kind": "c"
+},
+"ce9aa738a3": {
+"pack": "bai0.5",
+"voice": "phuong",
+"sent": [
+[
+"你",
+"nǐ"
+],
+[
+"不",
+"bù"
+],
+[
+"吃",
+"chī"
+],
+"？"
+],
+"kind": "c"
+},
+"ce99170644": {
+"pack": "bai0.5",
+"voice": "minh",
+"sent": [
+[
+"我",
+"wǒ"
+],
+[
+"不",
+"bù"
+],
+[
+"吃",
+"chī"
+],
+"，",
+[
+"我",
+"wǒ"
+],
+[
+"喝",
+"hē"
+],
+[
+"茶",
+"chá"
+],
+"。"
+],
+"kind": "c"
+},
+"ce9b93c257": {
+"pack": "bai0.5",
+"voice": "phuong",
+"sent": [
+[
+"好",
+"hǎo"
+],
+"，",
+[
+"再见",
+"zài jiàn"
+],
+"！"
+],
+"kind": "c"
+},
+"c716b17709": {
+"pack": "bai0.6",
+"voice": "phuong",
+"sent": [
+[
+"一",
+"yī"
+],
+"，",
+[
+"二",
+"èr"
+],
+"，",
+[
+"三",
+"sān"
+],
+"。"
+],
+"kind": "c"
+},
+"c9b1fb12b5": {
+"pack": "bai0.6",
+"voice": "minh",
+"sent": [
+[
+"四",
+"sì"
+],
+"，",
+[
+"五",
+"wǔ"
+],
+"。"
+],
+"kind": "c"
+},
+"c986edfad4": {
+"pack": "bai0.6",
+"voice": "phuong",
+"sent": [
+[
+"五",
+"wǔ"
+],
+"！",
+[
+"好",
+"hǎo"
+],
+"，",
+[
+"谢谢",
+"xiè xie"
+],
+"！"
+],
+"kind": "c"
+},
+"ce57396579": {
+"pack": "bai0.7",
+"voice": "lan",
+"sent": [
+[
+"十一",
+"shí yī"
+]
+],
+"kind": "c"
+},
+"c314bd4ed3": {
+"pack": "bai0.7",
+"voice": "lan",
+"sent": [
+[
+"二十",
+"èr shí"
+]
+],
+"kind": "c"
+},
+"cfc274a94b": {
+"pack": "bai0.7",
+"voice": "lan",
+"sent": [
+[
+"九十九",
+"jiǔ shí jiǔ"
+]
+],
+"kind": "c"
+},
+"c424fc89ed": {
+"pack": "bai0.7",
+"voice": "phuong",
+"sent": [
+[
+"六",
+"liù"
+],
+"，",
+[
+"七",
+"qī"
+],
+"，",
+[
+"八",
+"bā"
+],
+"。"
+],
+"kind": "c"
+},
+"cb389ab030": {
+"pack": "bai0.7",
+"voice": "minh",
+"sent": [
+[
+"九",
+"jiǔ"
+],
+"，",
+[
+"十",
+"shí"
+],
+"！"
+],
+"kind": "c"
+},
+"c445b67342": {
+"pack": "bai0.7",
+"voice": "phuong",
+"sent": [
+[
+"十",
+"shí"
+],
+"！",
+[
+"好",
+"hǎo"
+],
+"，",
+[
+"谢谢",
+"xiè xie"
+],
+"！"
+],
+"kind": "c"
+},
+"c506a9c157": {
+"pack": "bai0.8",
+"voice": "phuong",
+"sent": [
+[
+"爸爸",
+"bà ba"
+],
+"？"
+],
+"kind": "c"
+},
+"ca8ce86ef2": {
+"pack": "bai0.8",
+"voice": "minh",
+"sent": [
+[
+"爸爸",
+"bà ba"
+],
+"。"
+],
+"kind": "c"
+},
+"c6789afd34": {
+"pack": "bai0.8",
+"voice": "phuong",
+"sent": [
+[
+"妈妈",
+"mā ma"
+],
+"？"
+],
+"kind": "c"
+},
+"c07439b113": {
+"pack": "bai0.8",
+"voice": "minh",
+"sent": [
+[
+"妈妈",
+"mā ma"
+],
+"。"
+],
+"kind": "c"
+},
+"cf4b78d887": {
+"pack": "bai0.8",
+"voice": "phuong",
+"sent": [
+[
+"哥哥",
+"gē ge"
+],
+"？"
+],
+"kind": "c"
+},
+"c1dc439418": {
+"pack": "bai0.8",
+"voice": "minh",
+"sent": [
+[
+"不",
+"bù"
+],
+"，",
+[
+"弟弟",
+"dì di"
+],
+"！"
+],
+"kind": "c"
+},
+"c3a7491a88": {
+"pack": "bai0.9",
 "voice": "lan",
 "sent": [
 [
@@ -14448,12 +14392,336 @@
 "tā"
 ],
 [
-"也",
-"yě"
+"是",
+"shì"
+],
+[
+"我",
+"wǒ"
+],
+[
+"哥哥",
+"gē ge"
+],
+"。"
+],
+"kind": "c"
+},
+"c6b8512416": {
+"pack": "bai0.9",
+"voice": "lan",
+"sent": [
+[
+"他",
+"tā"
+],
+[
+"不",
+"bú"
+],
+[
+"是",
+"shì"
+],
+[
+"我",
+"wǒ"
+],
+[
+"弟弟",
+"dì di"
+],
+"。"
+],
+"kind": "c"
+},
+"c2593a47d3": {
+"pack": "bai0.9",
+"voice": "phuong",
+"sent": [
+[
+"他",
+"tā"
+],
+[
+"是",
+"shì"
+],
+[
+"你",
+"nǐ"
+],
+[
+"哥哥",
+"gē ge"
+],
+"？"
+],
+"kind": "c"
+},
+"c416251013": {
+"pack": "bai0.9",
+"voice": "minh",
+"sent": [
+[
+"不",
+"bú"
+],
+[
+"是",
+"shì"
+],
+"，",
+[
+"他",
+"tā"
+],
+[
+"是",
+"shì"
+],
+[
+"我",
+"wǒ"
+],
+[
+"弟弟",
+"dì di"
+],
+"。"
+],
+"kind": "c"
+},
+"c39eb92f59": {
+"pack": "bai0.9",
+"voice": "phuong",
+"sent": [
+[
+"一",
+"yí"
+],
+[
+"个",
+"ge"
+],
+[
+"弟弟",
+"dì di"
+],
+"？"
+],
+"kind": "c"
+},
+"c077038ed4": {
+"pack": "bai0.9",
+"voice": "minh",
+"sent": [
+[
+"一",
+"yí"
+],
+[
+"个",
+"ge"
+],
+[
+"弟弟",
+"dì di"
+],
+"，",
+[
+"一",
+"yí"
+],
+[
+"个",
+"ge"
+],
+[
+"哥哥",
+"gē ge"
+],
+"。"
+],
+"kind": "c"
+},
+"cbdcd147ba": {
+"pack": "bai0.10",
+"voice": "lan",
+"sent": [
+[
+"爸爸",
+"bà ba"
+],
+[
+"很",
+"hěn"
 ],
 [
 "忙",
 "máng"
+],
+"。"
+],
+"kind": "c"
+},
+"ca4c828015": {
+"pack": "bai0.10",
+"voice": "lan",
+"sent": [
+[
+"我",
+"wǒ"
+],
+[
+"不",
+"bù"
+],
+[
+"忙",
+"máng"
+],
+"。"
+],
+"kind": "c"
+},
+"c88c0f2535": {
+"pack": "bai0.10",
+"voice": "phuong",
+"sent": [
+[
+"你",
+"nǐ"
+],
+[
+"忙",
+"máng"
+],
+[
+"不",
+"bu"
+],
+[
+"忙",
+"máng"
+],
+"？"
+],
+"kind": "c"
+},
+"c20e1ca6e6": {
+"pack": "bai0.10",
+"voice": "minh",
+"sent": [
+[
+"我",
+"wǒ"
+],
+[
+"不",
+"bù"
+],
+[
+"忙",
+"máng"
+],
+"。"
+],
+"kind": "c"
+},
+"cfbbc3cf6c": {
+"pack": "bai0.10",
+"voice": "phuong",
+"sent": [
+[
+"去",
+"qù"
+],
+[
+"喝",
+"hē"
+],
+[
+"茶",
+"chá"
+],
+"？"
+],
+"kind": "c"
+},
+"c1eb5a824f": {
+"pack": "bai0.10",
+"voice": "minh",
+"sent": [
+[
+"好",
+"hǎo"
+],
+"！",
+[
+"他",
+"tā"
+],
+[
+"去",
+"qù"
+],
+[
+"不",
+"bu"
+],
+[
+"去",
+"qù"
+],
+"？"
+],
+"kind": "c"
+},
+"c4dad61257": {
+"pack": "bai0.10",
+"voice": "phuong",
+"sent": [
+[
+"他",
+"tā"
+],
+[
+"不",
+"bú"
+],
+[
+"去",
+"qù"
+],
+"，",
+[
+"他",
+"tā"
+],
+[
+"很",
+"hěn"
+],
+[
+"忙",
+"máng"
+],
+"。"
+],
+"kind": "c"
+},
+"c9ca11c2d9": {
+"pack": "bai0.11",
+"voice": "lan",
+"sent": [
+[
+"你",
+"nǐ"
+],
+[
+"好",
+"hǎo"
 ],
 [
 "吗",
@@ -14463,9 +14731,66 @@
 ],
 "kind": "c"
 },
-"c2ec84245a": {
-"pack": "bai1.1",
+"ca99d12c90": {
+"pack": "bai0.11",
 "voice": "lan",
+"sent": [
+[
+"他",
+"tā"
+],
+[
+"去",
+"qù"
+],
+[
+"吗",
+"ma"
+],
+"？"
+],
+"kind": "c"
+},
+"c33bc261a1": {
+"pack": "bai0.11",
+"voice": "phuong",
+"sent": [
+[
+"早",
+"zǎo"
+],
+"！"
+],
+"kind": "c"
+},
+"c567ff89fb": {
+"pack": "bai0.11",
+"voice": "minh",
+"sent": [
+[
+"早",
+"zǎo"
+],
+"！",
+[
+"你",
+"nǐ"
+],
+[
+"好",
+"hǎo"
+],
+[
+"吗",
+"ma"
+],
+"？"
+],
+"kind": "c"
+},
+"c2ad923785": {
+"pack": "bai0.11",
+"voice": "phuong",
 "sent": [
 [
 "我",
@@ -14479,27 +14804,139 @@
 "好",
 "hǎo"
 ],
-"。"
+"，",
+[
+"谢谢",
+"xiè xie"
+],
+"！",
+[
+"你",
+"nǐ"
+],
+[
+"忙",
+"máng"
+],
+[
+"吗",
+"ma"
+],
+"？"
 ],
 "kind": "c"
 },
-"cbcb025be9": {
-"pack": "bai1.1",
-"voice": "lan",
+"c4a379545c": {
+"pack": "bai0.11",
+"voice": "minh",
 "sent": [
 [
-"茶",
-"chá"
+"我",
+"wǒ"
 ],
 [
 "很",
 "hěn"
 ],
 [
+"忙",
+"máng"
+],
+"。"
+],
+"kind": "c"
+},
+"ceafd271c9": {
+"pack": "bai0.11",
+"voice": "phuong",
+"sent": [
+[
+"喝",
+"hē"
+],
+[
+"茶",
+"chá"
+],
+[
+"吗",
+"ma"
+],
+"？"
+],
+"kind": "c"
+},
+"c6a3fcce80": {
+"pack": "bai0.11",
+"voice": "minh",
+"sent": [
+[
 "好",
 "hǎo"
 ],
+"！",
+[
+"谢谢",
+"xiè xie"
+],
+[
+"你",
+"nǐ"
+],
+"！"
+],
+"kind": "c"
+},
+"c55184a99f": {
+"pack": "bai1.1",
+"voice": "lan",
+"sent": [
+[
+"他",
+"tā"
+],
+[
+"也",
+"yě"
+],
+[
+"不",
+"bú"
+],
+[
+"去",
+"qù"
+],
 "。"
+],
+"kind": "c"
+},
+"c1986d6612": {
+"pack": "bai1.1",
+"voice": "lan",
+"sent": [
+[
+"我",
+"wǒ"
+],
+[
+"不",
+"bú"
+],
+[
+"累",
+"lèi"
+],
+"，",
+[
+"你",
+"nǐ"
+],
+[
+"呢",
+"ne"
+],
+"？"
 ],
 "kind": "c"
 },
@@ -14680,26 +15117,6 @@
 "shén me"
 ],
 "？"
-],
-"kind": "c"
-},
-"c82d6a0bc3": {
-"pack": "bai1.2",
-"voice": "lan",
-"sent": [
-[
-"我",
-"wǒ"
-],
-[
-"喝",
-"hē"
-],
-[
-"茶",
-"chá"
-],
-"。"
 ],
 "kind": "c"
 },
@@ -27684,6 +28101,642 @@
 ],
 "kind": "c"
 },
+"s-ma1": {
+"pack": "am",
+"voice": "am",
+"sent": "ma1",
+"kind": "s"
+},
+"s-ma2": {
+"pack": "am",
+"voice": "am",
+"sent": "ma2",
+"kind": "s"
+},
+"s-ma3": {
+"pack": "am",
+"voice": "am",
+"sent": "ma3",
+"kind": "s"
+},
+"s-ma4": {
+"pack": "am",
+"voice": "am",
+"sent": "ma4",
+"kind": "s"
+},
+"s-ba1": {
+"pack": "am",
+"voice": "am",
+"sent": "ba1",
+"kind": "s"
+},
+"s-ba2": {
+"pack": "am",
+"voice": "am",
+"sent": "ba2",
+"kind": "s"
+},
+"s-ba3": {
+"pack": "am",
+"voice": "am",
+"sent": "ba3",
+"kind": "s"
+},
+"s-ba4": {
+"pack": "am",
+"voice": "am",
+"sent": "ba4",
+"kind": "s"
+},
+"s-yi1": {
+"pack": "am",
+"voice": "am",
+"sent": "yi1",
+"kind": "s"
+},
+"s-yi2": {
+"pack": "am",
+"voice": "am",
+"sent": "yi2",
+"kind": "s"
+},
+"s-yi3": {
+"pack": "am",
+"voice": "am",
+"sent": "yi3",
+"kind": "s"
+},
+"s-yi4": {
+"pack": "am",
+"voice": "am",
+"sent": "yi4",
+"kind": "s"
+},
+"s-wu1": {
+"pack": "am",
+"voice": "am",
+"sent": "wu1",
+"kind": "s"
+},
+"s-wu2": {
+"pack": "am",
+"voice": "am",
+"sent": "wu2",
+"kind": "s"
+},
+"s-wu3": {
+"pack": "am",
+"voice": "am",
+"sent": "wu3",
+"kind": "s"
+},
+"s-wu4": {
+"pack": "am",
+"voice": "am",
+"sent": "wu4",
+"kind": "s"
+},
+"s-da1": {
+"pack": "am",
+"voice": "am",
+"sent": "da1",
+"kind": "s"
+},
+"s-da2": {
+"pack": "am",
+"voice": "am",
+"sent": "da2",
+"kind": "s"
+},
+"s-da3": {
+"pack": "am",
+"voice": "am",
+"sent": "da3",
+"kind": "s"
+},
+"s-da4": {
+"pack": "am",
+"voice": "am",
+"sent": "da4",
+"kind": "s"
+},
+"s-pa1": {
+"pack": "am",
+"voice": "am",
+"sent": "pa1",
+"kind": "s"
+},
+"s-ta1": {
+"pack": "am",
+"voice": "am",
+"sent": "ta1",
+"kind": "s"
+},
+"s-ge1": {
+"pack": "am",
+"voice": "am",
+"sent": "ge1",
+"kind": "s"
+},
+"s-ke1": {
+"pack": "am",
+"voice": "am",
+"sent": "ke1",
+"kind": "s"
+},
+"s-bi3": {
+"pack": "am",
+"voice": "am",
+"sent": "bi3",
+"kind": "s"
+},
+"s-pi3": {
+"pack": "am",
+"voice": "am",
+"sent": "pi3",
+"kind": "s"
+},
+"s-du4": {
+"pack": "am",
+"voice": "am",
+"sent": "du4",
+"kind": "s"
+},
+"s-tu4": {
+"pack": "am",
+"voice": "am",
+"sent": "tu4",
+"kind": "s"
+},
+"s-gu3": {
+"pack": "am",
+"voice": "am",
+"sent": "gu3",
+"kind": "s"
+},
+"s-ku3": {
+"pack": "am",
+"voice": "am",
+"sent": "ku3",
+"kind": "s"
+},
+"s-bo1": {
+"pack": "am",
+"voice": "am",
+"sent": "bo1",
+"kind": "s"
+},
+"s-po1": {
+"pack": "am",
+"voice": "am",
+"sent": "po1",
+"kind": "s"
+},
+"s-he1": {
+"pack": "am",
+"voice": "am",
+"sent": "he1",
+"kind": "s"
+},
+"s-di4": {
+"pack": "am",
+"voice": "am",
+"sent": "di4",
+"kind": "s"
+},
+"s-ti4": {
+"pack": "am",
+"voice": "am",
+"sent": "ti4",
+"kind": "s"
+},
+"s-bu4": {
+"pack": "am",
+"voice": "am",
+"sent": "bu4",
+"kind": "s"
+},
+"s-pu4": {
+"pack": "am",
+"voice": "am",
+"sent": "pu4",
+"kind": "s"
+},
+"s-ji1": {
+"pack": "am",
+"voice": "am",
+"sent": "ji1",
+"kind": "s"
+},
+"s-qi1": {
+"pack": "am",
+"voice": "am",
+"sent": "qi1",
+"kind": "s"
+},
+"s-xi1": {
+"pack": "am",
+"voice": "am",
+"sent": "xi1",
+"kind": "s"
+},
+"s-ju3": {
+"pack": "am",
+"voice": "am",
+"sent": "ju3",
+"kind": "s"
+},
+"s-qu3": {
+"pack": "am",
+"voice": "am",
+"sent": "qu3",
+"kind": "s"
+},
+"s-xu1": {
+"pack": "am",
+"voice": "am",
+"sent": "xu1",
+"kind": "s"
+},
+"s-ju1": {
+"pack": "am",
+"voice": "am",
+"sent": "ju1",
+"kind": "s"
+},
+"s-jian4": {
+"pack": "am",
+"voice": "am",
+"sent": "jian4",
+"kind": "s"
+},
+"s-qian4": {
+"pack": "am",
+"voice": "am",
+"sent": "qian4",
+"kind": "s"
+},
+"s-xiao3": {
+"pack": "am",
+"voice": "am",
+"sent": "xiao3",
+"kind": "s"
+},
+"s-jiao3": {
+"pack": "am",
+"voice": "am",
+"sent": "jiao3",
+"kind": "s"
+},
+"s-jie1": {
+"pack": "am",
+"voice": "am",
+"sent": "jie1",
+"kind": "s"
+},
+"s-qie1": {
+"pack": "am",
+"voice": "am",
+"sent": "qie1",
+"kind": "s"
+},
+"s-qu4": {
+"pack": "am",
+"voice": "am",
+"sent": "qu4",
+"kind": "s"
+},
+"s-chu4": {
+"pack": "am",
+"voice": "am",
+"sent": "chu4",
+"kind": "s"
+},
+"s-xue2": {
+"pack": "am",
+"voice": "am",
+"sent": "xue2",
+"kind": "s"
+},
+"s-jue2": {
+"pack": "am",
+"voice": "am",
+"sent": "jue2",
+"kind": "s"
+},
+"s-jiu3": {
+"pack": "am",
+"voice": "am",
+"sent": "jiu3",
+"kind": "s"
+},
+"s-xiu3": {
+"pack": "am",
+"voice": "am",
+"sent": "xiu3",
+"kind": "s"
+},
+"s-zhi1": {
+"pack": "am",
+"voice": "am",
+"sent": "zhi1",
+"kind": "s"
+},
+"s-chi1": {
+"pack": "am",
+"voice": "am",
+"sent": "chi1",
+"kind": "s"
+},
+"s-zi1": {
+"pack": "am",
+"voice": "am",
+"sent": "zi1",
+"kind": "s"
+},
+"s-ci1": {
+"pack": "am",
+"voice": "am",
+"sent": "ci1",
+"kind": "s"
+},
+"s-shi1": {
+"pack": "am",
+"voice": "am",
+"sent": "shi1",
+"kind": "s"
+},
+"s-si1": {
+"pack": "am",
+"voice": "am",
+"sent": "si1",
+"kind": "s"
+},
+"s-shi4": {
+"pack": "am",
+"voice": "am",
+"sent": "shi4",
+"kind": "s"
+},
+"s-si4": {
+"pack": "am",
+"voice": "am",
+"sent": "si4",
+"kind": "s"
+},
+"s-zhu1": {
+"pack": "am",
+"voice": "am",
+"sent": "zhu1",
+"kind": "s"
+},
+"s-chu1": {
+"pack": "am",
+"voice": "am",
+"sent": "chu1",
+"kind": "s"
+},
+"s-za2": {
+"pack": "am",
+"voice": "am",
+"sent": "za2",
+"kind": "s"
+},
+"s-zha2": {
+"pack": "am",
+"voice": "am",
+"sent": "zha2",
+"kind": "s"
+},
+"s-cha2": {
+"pack": "am",
+"voice": "am",
+"sent": "cha2",
+"kind": "s"
+},
+"s-ru4": {
+"pack": "am",
+"voice": "am",
+"sent": "ru4",
+"kind": "s"
+},
+"s-lu4": {
+"pack": "am",
+"voice": "am",
+"sent": "lu4",
+"kind": "s"
+},
+"s-shan1": {
+"pack": "am",
+"voice": "am",
+"sent": "shan1",
+"kind": "s"
+},
+"s-shang1": {
+"pack": "am",
+"voice": "am",
+"sent": "shang1",
+"kind": "s"
+},
+"s-men2": {
+"pack": "am",
+"voice": "am",
+"sent": "men2",
+"kind": "s"
+},
+"s-meng2": {
+"pack": "am",
+"voice": "am",
+"sent": "meng2",
+"kind": "s"
+},
+"s-hou4": {
+"pack": "am",
+"voice": "am",
+"sent": "hou4",
+"kind": "s"
+},
+"s-huo4": {
+"pack": "am",
+"voice": "am",
+"sent": "huo4",
+"kind": "s"
+},
+"s-hai2": {
+"pack": "am",
+"voice": "am",
+"sent": "hai2",
+"kind": "s"
+},
+"s-hei1": {
+"pack": "am",
+"voice": "am",
+"sent": "hei1",
+"kind": "s"
+},
+"s-gong1": {
+"pack": "am",
+"voice": "am",
+"sent": "gong1",
+"kind": "s"
+},
+"s-gang1": {
+"pack": "am",
+"voice": "am",
+"sent": "gang1",
+"kind": "s"
+},
+"s-min2": {
+"pack": "am",
+"voice": "am",
+"sent": "min2",
+"kind": "s"
+},
+"s-ming2": {
+"pack": "am",
+"voice": "am",
+"sent": "ming2",
+"kind": "s"
+},
+"s-dou1": {
+"pack": "am",
+"voice": "am",
+"sent": "dou1",
+"kind": "s"
+},
+"s-duo1": {
+"pack": "am",
+"voice": "am",
+"sent": "duo1",
+"kind": "s"
+},
+"s-shui3": {
+"pack": "am",
+"voice": "am",
+"sent": "shui3",
+"kind": "s"
+},
+"s-shou3": {
+"pack": "am",
+"voice": "am",
+"sent": "shou3",
+"kind": "s"
+},
+"s-lun2": {
+"pack": "am",
+"voice": "am",
+"sent": "lun2",
+"kind": "s"
+},
+"s-long2": {
+"pack": "am",
+"voice": "am",
+"sent": "long2",
+"kind": "s"
+},
+"s-gan1": {
+"pack": "am",
+"voice": "am",
+"sent": "gan1",
+"kind": "s"
+},
+"s-mai3": {
+"pack": "am",
+"voice": "am",
+"sent": "mai3",
+"kind": "s"
+},
+"s-mai4": {
+"pack": "am",
+"voice": "am",
+"sent": "mai4",
+"kind": "s"
+},
+"s-tang1": {
+"pack": "am",
+"voice": "am",
+"sent": "tang1",
+"kind": "s"
+},
+"s-tang2": {
+"pack": "am",
+"voice": "am",
+"sent": "tang2",
+"kind": "s"
+},
+"s-shui4": {
+"pack": "am",
+"voice": "am",
+"sent": "shui4",
+"kind": "s"
+},
+"s-qing3": {
+"pack": "am",
+"voice": "am",
+"sent": "qing3",
+"kind": "s"
+},
+"s-qing2": {
+"pack": "am",
+"voice": "am",
+"sent": "qing2",
+"kind": "s"
+},
+"s-wen4": {
+"pack": "am",
+"voice": "am",
+"sent": "wen4",
+"kind": "s"
+},
+"s-wen2": {
+"pack": "am",
+"voice": "am",
+"sent": "wen2",
+"kind": "s"
+},
+"s-xiang3": {
+"pack": "am",
+"voice": "am",
+"sent": "xiang3",
+"kind": "s"
+},
+"s-xiang4": {
+"pack": "am",
+"voice": "am",
+"sent": "xiang4",
+"kind": "s"
+},
+"s-ji3": {
+"pack": "am",
+"voice": "am",
+"sent": "ji3",
+"kind": "s"
+},
+"s-yan2": {
+"pack": "am",
+"voice": "am",
+"sent": "yan2",
+"kind": "s"
+},
+"s-yan1": {
+"pack": "am",
+"voice": "am",
+"sent": "yan1",
+"kind": "s"
+},
+"s-hua1": {
+"pack": "am",
+"voice": "am",
+"sent": "hua1",
+"kind": "s"
+},
+"s-hua4": {
+"pack": "am",
+"voice": "am",
+"sent": "hua4",
+"kind": "s"
+},
 "w8bd85d0c6": {
 "pack": "sotay",
 "voice": "phuong",
@@ -32482,7 +33535,7 @@
 "kind": "c"
 },
 "c528cea618": {
-"pack": "bai0.1",
+"pack": "baip.1",
 "voice": "phuong",
 "sent": [
 [
@@ -32529,7 +33582,7 @@
 "kind": "s"
 },
 "c89ad27de9": {
-"pack": "bai0.6",
+"pack": "baip.6",
 "voice": "phuong",
 "sent": [
 [
@@ -32540,7 +33593,7 @@
 "kind": "c"
 },
 "c470e5cd16": {
-"pack": "bai0.6",
+"pack": "baip.6",
 "voice": "phuong",
 "sent": [
 [
@@ -32551,7 +33604,7 @@
 "kind": "c"
 },
 "cedf5717fe": {
-"pack": "bai0.6",
+"pack": "baip.6",
 "voice": "phuong",
 "sent": [
 [
@@ -32562,7 +33615,7 @@
 "kind": "c"
 },
 "cf883209ca": {
-"pack": "bai0.6",
+"pack": "baip.6",
 "voice": "phuong",
 "sent": [
 [

@@ -55,14 +55,14 @@ if phan == "on":
         kiem("ôn: hạn giảm", t.evaluate("denHan().length") <= han - nang, t.evaluate("denHan().length"))
         t.evaluate("location.hash='#on/them'"); t.wait_for_selector(".choi"); t.evaluate(DUNG); cu = t.evaluate("structuredClone(S.the)"); b, k, loi, ket = lam(t); kiem(f"ôn thêm: {b} bước", ket and not loi, loi)
         for sai in (0, 1):   # đủ mọi mức nhớ, mỗi mức một kiểu hỏi
-            t.evaluate("()=>{dongChoi();const ds=Object.keys(S.the).map(Number).slice(20,76);ds.forEach((i,j)=>{S.the[i].n=1+j%7;S.the[i].d=ngaySo()});choiOn(ds);clearInterval(CH.dem)}"); t.evaluate(DUNG); b, k, loi, ket = lam(t, lambda i: not (sai and i % 6 == 0)); kiem(f"ôn đủ mức nhớ, {'có sai' if sai else 'đúng hết'}: {b} bước {k}", ket and not loi and len(k) >= 5 and ("Nhớ hết" in ket) == (not sai), f"{loi} {ket[:200]}")
+            t.evaluate("()=>{dongChoi();const ds=Object.keys(S.the).map(Number).slice(100,156);ds.forEach((i,j)=>{S.the[i].n=1+j%7;S.the[i].d=ngaySo()});choiOn(ds);clearInterval(CH.dem)}"); t.evaluate(DUNG); b, k, loi, ket = lam(t, lambda i: not (sai and i % 6 == 0)); kiem(f"ôn đủ mức nhớ, {'có sai' if sai else 'đúng hết'}: {b} bước {k}", ket and not loi and len(k) >= 5 and ("Nhớ hết" in ket) == (not sai), f"{loi} {ket[:200]}")
         t.evaluate("location.hash='#hoc'"); t.wait_for_timeout(150); kiem("ôn: dấu hôm nay ở thẻ tuần", t.query_selector(".cong-ngay.nay .dau") is not None)
         # kiểm tra chặng: đúng hết thì qua, sai nhiều thì không
         t.evaluate("location.hash='#kiem/5'"); t.wait_for_selector(".choi"); t.evaluate(DUNG); b, k, loi, ket = lam(t, lambda i: i % 2 == 0)
         xong = t.evaluate("D.bai.filter(b=>b.id[0]==='5'&&S.xong[b.id]).length"); kiem(f"kiểm tra: sai một nửa không qua ({b} câu)", ket and not loi and xong == 0 and "Bỏ qua" not in ket, f"{xong} {loi} {ket}")
         t.evaluate("location.hash='#hoc'"); t.wait_for_timeout(150); t.evaluate("location.hash='#kiem/5'"); t.wait_for_selector(".choi"); t.evaluate(DUNG); b, k, loi, ket = lam(t)
         t.click("text=Bỏ qua chặng này"); t.wait_for_timeout(200); xong = t.evaluate("D.bai.filter(b=>b.id[0]==='5'&&S.xong[b.id]).length"); kiem("kiểm tra: đúng hết thì qua cả chặng", ket and not loi and xong == 8, f"{xong} {loi} {ket}")
-        t.evaluate("location.hash='#nghe'"); t.wait_for_timeout(200); so = t.evaluate("document.querySelectorAll('.nghe-ds details').length"); kiem(f"nghe: {so} đoạn", so == 40, so)
+        t.evaluate("location.hash='#nghe'"); t.wait_for_timeout(200); so = t.evaluate("document.querySelectorAll('.nghe-ds details').length"); kiem(f"nghe: {so} đoạn", so == 51, so)
         t.evaluate("window.DEM=[];Loa.phat=async(k,g)=>{DEM.push([k,g]);return true};0"); t.click(".trang > .nut-chinh"); t.wait_for_timeout(5200); r = t.evaluate("[DEM.length,new Set(DEM.map(x=>x[1])).size,document.querySelectorAll('.dang-noi').length,document.querySelectorAll('.nghe-ds details[open]').length]"); kiem("nghe: phát nối tiếp sang bài sau", r[0] >= 8 and r[1] >= 2 and r[2] == 1 and r[3] == 1, r)
         t.click(".trang > .nut-chinh"); a = t.evaluate("DEM.length"); t.wait_for_timeout(1200); kiem("nghe: bấm Dừng thì dừng", t.evaluate("DEM.length") <= a + 1 and "Phát tất cả" in t.inner_text(".trang > .nut-chinh"))
         t.click(".trang > .nut-chinh"); t.wait_for_timeout(300); t.evaluate("location.hash='#hoc'"); t.wait_for_timeout(300); a = t.evaluate("DEM.length"); t.wait_for_timeout(1200); kiem("nghe: rời màn thì ngừng", t.evaluate("DEM.length") == a)
@@ -104,8 +104,9 @@ elif phan == "so":
         kiem("không lỗi JavaScript", not t.loi, t.loi)
 elif phan == "cai":
     with trang(may, 360, 640, None, accept_downloads=True) as t:
-        t.goto(t.goc); t.fill("#o-ten", "Nguyễn Thị Lan"); t.click("text=Đã đọc được phiên âm"); t.click("text=20 phút"); t.click("text=Vào học")
-        kiem("lần đầu: bỏ qua phát âm, sang bài 1.1", t.evaluate("baiKe().id") == "1.1" and t.evaluate("S.phut") == 20 and "兰" in t.inner_text(".chao"), t.inner_text(".chao"))
+        def dat(s): t.evaluate("([k,v])=>{luu=()=>true;localStorage.setItem(k,v)}", [KHO, s]); t.reload(); t.wait_for_timeout(300)      # chặn app tự lưu lúc rời trang, kẻo ghi đè
+        t.goto(t.goc); t.fill("#o-ten", "Nguyễn Thị Lan"); t.click("text=Biết chào hỏi và đếm số"); t.click("text=20 phút"); t.click("text=Vào học")
+        kiem("lần đầu: biết chào hỏi thì sang bài 1.1", t.evaluate("baiKe().id") == "1.1" and t.evaluate("S.phut") == 20 and "兰" in t.inner_text(".chao"), t.inner_text(".chao"))
         t.evaluate(GIA); t.evaluate("location.hash='#cai'"); t.wait_for_selector(".cai"); kiem("cài đặt: không tràn", not t.evaluate(TRAN), t.evaluate(TRAN))
         t.click("text=Tối"); kiem("nền tối", t.evaluate("document.documentElement.dataset.nen") == "toi"); t.click("text=Ẩn"); t.click("text=30 phút")
         with t.expect_download() as x: t.click("button:text-is('Lưu ra file')")
@@ -115,7 +116,12 @@ elif phan == "cai":
         t.set_input_files("#tep", files=[{"name": "x.json", "mimeType": "application/json", "buffer": b'{"app":"khac","s":{}}'}]); t.wait_for_timeout(200); kiem("file lạ thì từ chối", t.evaluate("Object.keys(S.the).length") == 0 and "không phải bản sao lưu" in t.inner_text("body"))
         t.set_input_files("#tep", f); t.wait_for_timeout(400); sau = json.loads(t.evaluate(f"localStorage.getItem('{KHO}')")); khac = [k for k in truoc if truoc[k] != sau.get(k)]; kiem("khôi phục y nguyên", not khac, khac)
         t.reload(); t.wait_for_timeout(300); kiem("tải lại trang vẫn còn", t.evaluate("Object.keys(S.the).length") > 200 and t.evaluate("document.documentElement.dataset.nen") == "toi")
-        t.evaluate(f"localStorage.setItem('{KHO}','{{hỏng')"); t.reload(); t.wait_for_timeout(300); kiem("dữ liệu hỏng thì vẫn mở được app", len(t.inner_text("#man")) > 50, t.loi); t.loi[:] = [x for x in t.loi if "JSON" not in x]
+        dat("{hỏng"); kiem("dữ liệu hỏng thì vẫn mở được app", len(t.inner_text("#man")) > 50, t.loi); t.loi[:] = [x for x in t.loi if "JSON" not in x]
+        # người đã học bản đầu (6 bài phát âm mang số 0.1 tới 0.6, thứ tự từ khác)
+        cu = {"bat": 1, "ten": "", "xong": {"0.1": {"d": 5, "t": 90}, "1.1": {"d": 6, "t": 80}}, "the": {}, "dang": {"id": "0.2", "i": 3, "hat": 1}, "cai": {"py": False}}
+        cu["the"] = {str(t.evaluate("TU_CU.indexOf('吗')")): {"n": 3, "d": 9, "s": 0}, str(t.evaluate("TU.get('合同').i")): {"n": 2, "d": 8, "s": 0}}
+        dat(json.dumps(cu))
+        r = t.evaluate("[S.xong['p.1']?.t,S.xong['0.1']?.k,S.xong['1.1']?.t,S.the[TU.get('吗').i]?.n,S.the[TU.get('合同').i]?.n,Object.keys(S.the).length,S.dang,S.cai.py,S.cai.boi,baiKe().id]"); kiem("tiến độ bản đầu chuyển đúng", r == [90, 1, 80, 3, 2, 2, None, False, True, "1.2"], r)
         kiem("không lỗi JavaScript", not t.loi, t.loi)
 elif phan == "mang":
     with trang("chromium", 390, 844, DA_BAT) as t:
@@ -123,9 +129,9 @@ elif phan == "mang":
         kiem("service worker điều khiển trang", t.evaluate("!!navigator.serviceWorker.controller")); kiem("giữ nguyên bộ nhớ của app khác cùng địa chỉ", t.evaluate("caches.has('bibo-v1')"))
         t.evaluate("location.hash='#cai'"); t.wait_for_selector(".cai"); t.click("text=Tải hết giọng đọc về máy"); t.wait_for_selector("text=Giờ bạn học được cả khi không có mạng", timeout=60000)
         n = t.evaluate("caches.open('ttdl-tieng-'+GOI.ban).then(c=>c.keys()).then(k=>k.length)"); kiem(f"tải hết {n} gói", n == t.evaluate("GOI.ds.length"), n)
-        t.context.set_offline(True); t.goto(t.goc + "#hoc"); t.reload(); t.wait_for_timeout(600); kiem("mất mạng: mở được app", t.query_selector(".vo-o") is not None)
+        t.context.set_offline(True); t.goto(t.goc + "#hoc"); t.reload(); t.wait_for_timeout(600); kiem("mất mạng: mở được app", t.query_selector(".bai-hang img") is not None and t.evaluate("document.querySelector('.bai-hang img').naturalWidth") > 0)
         r = t.evaluate("(async()=>{const r=[];for(const b of ['0.1','3.4','6.8']){const l=BAI.get(b).d;const k=l?l.l[0][3]:'s-ma1',g=l?'bai'+b:'am';r.push(await Loa.phat(k,g,'')!==false)}return r})()"); kiem("mất mạng: có tiếng", all(r), r)
-        t.evaluate("location.hash='#bai/3.4'"); t.wait_for_selector(".choi"); t.evaluate("CH.i=CH.B.findIndex(b=>b.k==='viet');veBuoc()"); t.wait_for_timeout(900); kiem("mất mạng: có nét chữ", t.query_selector(".cho-viet svg path") is not None)
+        t.evaluate("location.hash='#viet/3.4'"); t.wait_for_selector(".choi"); t.wait_for_timeout(900); kiem("mất mạng: có nét chữ", t.query_selector(".cho-viet svg path") is not None)
         t.loi[:] = [x for x in t.loi if "ERR_INTERNET_DISCONNECTED" not in x]; kiem("không lỗi JavaScript", not t.loi, t.loi)
 elif phan == "tep":
     with sync_playwright() as p:
@@ -134,6 +140,6 @@ elif phan == "tep":
         r = t.evaluate("Loa.phat('s-ma1','am','')")
         if may == "webkit": print("BỎ  mở file: có tiếng (WebKit bản Windows không phát được âm thanh nào, phải thử trên iPhone)"); loi[:] = [x for x in loi if "Origin null" not in x]   # manifest không dùng được với file://, vô hại
         else: kiem("mở file: có tiếng", r is not False, r)
-        t.evaluate("CH.i=CH.B.findIndex(b=>b.k==='viet');veBuoc()"); t.wait_for_timeout(900); kiem("mở file: có nét chữ", t.query_selector(".cho-viet svg path") is not None)
+        t.evaluate("location.hash='#viet/0.1'"); t.wait_for_timeout(1200); kiem("mở file: có nét chữ", t.query_selector(".cho-viet svg path") is not None)
         r = t.evaluate("[...document.fonts].map(f=>f.family+' '+f.status)"); kiem("mở file: phông chữ", len(r) >= 2 and all("loaded" in x for x in r), r); kiem("không lỗi JavaScript", not loi, loi); b.close()
 print(phan, may, "- tổng lỗi:", hong); sys.exit(bool(hong))

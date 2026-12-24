@@ -1,0 +1,491 @@
+# Hình cho từ và bài. Tên hình lấy trong kho Fluent Emoji (Microsoft, MIT); dấu + là hình phụ nhỏ ở góc.
+# Từ không có hình nào hợp thì bỏ trống, thà không có còn hơn gây hiểu nhầm.
+你好 | Waving hand
+谢谢 | Folded hands
+再见 | Door + Waving hand
+不客气 | Hugging face
+对不起 | Man bowing
+没关系 | Ok hand
+我 | Man raising hand
+你 | Index pointing at the viewer
+好 | Thumbs up
+喝 | Cup with straw
+茶 | Teacup without handle
+水 | Droplet
+吃 | Fork and knife with plate
+不 | Cross mark
+去 | Man walking facing right
+一 | Keycap 1
+二 | Keycap 2
+三 | Keycap 3
+四 | Keycap 4
+五 | Keycap 5
+六 | Keycap 6
+七 | Keycap 7
+八 | Keycap 8
+九 | Keycap 9
+十 | Keycap 10
+爸爸 | Man beard
+妈妈 | Woman
+哥哥 | Man
+弟弟 | Boy
+他 | Man standing
+是 | Heavy equals sign
+大 | Elephant
+小 | Mouse
+忙 | Man technologist
+早 | Sunrise over mountains
+吗 | Red question mark
+您 | Old man
+早上 | Sunrise
+你们 | Index pointing at the viewer + Busts in silhouette
+大家 | Busts in silhouette
+累 | Weary face
+什么 | Thinking face
+名字 | Name badge
+请问 | Woman raising hand + Red question mark
+认识 | Handshake
+高兴 | Grinning face with smiling eyes
+国 | Globe showing asia-australia
+人 | Person
+中国 | Panda
+越南 | Lotus
+她 | Woman standing
+来自 | Airplane arrival
+朋友 | People hugging
+做 | Hammer and wrench
+工作 | Briefcase
+公司 | Office building
+在 | Round pushpin
+职员 | Man office worker
+会计 | Abacus
+工程师 | Man construction worker
+经理 | Man in tuxedo
+这 | Backhand index pointing down
+那 | Backhand index pointing right
+谁 | Bust in silhouette + Red question mark
+同事 | Woman office worker
+名片 | Identification card
+我们 | Man raising hand + Woman raising hand
+办公室 | Chair + Desktop computer
+说 | Speaking head
+中文 | Speech balloon + Panda
+越南语 | Speech balloon + Lotus
+一点儿 | Pinching hand
+学习 | Open book
+和 | Plus
+听 | Ear
+懂 | Light bulb
+听不懂 | Ear + Cross mark
+请 | Palm up hand
+再 | Repeat button
+一遍 | Repeat single button
+慢 | Turtle
+怎么 | Man shrugging
+意思 | Thought balloon
+今天 | Spiral calendar
+明天 | Spiral calendar + Right arrow
+上班 | Office building + Sun
+下班 | Office building + Waving hand
+回家 | House with garden
+一起 | Raising hands
+走 | Footprints
+好的 | Ok hand
+零 | Keycap 0
+电话 | Telephone
+号码 | Input numbers
+多少 | Abacus + Red question mark
+几 | Hand with fingers splayed + Red question mark
+两 | Victory hand
+百 | Hundred points
+有 | Check mark button
+没有 | Cross mark button
+部门 | Office building + Busts in silhouette
+年 | Tear-off calendar
+月 | Crescent moon
+号 | Spiral calendar
+星期 | Calendar
+昨天 | Spiral calendar + Left arrow
+周末 | Beach with umbrella
+生日 | Birthday cake
+现在 | Watch
+点 | Three oclock
+分 | Stopwatch
+半 | Three-thirty
+上午 | Sun behind small cloud
+下午 | Sunset
+对 | Check mark button
+开会 | Busts in silhouette + Speech balloon
+每天 | Calendar + Repeat button
+到 | Chequered flag
+中午 | Sun
+午饭 | Bento box
+休息 | Couch and lamp
+晚上 | Night with stars
+加班 | Man technologist + Crescent moon
+有空 | Spiral calendar + Check mark button
+什么时候 | Alarm clock + Red question mark
+可以 | Thumbs up
+事 | Memo
+后天 | Spiral calendar + Fast-forward button
+见面 | Handshake
+行 | Ok hand
+没问题 | Smiling face with sunglasses
+哪儿 | World map + Red question mark
+这儿 | Round pushpin + Backhand index pointing down
+那儿 | Round pushpin + Backhand index pointing right
+会议室 | Door + Busts in silhouette
+洗手间 | Restroom
+楼 | Elevator
+里 | Inbox tray
+前面 | Up arrow
+来 | Man walking
+迟到 | Man running + Alarm clock
+堵车 | Oncoming automobile + Vertical traffic light
+等 | Hourglass not done
+分钟 | Stopwatch
+马上 | Dashing away
+电脑 | Laptop
+打印机 | Printer
+手机 | Mobile phone
+文件 | File folder
+张 | Page facing up
+坏 | Laptop + Warning
+新 | Sparkles
+帮 | Ring buoy
+打印 | Printer + Page facing up
+看 | Eyes
+给 | Wrapped gift + Palm up hand
+份 | Bookmark tabs
+麻烦 | Grinning face with sweat
+当然 | Check mark button
+写 | Writing hand
+报告 | Bar chart
+客户 | Handshake + Briefcase
+找 | Magnifying glass tilted left
+打电话 | Telephone receiver
+一会儿 | Hourglass done
+可能 | Thinking face
+想 | Thought balloon
+要 | Index pointing up
+不用 | Woman gesturing no
+请假 | Spiral calendar + Face with thermometer
+身体 | Man standing
+舒服 | Relieved face
+医院 | Hospital
+同意 | Thumbs up
+发 | Outbox tray
+邮件 | E-mail
+微信 | Mobile phone + Speech balloon
+加 | Plus
+收到 | Inbox tray
+群 | Busts in silhouette + Speech balloon
+照片 | Framed picture
+回复 | Envelope + Left arrow
+喂 | Telephone receiver
+稍等 | Hourglass not done + Raised hand
+告诉 | Speaking head + Ear
+留言 | Memo + Speech balloon
+回 | Left arrow curving right
+觉得 | Thinking face
+问题 | Red question mark
+办法 | Light bulb
+重要 | Red exclamation mark
+开始 | Play button
+怎么样 | Thumbs up + Thumbs down
+时间 | Mantelpiece clock
+已经 | Check mark
+完 | Chequered flag
+没 | Cross mark
+合同 | Scroll
+准备 | Toolbox
+检查 | Clipboard + Magnifying glass tilted right
+辛苦 | Downcast face with sweat
+酒店 | Hotel
+订 | Bellhop bell
+房间 | Bed
+护照 | Passport control
+住 | Person in bed
+早饭 | Cooking
+房卡 | Credit card + Key
+密码 | Locked with key
+饿 | Drooling face
+米饭 | Cooked rice
+面条 | Steaming bowl
+饺子 | Dumpling
+菜 | Shallow pan of food
+好吃 | Face savoring food
+喜欢 | Red heart
+服务员 | Woman cook
+菜单 | Open book + Fork and knife
+点菜 | Fork and knife with plate + Backhand index pointing up
+辣 | Hot pepper
+不要 | Man gesturing no
+牛肉面 | Steaming bowl + Cow face
+鱼 | Fish
+碗 | Bowl with spoon
+杯 | Tumbler glass
+咖啡 | Hot beverage
+啤酒 | Beer mug
+酒 | Wine glass
+能 | Flexed biceps
+祝 | Folded hands + Sparkles
+干杯 | Clinking beer mugs
+合作愉快 | Handshake
+钱 | Money bag
+块 | Yen banknote
+买 | Shopping cart
+东西 | Shopping bags
+衣服 | T-shirt
+贵 | Money with wings
+便宜 | Coin + Down arrow
+买单 | Receipt + Raised hand
+一共 | Abacus
+付 | Yen banknote + Palm up hand
+现金 | Yen banknote
+刷卡 | Credit card
+扫码 | Mobile phone with arrow
+发票 | Receipt
+开 | Open file folder
+师傅 | Man mechanic
+出租车 | Taxi
+地铁 | Metro
+机场 | Airplane departure
+飞机 | Airplane
+坐 | Seat
+快 | Rabbit
+多长时间 | Stopwatch + Red question mark
+小时 | One oclock
+一直 | Up arrow
+拐 | Right arrow curving up
+左边 | Left arrow
+右边 | Right arrow
+旁边 | Left-right arrow
+银行 | Bank
+离 | Straight ruler
+远 | Motorway
+介绍 | Man tipping hand
+产品 | Package
+生产 | Mechanical arm
+市场 | Convenience store
+工厂 | Factory
+员工 | Man factory worker
+负责 | Clipboard
+价格 | Label
+报价 | Label + Speech balloon
+打折 | Label + Scissors
+高 | Chart increasing
+低 | Chart decreasing
+最 | 1st place medal
+数量 | Input numbers
+公斤 | Balance scale
+样品 | Package + Magnifying glass tilted left
+质量 | Gem stone
+比 | Balance scale
+更 | Up-right arrow
+一样 | Heavy equals sign
+试 | Test tube
+满意 | Smiling face with heart-eyes
+下单 | Shopping cart + Check mark button
+订单 | Clipboard
+箱 | Package
+库存 | Package + Abacus
+够 | Ok hand
+确认 | Check box with check
+安排 | Spiral calendar + Pencil
+先 | 1st place medal
+然后 | Next track button
+货 | Package
+发货 | Delivery truck
+仓库 | Factory + Package
+下周 | Calendar + Right arrow
+地址 | Houses + Round pushpin
+运费 | Delivery truck + Money bag
+问 | Raised hand + Red question mark
+内容 | Page with curl
+改 | Pencil
+签 | Fountain pen
+付款 | Credit card + Check mark button
+定金 | Coin
+转账 | Mobile phone + Money with wings
+账号 | Bank + Input numbers
+不好意思 | Grinning face with sweat
+非常 | Double exclamation mark
+少 | Pinching hand
+错 | Cross mark
+换 | Counterclockwise arrows button
+解决 | Puzzle piece
+处理 | Hammer and wrench
+放心 | Relieved face
+一定 | Hundred points
+以前 | Mantelpiece clock + Left arrow
+出差 | Luggage
+经验 | Sports medal
+参观 | Factory + Eyes
+上海 | Cityscape at dusk
+下个月 | Calendar + Fast-forward button
+家 | House
+口 | Mouth
+先生 | Man in tuxedo
+太太 | Woman
+孩子 | Child
+儿子 | Boy
+女儿 | Girl
+岁 | Birthday cake
+结婚 | Ring
+爱好 | Guitar
+运动 | Man lifting weights
+踢足球 | Soccer ball
+跑步 | Man running
+电影 | Clapper board
+音乐 | Musical notes
+常常 | Repeat button
+天气 | Sun behind cloud
+冷 | Cold face
+热 | Hot face
+下雨 | Cloud with rain
+雨伞 | Umbrella
+带 | Backpack
+穿 | Coat
+度 | Thermometer
+感冒 | Sneezing face
+头疼 | Face with head-bandage
+发烧 | Face with thermometer
+咳嗽 | Face with medical mask
+有点儿 | Pinching hand
+药 | Pill
+药店 | Convenience store + Pill
+医生 | Man health worker
+饭后 | Fork and knife with plate + Right arrow
+约 | Spiral calendar + Handshake
+聚餐 | Pot of food
+参加 | Raised hand
+可惜 | Disappointed face
+唱歌 | Microphone
+有意思 | Star-struck
+请客 | Fork and knife with plate + Credit card
+下次 | Next track button
+快乐 | Partying face
+新年 | Fireworks
+恭喜 | Party popper
+发财 | Money-mouth face
+健康 | Flexed biceps
+万事如意 | Four leaf clover
+红包 | Red envelope
+礼物 | Wrapped gift
+送 | Wrapped gift + Palm up hand
+过年 | Firecracker
+起床 | Alarm clock
+洗澡 | Shower
+睡觉 | Sleeping face
+晚饭 | Fork and knife with plate + Crescent moon
+骑 | Man biking
+摩托车 | Motor scooter
+聊天 | Speech balloon
+联系 | Link
+帮助 | Ring buoy
+感谢 | Bouquet
+希望 | Glowing star
+机会 | Key
+进步 | Chart increasing
+越来越 | Up-right arrow
+一路平安 | Airplane departure + Folded hands
+
+# Bài: @ số bài | hình của bài | cảnh hội thoại
+@ 0.1 | Waving hand | thangmay
+@ 0.2 | Folded hands | vanphong
+@ 0.3 | Thumbs up | vanphong
+@ 0.4 | Teacup without handle | tra
+@ 0.5 | Fork and knife with plate | vanphong
+@ 0.6 | Keycap 5 | tra
+@ 0.7 | Keycap 10 | thangmay
+@ 0.8 | Framed picture | vanphong
+@ 0.9 | Man standing | vanphong
+@ 0.10 | Elephant | vanphong
+@ 0.11 | Sunrise over mountains | cua
+@ 1.1 | Sunrise | cua
+@ 1.2 | Name badge | vanphong
+@ 1.3 | Globe showing asia-australia | tra
+@ 1.4 | Briefcase | tra
+@ 1.5 | Identification card | vanphong
+@ 1.6 | Speech balloon | vanphong
+@ 1.7 | Ear | vanphong
+@ 1.8 | House with garden | cua
+@ 2.1 | Telephone | vanphong
+@ 2.2 | Busts in silhouette | tra
+@ 2.3 | Tear-off calendar | vanphong
+@ 2.4 | Alarm clock | vanphong
+@ 2.5 | Spiral calendar | tra
+@ 2.6 | Handshake | vanphong
+@ 2.7 | Door | cua
+@ 2.8 | Man running | dienthoai
+@ 3.1 | Laptop | vanphong
+@ 3.2 | Ring buoy | vanphong
+@ 3.3 | Man technologist | vanphong
+@ 3.4 | Face with thermometer | vanphong
+@ 3.5 | E-mail | vanphong
+@ 3.6 | Telephone receiver | dienthoai
+@ 3.7 | Light bulb | hop
+@ 3.8 | Bar chart | vanphong
+@ 4.1 | Hotel | khachsan
+@ 4.2 | Steaming bowl | pho
+@ 4.3 | Fork and knife with plate | quanan
+@ 4.4 | Clinking beer mugs | quanan
+@ 4.5 | T-shirt | cuahang
+@ 4.6 | Receipt | quanan
+@ 4.7 | Taxi | duong
+@ 4.8 | World map | pho
+@ 5.1 | Factory | hop
+@ 5.2 | Label | hop
+@ 5.3 | Hot beverage | hop
+@ 5.4 | Clipboard | hop
+@ 5.5 | Delivery truck | hop
+@ 5.6 | Fountain pen | hop
+@ 5.7 | Warning | dienthoai
+@ 5.8 | Luggage | hop
+@ 6.1 | House | tra
+@ 6.2 | Soccer ball | vanphong
+@ 6.3 | Sun behind cloud | dienthoai
+@ 6.4 | Pill | hieuthuoc
+@ 6.5 | Microphone | vanphong
+@ 6.6 | Red envelope | tet
+@ 6.7 | Motor scooter | nha
+@ 6.8 | Airplane departure | sanbay
+
+# Nhân vật và đồ vật trong cảnh
+% Man office worker
+% Woman office worker
+% Man in tuxedo
+% Woman technologist
+% Man white hair
+% Woman cook
+% Woman tipping hand
+% Man mechanic
+% Old man
+% Potted plant
+% Desktop computer
+% Teapot
+% Hot beverage
+% Office building
+% Deciduous tree
+% Elevator
+% Mobile phone
+% Bar chart
+% Bellhop bell
+% Luggage
+% Pot of food
+% Red paper lantern
+% T-shirt
+% Shopping bags
+% Taxi
+% Vertical traffic light
+% Pill
+% Medical symbol
+% Airplane departure
+% Couch and lamp
+% Framed picture
+% Convenience store
+% File cabinet
+% Trophy
+% Door
+% Check mark button

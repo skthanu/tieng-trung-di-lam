@@ -13,7 +13,7 @@ with sync_playwright() as p:
         x, sr = sf.read(io.BytesIO(base64.b64decode(am[f"s-ma{k}"]))); x = np.concatenate([np.zeros(int(sr * .25)), x * 2, np.zeros(int(sr * .25))]); f = os.path.join(d, f"{k}.wav"); sf.write(f, x, sr, subtype="PCM_16")
         b = p.chromium.launch(args=["--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream", f"--use-file-for-fake-audio-capture={f}", "--mute-audio"])
         c = b.new_context(permissions=["microphone"], viewport={"width": 390, "height": 844}); c.add_init_script(f"localStorage.setItem('tieng-trung-di-lam',{DA_BAT!r})"); t = c.new_page(); loi = []; t.on("pageerror", lambda e: loi.append(str(e)))
-        t.goto(url + "#bai/0.1"); t.evaluate("CH.i=CH.B.findIndex(b=>b.k==='thuthanh');veBuoc()"); t.click(f".chon-thanh button >> nth={k - 1}"); t.click(".nut-mic"); t.wait_for_timeout(3200)
+        t.goto(url + "#bai/p.1"); t.evaluate("CH.i=CH.B.findIndex(b=>b.k==='thuthanh');veBuoc()"); t.click(f".chon-thanh button >> nth={k - 1}"); t.click(".nut-mic"); t.wait_for_timeout(3200)
         chu = t.inner_text(".b-thuthanh [role=status]"); kiem(f"đọc thanh {k}", "Khớp" in chu or "được rồi" in chu, chu + " " + str(loi)); 
         if k == 3: t.screenshot(path=os.path.join(sys.argv[1] if len(sys.argv) > 1 else d, "mic3.png"))
         b.close()

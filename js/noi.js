@@ -98,7 +98,7 @@ async function giaiAm(blob) {
   return [b.getChannelData(0), b.sampleRate];
 }
 
-/* bước thử thanh ở bài 0.1 */
+/* bước thử thanh ở bài p.1 */
 function veThuThanh(than) {
   let t = 1;
   const bang = h('svg', { viewBox: '0 0 320 170', class: 'bang-thanh', role: 'img', 'aria-label': 'Đường cao độ' }), loi = h('p', { class: 'nhat', role: 'status' }, 'Nghe mẫu, rồi bấm micro và đọc “ma” đúng thanh này.');
@@ -170,7 +170,7 @@ function veNoi(b, than, chan) {
     Loa.dung(); nut.classList.add('thu'); loi('Đang nghe… bấm lần nữa khi nói xong.');
     try { if (thuNhan) nhan(); else await thu(); } catch (e) { loi(loiMic(e)); xong(); }
   };
-  than.append(deBai('Nói theo'), h('div', { class: 'de-cau' }, cauEl(b.c)), h('p', { class: 'nhat' }, b.v), loaTo(doc), h('div', { class: 'noi-mic' }, nut), kq,
+  than.append(deBai('Nghe rồi nói theo'), h('div', { class: 'de-cau' }, cauEl(b.c, { nghia: true })), h('p', { class: 'nhat' }, b.v), dongBoi(b.c), loaTo(doc), h('div', { class: 'noi-mic' }, nut), kq,
     thuNhan ? h('p', { class: 'nhat nho' }, 'Để chấm phát âm, trình duyệt gửi đoạn ghi âm tới dịch vụ nhận giọng nói của Google hoặc Apple.') : null);
   chan.append(h('button', { type: 'button', class: 'nut-phu', onclick: buocKe }, 'Bỏ qua'));
   CH.don = () => { huy = true; dung?.(); tatMic(); };

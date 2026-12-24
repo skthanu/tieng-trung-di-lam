@@ -26,17 +26,22 @@ function manHoc() {
   const gio = new Date().getHours(), chao = gio < 11 ? '早上好' : gio < 13 ? '中午好' : gio < 18 ? '下午好' : '晚上好';
   const trai = h('div', { class: 'cot-trai' },
     h('header', { class: 'chao' }, h('div', null, h('p', { class: 'chao-han han', lang: 'zh-CN' }, chao + (tenGoi() ? '，' + tenGoi() : '') + '！'), h('p', { class: 'nhat' }, { '早上好': 'Chào buổi sáng', '中午好': 'Chào buổi trưa', '下午好': 'Chào buổi chiều', '晚上好': 'Chào buổi tối' }[chao] + (S.ten ? ', ' + S.ten.trim().split(/\s+/).pop() : ''))), lienKet('#cai', 'nut-tron', hinh('cai'), h('span', { class: 'an' }, 'Cài đặt'))),
-    chinh ? h('section', { class: 'bai-ke' }, oChu(chinh.k, S.xong[chinh.id] ? 'muc' : 'mo', 'o-ke-to'), h('div', { class: 'bai-ke-chu' }, h('p', { class: 'nhat' }, `Bài ${chinh.id}`), h('h1', null, chinh.t), h('p', null, chinh.g + '.')),
-      lienKet('#bai/' + chinh.id, 'nut-chinh', dang ? 'Học tiếp' : S.xong['0.1'] || S.xong['1.1'] ? 'Học bài này' : 'Bắt đầu học'))
-      : h('section', { class: 'bai-ke' }, oChu('联', 'muc', 'o-ke-to'), h('div', { class: 'bai-ke-chu' }, h('h1', null, 'Bạn đã học hết 54 bài'), h('p', null, 'Giữ thói quen ôn tập, đóng vai các tình huống và học thêm nhóm từ trong Sổ tay.')), lienKet('#on', 'nut-chinh', 'Vào ôn tập')),
+    chinh ? h('section', { class: 'bai-ke' }, anh(chinh.hinh || 'speaking-head', 'bai-ke-hinh'), h('div', { class: 'bai-ke-chu' }, h('p', { class: 'nhat' }, chinh.s ? 'Luyện phát âm' : `Bài ${chinh.id}`), h('h1', null, chinh.t), h('p', null, chinh.g + '.')),
+      lienKet('#bai/' + chinh.id, 'nut-chinh', dang ? 'Học tiếp' : Object.keys(S.xong).length ? 'Học bài này' : 'Bắt đầu học'))
+      : h('section', { class: 'bai-ke' }, anh('trophy', 'bai-ke-hinh'), h('div', { class: 'bai-ke-chu' }, h('h1', null, `Bạn đã học hết ${D.bai.length} bài`), h('p', null, 'Giữ thói quen ôn tập, đóng vai các tình huống và học thêm nhóm từ trong Sổ tay.')), lienKet('#on', 'nut-chinh', 'Vào ôn tập')),
     han ? lienKet('#on/lam', 'dong-on', h('strong', null, han), h('span', null, 'từ đến hạn ôn'), h('span', { class: 'dong-on-nut' }, 'Ôn ngay')) : null,
     theCong());
+  const hang = b => h('li', null, lienKet('#bai/' + b.id, 'bai-hang' + (b === ke ? ' ke-tiep' : '') + (S.xong[b.id] ? ' xong' : ''), b.hinh ? anh(b.hinh) : oChu(b.k), h('span', { class: 'bai-ten' }, h('strong', null, b.t), h('span', { class: 'nhat' }, b.s ? b.g : `Bài ${b.id}, ${b.w.length} từ`)),
+    S.xong[b.id] ? saoEl(soSao(S.xong[b.id])) : b === ke ? h('span', { class: 'bai-nut' }, 'Học') : null, h('span', { class: 'an' }, S.xong[b.id] ? ', đã học' : b === ke ? ', bài kế tiếp' : '')));
+  /* chỉ mở chặng đang học, các chặng khác gập lại cho đỡ ngợp */
+  const nay = +(chinh && !chinh.s ? chinh : ke || D.bai[0]).id[0];
   const phai = h('div', { class: 'cot-phai' }, D.chuong.map(ch => {
     const bs = D.bai.filter(b => b.id[0] === String(ch.i)), xong = bs.filter(b => S.xong[b.id]).length;
-    return h('section', { class: 'chang', id: 'chang-' + ch.i }, h('div', { class: 'chang-dau' }, h('div', null, h('h2', null, ch.t), h('p', { class: 'nhat' }, ch.x)), h('span', { class: 'chang-so' }, `${xong}/${bs.length} bài`)),
-      h('ol', { class: 'vo' }, bs.map(b => h('li', null, lienKet('#bai/' + b.id, 'vo-o' + (b === ke ? ' ke-tiep' : ''), oChu(b.k, S.xong[b.id] ? 'muc' : 'mo'), h('span', { class: 'vo-ten' }, b.t), h('span', { class: 'an' }, S.xong[b.id] ? ', đã học' : b === ke ? ', bài kế tiếp' : ''))))),
-      h('p', { class: 'chang-kiem' }, lienKet('#kiem/' + ch.i, 'nut-chu', xong === bs.length ? 'Kiểm tra lại chặng này' : 'Đã biết phần này? Kiểm tra để bỏ qua')));
-  }));
+    return h('details', { class: 'chang', id: 'chang-' + ch.i, open: ch.i === nay }, h('summary', null, h('span', { class: 'chang-ten' }, h('strong', null, ch.t), h('span', { class: 'nhat' }, ch.s)), h('span', { class: 'chang-so' }, `${xong}/${bs.length}`)),
+      h('div', null, h('p', { class: 'nhat chang-x' }, ch.x), h('ol', { class: 'ds-bai' }, bs.map(hang)),
+        h('p', { class: 'chang-kiem' }, lienKet('#kiem/' + ch.i, 'nut-chu', xong === bs.length ? 'Kiểm tra lại chặng này' : 'Đã biết phần này? Kiểm tra để bỏ qua'))));
+  }), h('details', { class: 'chang', id: 'chang-am' }, h('summary', null, h('span', { class: 'chang-ten' }, h('strong', null, 'Luyện phát âm'), h('span', { class: 'nhat' }, 'Không bắt buộc, học lúc nào cũng được')), h('span', { class: 'chang-so' }, `${D.am.filter(b => S.xong[b.id]).length}/${D.am.length}`)),
+    h('div', null, h('p', { class: 'nhat chang-x' }, 'Dành cho lúc bạn đã nói được vài câu và muốn đọc chuẩn hơn.'), h('ol', { class: 'ds-bai' }, D.am.map(hang)))));
   MAN.replaceChildren(h('div', { class: 'trang-hoc' }, trai, phai));
 }
 /* tên gọi bằng chữ Hán nếu tra được chữ cuối */
@@ -44,14 +49,14 @@ function tenGoi() { if (!S.ten) return ''; const t = tenHan(S.ten); const c = t[
 
 /* ---------- màn chào lần đầu ---------- */
 function manChao() {
-  let phut = 10, muc = 0;
+  let phut = 5, muc = 0;
   const ten = h('input', { type: 'text', id: 'o-ten', maxlength: 30, autocomplete: 'given-name', placeholder: 'Ví dụ: Minh' });
-  const nhom = (tieu, ds, dat) => { const n = ds.map(([v, t, x], i) => h('button', { type: 'button', class: 'lc', 'aria-pressed': i === (tieu.startsWith('Mỗi') ? 1 : 0), onclick: ev => { n.forEach(y => y.setAttribute('aria-pressed', y === ev.currentTarget)); dat(v); } }, h('strong', null, t), x ? h('span', { class: 'nhat' }, x) : null)); return h('fieldset', null, h('legend', null, tieu), h('div', { class: 'lc-ds' }, n)); };
+  const nhom = (tieu, ds, dat) => { const n = ds.map(([v, t, x], i) => h('button', { type: 'button', class: 'lc', 'aria-pressed': i === 0, onclick: ev => { n.forEach(y => y.setAttribute('aria-pressed', y === ev.currentTarget)); dat(v); } }, h('strong', null, t), x ? h('span', { class: 'nhat' }, x) : null)); return h('fieldset', null, h('legend', null, tieu), h('div', { class: 'lc-ds' }, n)); };
   MAN.replaceChildren(h('div', { class: 'trang-chao' },
-    h('div', { class: 'chao-chu', 'aria-hidden': 'true' }, oChu('上'), oChu('班')),
-    h('h1', null, 'Tiếng Trung cho người đi làm'), h('p', { class: 'chao-mo' }, 'Bắt đầu từ con số 0. Mỗi ngày một bài khoảng 10 phút, học xong dùng được ngay với đồng nghiệp, sếp và đối tác Trung Quốc.'),
+    h('div', { class: 'chao-canh', 'aria-hidden': 'true' }, anh('woman-office-worker'), h('p', { class: 'chao-bong' }, chuHan('你好！', 'to'), h('span', null, 'Xin chào!')), anh('man-office-worker')),
+    h('h1', null, 'Tiếng Trung cho người đi làm'), h('p', { class: 'chao-mo' }, 'Chưa biết chữ nào cũng học được. Bài đầu chỉ có ba từ: xin chào, cảm ơn, tạm biệt.'),
     h('label', { for: 'o-ten' }, 'Tên bạn (không bắt buộc)'), ten,
-    nhom('Bạn đang ở đâu?', [[0, 'Chưa biết gì', 'Bắt đầu từ bốn thanh điệu'], [1, 'Đã đọc được phiên âm', 'Vào thẳng bài chào hỏi ở công ty']], v => { muc = v; }),
+    nhom('Bạn đang ở đâu?', [[0, 'Chưa biết gì', 'Bắt đầu từ câu xin chào'], [1, 'Biết chào hỏi và đếm số', 'Vào thẳng chặng ngày đầu đi làm']], v => { muc = v; }),
     nhom('Mỗi ngày học bao lâu?', [[5, '5 phút'], [10, '10 phút'], [20, '20 phút']], v => { phut = v; }),
     h('button', { type: 'button', class: 'nut-chinh', onclick: () => { S.ten = ten.value.trim(); S.phut = phut; S.bat = true; if (muc) D.bai.filter(b => b.id[0] === '0').forEach(b => { S.xong[b.id] = { d: ngaySo(), t: 0, k: 1 }; b.w.forEach(i => themThe(i, 1)); }); luu(); mo(); } }, 'Vào học'),
     h('p', { class: 'nhat nho' }, 'Không cần tài khoản. Tiến độ lưu ngay trên máy này.')));
@@ -68,7 +73,7 @@ function manOn() {
           han.length ? lienKet('#on/lam', 'nut-chinh', han.length > 20 ? 'Ôn 20 từ đầu' : 'Bắt đầu ôn') : lienKet('#on/them', 'nut-phu', 'Ôn thêm 10 từ'), mai ? h('p', { class: 'nhat' }, `Ngày mai có ${mai} từ.`) : null),
         h('section', null, h('h2', null, `${the.length} từ đã học`), h('div', { class: 'bac' }, bac.map(([t, n], i) => h('div', { class: 'bac-' + i, style: `flex-grow:${Math.max(n, .001)}` }))), h('ul', { class: 'bac-chu' }, bac.map(([t, n], i) => h('li', { class: 'bac-' + i }, h('strong', null, n), ' ' + t)))),
         yeu.length ? h('section', null, h('h2', null, 'Từ hay quên'), h('div', { class: 'ket-tu' }, yeu.map(([i]) => { const w = D.tu[i]; return h('button', { type: 'button', class: 'ket-chu', onclick: () => moTu(w) }, chuHan(w.z), pyEl(w.p, 'be'), h('small', null, w.v)); }))) : null,
-        h('section', null, h('h2', null, 'Nghe khi đi đường'), h('p', { class: 'nhat' }, 'Phát nối tiếp các đoạn hội thoại bạn đã học.'), D.bai.some(b => b.d && S.xong[b.id]?.t) ? lienKet('#nghe', 'nut-phu', 'Mở danh sách nghe') : h('p', { class: 'nhat' }, 'Mở được sau khi học xong bài 1.1.'))]));
+        h('section', null, h('h2', null, 'Nghe khi đi đường'), h('p', { class: 'nhat' }, 'Phát nối tiếp các đoạn hội thoại bạn đã học.'), D.bai.some(b => b.d && S.xong[b.id]?.t) ? lienKet('#nghe', 'nut-phu', 'Mở danh sách nghe') : h('p', { class: 'nhat' }, 'Mở được sau khi học xong bài 0.1.'))]));
 }
 function manNghe() {
   const ds = D.bai.filter(b => b.d && S.xong[b.id]?.t), khung = h('div', { class: 'nghe-ds' });
@@ -101,7 +106,7 @@ function manNghe() {
 function manVai() {
   const dat = Math.max(0, ...D.bai.filter(b => S.xong[b.id]).map(b => +b.id[0]));
   MAN.replaceChildren(h('div', { class: 'trang' }, h('h1', null, 'Tình huống'), h('p', { class: 'nhat' }, 'Đóng vai chính mình trong những cuộc trò chuyện hay gặp. Chọn câu đáp hợp nhất, sai thì được giải thích và chọn lại.'),
-    h('ul', { class: 'hop-thu' }, D.vai.map(v => { const x = VAI[v.who], d = S.vai[v.id], xa = v.ch > dat; return h('li', null, lienKet('#vai/' + v.id, 'thu', h('span', { class: 'anh to ' + x[2] }, chuHan(x[1])), h('span', { class: 'thu-chu' }, h('strong', null, v.t), h('span', { class: 'nhat' }, v.s)), h('span', { class: 'thu-ben' }, d ? `${d}/${v.l.length}` : xa ? `Sau chặng ${v.ch}` : 'Mới'))); }))));
+    h('ul', { class: 'hop-thu' }, D.vai.map(v => { const x = VAI[v.who], d = S.vai[v.id], xa = v.ch > dat; return h('li', null, lienKet('#vai/' + v.id, 'thu', h('span', { class: 'anh to ' + x[2] }, anh(x[3])), h('span', { class: 'thu-chu' }, h('strong', null, v.t), h('span', { class: 'nhat' }, v.s)), h('span', { class: 'thu-ben' }, d ? `${d}/${v.l.length}` : xa ? `Sau chặng ${v.ch}` : 'Mới'))); }))));
 }
 function manDongVai(id) {
   const v = D.vai.find(x => x.id === id);
@@ -170,8 +175,8 @@ const SO = {
   },
   congso() { return [tieuDe('Từ theo chủ đề', '#so'), h('p', { class: 'nhat' }, 'Những từ này không nằm trong bài học. Chọn nhóm sát công việc của bạn.'), ...D.nhom.map(n => h('details', { class: 'nhom' }, h('summary', null, n.t, h('span', { class: 'nhat' }, n.w.length + ' từ')), h('ul', { class: 'ds-tu' }, n.w.map(hangTu))))]; },
   cau() { return [tieuDe('Câu dùng ngay', '#so'), ...D.cau.map(n => h('section', null, h('h2', null, n.t), h('ul', { class: 'ds-cau' }, n.c.map(([c, v, luc, k]) => h('li', null, nutLoa(() => Loa.phat(k, 'cau', chuCau(c))), h('div', null, cauEl(c), h('p', null, v), h('p', { class: 'nhat nho' }, luc)))))))]; },
-  nguphap() { return [tieuDe('Mẫu câu đã học', '#so'), ...D.chuong.slice(1).map(ch => h('details', { class: 'nhom' }, h('summary', null, ch.t), D.bai.filter(b => b.id[0] === String(ch.i)).flatMap(b => b.m.map(m => h('div', { class: 'ngu-phap' }, h('h3', null, m.t), h('p', null, m.x), h('ul', null, m.e.map(([c, v, k]) => h('li', null, nutLoa(() => Loa.phat(k, 'bai' + b.id, chuCau(c))), h('div', null, cauEl(c, { tra: true }), h('p', { class: 'nhat' }, v)))))))))) ]; },
-  am() { return [tieuDe('Bảng phát âm', '#so'), ...D.bai.filter(b => b.s).map(b => h('section', null, h('h2', null, b.t), h('ul', { class: 'ds-am' }, b.s.map(([nhan, py, t, x, k]) => h('li', null, h('button', { type: 'button', class: 'dong-am', onclick: () => Loa.phat(k, k.startsWith('s-') ? 'am' : 'bai' + b.id) }, b.id === '0.1' ? duongThanh(+nhan) : h('span', { class: 'am-nhan' }, nhan), h('span', { class: 'am-chu' }, h('span', { class: 'am-py' }, pyEl(py)), h('strong', null, t), x ? h('span', { class: 'nhat' }, x) : null), hinh('loa'))))), b.n ? h('p', { class: 'nhat' }, h('strong', null, b.n[0] + '. '), b.n[1]) : null))]; },
+  nguphap() { return [tieuDe('Mẫu câu đã học', '#so'), ...D.chuong.map(ch => h('details', { class: 'nhom' }, h('summary', null, ch.t), D.bai.filter(b => b.id[0] === String(ch.i)).flatMap(b => (b.m || []).map(m => h('div', { class: 'ngu-phap' }, h('h3', null, m.t), h('p', null, m.x), h('ul', null, m.e.map(([c, v, k]) => h('li', null, nutLoa(() => Loa.phat(k, 'bai' + b.id, chuCau(c))), h('div', null, cauEl(c, { tra: true, nghia: true }), h('p', { class: 'nhat' }, v)))))))))) ]; },
+  am() { return [tieuDe('Bảng phát âm', '#so'), ...D.am.map(b => h('section', null, h('h2', null, b.t), h('ul', { class: 'ds-am' }, b.s.map(([nhan, py, t, x, k]) => h('li', null, h('button', { type: 'button', class: 'dong-am', onclick: () => Loa.phat(k, k.startsWith('s-') ? 'am' : 'bai' + b.id) }, b.id === 'p.1' ? duongThanh(+nhan) : h('span', { class: 'am-nhan' }, nhan), h('span', { class: 'am-chu' }, h('span', { class: 'am-py' }, pyEl(py)), h('strong', null, t), x ? h('span', { class: 'nhat' }, x) : null), hinh('loa'))))), b.n ? h('p', { class: 'nhat' }, h('strong', null, b.n[0] + '. '), b.n[1]) : null, lienKet('#bai/' + b.id, 'nut-phu', 'Luyện nghe phần này')))]; },
   bo() { return [tieuDe('34 bộ thủ hay gặp', '#so'), h('p', { class: 'nhat' }, 'Bộ thủ là mảnh ghép lặp lại trong nhiều chữ, thường gợi ý nghĩa.'), h('ul', { class: 'ds-bo' }, D.bo.map(([z, hv, v, vd]) => h('li', null, oChu(z, 'muc'), h('div', null, h('strong', null, v), h('span', { class: 'nhat' }, ' bộ ' + hv), h('p', { class: 'bo-vd' }, vd.map(([c, n]) => h('span', null, chuHan(c), ' ' + n)))))))]; },
   ten() {
     const o = h('input', { type: 'text', class: 'o-tim', placeholder: 'Ví dụ: Nguyễn Thị Lan', 'aria-label': 'Họ và tên của bạn', value: S.ten.includes(' ') ? S.ten : '' }), kq = h('div', { class: 'ten-kq', 'aria-live': 'polite' });
@@ -190,6 +195,7 @@ const SO = {
   nguon() { return [tieuDe('Nguồn và giấy phép', '#so'), h('ul', { class: 'nguon' },
     h('li', null, h('strong', null, 'Giọng người thật cho từ và âm tiết'), ' Audio-CMN (CC BY-SA 4.0, 2015): Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. github.com/hugolpz/audio-cmn. App đã cắt khoảng lặng, chỉnh âm lượng và nén lại; các file tiếng này vẫn theo giấy phép CC BY-SA 4.0.'),
     h('li', null, h('strong', null, 'Giọng đọc câu, hội thoại và các từ còn thiếu'), ' do máy tạo bằng Kokoro-82M v1.1-zh (Apache 2.0).'),
+    h('li', null, h('strong', null, 'Hình minh họa'), ' Fluent Emoji của Microsoft (MIT).'),
     h('li', null, h('strong', null, 'Hình nét chữ'), ' Hanzi Writer (MIT, David Chanin) và dữ liệu Make Me a Hanzi (Arphic Public License).'),
     h('li', null, h('strong', null, 'Phông chữ'), ' Archivo và LXGW WenKai (SIL Open Font License).'),
     h('li', null, h('strong', null, 'Bài học'), ' biên soạn riêng cho app. Trình tự ngữ pháp tham khảo Giáo trình Hán ngữ quyển 1 đến 3; không chép bài khóa.'))]; },
@@ -205,13 +211,16 @@ function manCai() {
   const nhom = (t, ds, nay, dat) => h('fieldset', null, h('legend', null, t), h('div', { class: 'lc-ds' }, ds.map(([v, n]) => h('button', { type: 'button', class: 'lc', 'aria-pressed': v === nay, onclick: ev => { ev.currentTarget.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === ev.currentTarget)); dat(v); luu(); } }, n))));
   const ten = h('input', { type: 'text', id: 'cai-ten', maxlength: 30, value: S.ten, onchange: e => { S.ten = e.target.value.trim(); luu(); baoNho('Đã lưu tên.'); } });
   const tep = h('input', { type: 'file', accept: '.json,application/json', class: 'an', id: 'tep', onchange: async e => {
-    try { const j = JSON.parse(await e.target.files[0].text()); if (j.app !== KHO || typeof j.s?.the !== 'object') throw 0; if (!confirm('Thay tiến độ trên máy này bằng bản sao lưu?')) return; Object.assign(S, structuredClone(MOI), j.s); luu(); apNen(); mo(); baoNho('Đã khôi phục tiến độ.'); } catch (x) { baoNho('File này không phải bản sao lưu của app.'); }
+    try { const j = JSON.parse(await e.target.files[0].text()); if (j.app !== KHO || typeof j.s?.the !== 'object') throw 0; if (!confirm('Thay tiến độ trên máy này bằng bản sao lưu?')) return; Object.assign(S, structuredClone(MOI), nangCap({ v: 1, ...j.s })); S.cai = { ...MOI.cai, ...S.cai }; luu(); apNen(); mo(); baoNho('Đã khôi phục tiến độ.'); } catch (x) { baoNho('File này không phải bản sao lưu của app.'); }
   } });
   const tai = h('p', { class: 'nhat', role: 'status' }, 'Tải một lần, khoảng ' + (window.GOI?.mb || '?') + ' MB, để học cả khi không có mạng.');
   MAN.replaceChildren(h('div', { class: 'trang cai' }, tieuDe('Cài đặt', '#hoc'), h('label', { for: 'cai-ten' }, 'Tên của bạn'), ten,
     nhom('Mục tiêu mỗi ngày', [[5, '5 phút'], [10, '10 phút'], [20, '20 phút'], [30, '30 phút']], S.phut, v => { S.phut = v; }),
     nhom('Nền', [['auto', 'Theo máy'], ['sang', 'Sáng'], ['toi', 'Tối']], S.cai.nen, v => { S.cai.nen = v; apNen(); }),
     nhom('Phiên âm khi xếp câu và đọc hội thoại', [[true, 'Hiện'], [false, 'Ẩn']], S.cai.py, v => { S.cai.py = v; }),
+    nhom('Cách đọc kiểu tiếng Việt', [[true, 'Hiện'], [false, 'Ẩn']], S.cai.boi, v => { S.cai.boi = v; }),
+    h('p', { class: 'nhat cai-chu' }, 'Dòng “Đọc gần như” chỉ để dễ bắt chước lúc đầu. Giọng mẫu mới là chuẩn; quen rồi thì nên tắt. Chữ h nhỏ là bật hơi, mũi tên là giọng rơi xuống.'),
+    nhom('Nghĩa dưới từng chữ trong câu', [[true, 'Hiện'], [false, 'Ẩn']], S.cai.tung, v => { S.cai.tung = v; }),
     h('section', null, h('h2', null, 'Học không cần mạng'), tai, h('button', { type: 'button', class: 'nut-phu', disabled: !('caches' in window) || !navigator.serviceWorker?.controller, onclick: ev => taiHet(ev.currentTarget, tai) }, 'Tải hết giọng đọc về máy')),
     h('section', null, h('h2', null, 'Sao lưu tiến độ'), h('p', { class: 'nhat' }, 'Tiến độ chỉ nằm trên máy này. Lưu ra file trước khi đổi điện thoại hoặc xóa dữ liệu trình duyệt.'), h('div', { class: 'hang-nut' },
       h('button', { type: 'button', class: 'nut-phu', onclick: () => { const a = h('a', { href: URL.createObjectURL(new Blob([JSON.stringify({ app: KHO, s: S })], { type: 'application/json' })), download: 'tien-do-tieng-trung.json' }); a.click(); } }, 'Lưu ra file'), h('button', { type: 'button', class: 'nut-phu', onclick: () => tep.click() }, 'Khôi phục từ file'), tep)),
@@ -229,12 +238,13 @@ let roi = null;
 function mo() {
   roi?.(); roi = null; dongChoi(); document.querySelectorAll('dialog[open]').forEach(d => d.close());
   const [m, x] = location.hash.slice(1).split('/');
-  const nav = { hoc: 'hoc', '': 'hoc', bai: 'hoc', kiem: 'hoc', on: 'on', nghe: 'on', vai: 'vai', so: 'so' }[m];
+  const nav = { hoc: 'hoc', '': 'hoc', bai: 'hoc', viet: 'hoc', kiem: 'hoc', on: 'on', nghe: 'on', vai: 'vai', so: 'so' }[m];
   document.querySelectorAll('.thanh-duoi a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   document.body.classList.toggle('dang-chat', m === 'vai' && !!x); document.body.classList.toggle('chua-bat', !S.bat);
   scrollTo(0, 0);
   if (!S.bat) return manChao();
   if (m === 'bai' && BAI.has(x)) { manHoc(); choiBai(x); }
+  else if (m === 'viet' && BAI.get(x)?.c) { manHoc(); choiViet(x); }
   else if (m === 'kiem' && D.chuong[x]) { manHoc(); choiKiem(+x); }
   else if (m === 'on') { manOn(); if (x) { const the = Object.keys(S.the).map(Number), ds = x === 'them' ? tron(the).sort((a, b) => S.the[a].n - S.the[b].n).slice(0, 10) : denHan().slice(0, 20); if (ds.length) { choiOn(ds); CH.ve = '#on'; } else location.replace('#on'); } }
   else if (m === 'nghe') manNghe();

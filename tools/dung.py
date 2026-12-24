@@ -9,6 +9,9 @@ import hashlib, json, re, sys, unicodedata
 from pathlib import Path
 from pypinyin import Style, pinyin
 
+sys.path.insert(0, str(Path(__file__).parent))
+from hinh import doc as doc_hinh
+
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "noidung"
@@ -221,6 +224,20 @@ class Book:
                     cur["d"]["l"].append([m[1], self.sentence(z, at), v])
         self.first = known
 
+    def read_sounds(self):
+        """Khoá phụ phát âm: không có từ vựng, không tính vào lộ trình chính."""
+        self.sounds = []
+        for n, line in rows("phat-am.txt"):
+            k, c = line[0], cols(line[2:])
+            if k == "=":
+                self.sounds.append({"id": c[0], "k": c[1], "t": c[2], "g": c[3], "w": []})
+            elif k == "s":
+                self.sounds[-1].setdefault("s", []).append(c)
+            elif k == "n":
+                self.sounds[-1]["n"] = c
+            else:
+                self.sounds[-1][k] = [x.split() for x in c]
+
     def read_handbook(self):
         self.groups, self.phrases, self.radicals = [], [], []
         for n, line in rows("so-tay.txt"):
@@ -266,6 +283,59 @@ VOICE = {"阮明": "minh", "林芳": "phuong", "王经理": "vuong", "陈兰": "
 SCENE_VOICE = {"王经理": "vuong", "林芳": "phuong", "李总": "ly", "服务员": "phucvu", "师傅": "bactai"}
 
 
+THU = {"一": "thứ Hai", "二": "thứ Ba", "三": "thứ Tư", "四": "thứ Năm", "五": "thứ Sáu", "六": "thứ Bảy", "天": "Chủ nhật"}
+
+
+def so(tok):
+    """三百八十 -> 380; không phải số thì trả None."""
+    if not tok or any(c not in DIGITS for c in tok):
+        return None
+    tong = x = 0
+    for c in tok:
+        if c in "十百千万":
+            m = {"十": 10, "百": 100, "千": 1000, "万": 10000}[c]
+            if m == 10000:
+                tong = (tong + x) * m
+            else:
+                tong += (x or 1) * m
+            x = 0
+        else:
+            x = "零一二三四五六七八九".index(c)
+    return tong + x
+
+
+def nghia_ngan(b):
+    """Nghĩa thật ngắn của từng từ trong câu, để hiện ngay dưới mỗi chữ. Chỗ nào máy rút chưa hay thì ghi trong noidung/nghia-ngan.txt."""
+    tay = {c[0]: c[1] for _, l in rows("nghia-ngan.txt") for c in [cols(l)]}
+    tu = {}
+    for w in [*b.words, *[w for g in b.groups for w in g["w"]]]:
+        tu.setdefault(w["z"], re.split(r"[,;]", re.sub(r"\s*\([^)]*\)", "", w["v"]))[0].strip())
+    ra, thieu = {}, set()
+
+    def mot(z):
+        if z in tay: return tay[z]
+        n = so(z)
+        if n is not None: return str(n)
+        m = re.fullmatch(r"(.+)(月|号|年)", z)
+        if m and so(m[1]) is not None: return {"月": "tháng ", "号": "ngày ", "年": "năm "}[m[2]] + str(so(m[1]))
+        m = re.fullmatch(r"星期(.)", z)
+        if m and m[1] in THU: return THU[m[1]]
+        if z in tu: return tu[z]
+        thieu.add(z); return ""
+
+    def di(x):
+        if isinstance(x, list):
+            for t in x:
+                if isinstance(t, list) and len(t) == 2 and all(isinstance(y, str) for y in t) and re.search(r"[\u4e00-\u9fff]", t[0]) and not re.search(r"[，。！？ ]", t[0]) and re.search(r"[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]", t[1]):
+                    ra.setdefault(t[0], mot(t[0]))
+                else: di(t)
+    for l in b.lessons:
+        di([e[0] for m in l.get("m", []) for e in m["e"]]); di([x[1] for x in l.get("d", {}).get("l", [])])
+    di([w["e"][0] for w in b.words if "e" in w]); di([c[0] for p in b.phrases for c in p["c"]])
+    di([l["n"][0] for s in b.scenes for l in s["l"]] + [o[1] for s in b.scenes for l in s["l"] for o in l["o"]])
+    return ra, thieu
+
+
 def soat_phien_am(b):
     """So với phiên âm máy đoán cả câu; chỉ in chỗ khác nhau ngoài thanh nhẹ và biến điệu."""
     seen = set()
@@ -289,6 +359,7 @@ def soat_phien_am(b):
 def main():
     b = Book()
     b.read_lessons()
+    b.read_sounds()
     b.read_handbook()
     b.first_all = dict(b.first)
     b.read_scenes()
@@ -306,13 +377,11 @@ def main():
         w["a"] = clip("tu" + ch, "phuong", [[w["z"], w["p"]]], "w")
         if "e" in w:
             w["e"].append(clip("bai" + w["l"], "lan", w["e"][0]))
-    for l in b.lessons:
+    for l in b.lessons + b.sounds:
         pack = "bai" + l["id"]
         for s in l.get("b", []) + l.get("v", []):
             for x in s:
                 clips.setdefault("s-" + x, {"pack": "am", "voice": "am", "sent": x, "kind": "s"})
-        for s in l.get("s", []):
-            pass
         for m in l.get("m", []):
             for e in m["e"]:
                 e.append(clip(pack, "lan", e[0]))
@@ -333,13 +402,13 @@ def main():
                     o.append(clip("vai-" + s["id"], "minh", o[1]))
         good = [[o[0] for o in l["o"]].count(1) for l in s["l"]]
         assert set(good) == {1}, (s["id"], good)
-    # âm mẫu ở chặng phát âm: đổi "mā" thành "ma1"
+    # âm mẫu ở khoá phát âm: đổi "mā" thành "ma1"
     def num(s):
         t = tone(s)
         p = unicodedata.normalize("NFC", "".join(c for c in unicodedata.normalize("NFD", s) if c not in MARKS))
         return p.replace("ü", "v") + str(t)
-    for l in b.lessons:
-        for s in l.get("s", []):
+    for l in b.sounds:
+        for s in l["s"]:
             x = num(s[1].split()[0]) if " " not in s[1] else None
             if x:
                 clips.setdefault("s-" + x, {"pack": "am", "voice": "am", "sent": x, "kind": "s"})
@@ -347,7 +416,17 @@ def main():
             else:                                 # câu mẫu đổi thanh
                 han = {"mā ma": "妈妈", "nǐ hǎo": "你好", "bú shì": "不是", "yí ge": "一个", "yì tiān": "一天"}[s[1]]
                 s.append(clip("bai" + l["id"], "phuong", [[han, s[1]]]))
-    data = {"chuong": b.chapters, "bai": b.lessons, "tu": b.words, "nhom": b.groups, "cau": b.phrases, "bo": b.radicals, "vai": b.scenes}
+    # hình cho từ và bài
+    hinh_tu, hinh_bai, _ = doc_hinh()
+    la = set(hinh_tu) - {w["z"] for w in b.words}
+    if la: raise SystemExit(f"hinh.txt có từ không nằm trong bài nào: {la}")
+    for w in b.words:
+        if w["z"] in hinh_tu: w["m"] = hinh_tu[w["z"]]
+    for l in b.lessons:
+        l["hinh"], l["canh"] = hinh_bai[l["id"]]
+    ngan, thieu = nghia_ngan(b)
+    if thieu: print("! chưa có nghĩa ngắn:", " ".join(sorted(thieu)))
+    data = {"chuong": b.chapters, "bai": b.lessons, "am": b.sounds, "ngan": ngan, "tu": b.words, "nhom": b.groups, "cau": b.phrases, "bo": b.radicals, "vai": b.scenes}
     chars = sorted({c for w in b.words for c in w["z"]} | {l["k"] for l in b.lessons})
     net = {}                    # chữ -> chặng đầu tiên gặp, để biết lấy hình nét ở gói nào
     for l in b.lessons:
@@ -356,7 +435,7 @@ def main():
     data["net"] = net
     (ROOT / "js" / "data.js").write_text("// Tạo bởi tools/dung.py từ noidung/, đừng sửa tay\nwindow.DATA=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", "utf-8", newline="\n")
     (ROOT / "tools" / "tieng.json").write_text(json.dumps(clips, ensure_ascii=False, indent=0), "utf-8", newline="\n")
-    print(f"{len(b.lessons)} bài, {len(b.words)} từ, {len(chars)} chữ, {sum(len(g['w']) for g in b.groups)} từ sổ tay, {len(clips)} đoạn tiếng")
+    print(f"{len(b.lessons)} bài, {len(b.sounds)} bài phát âm, {len(b.words)} từ ({sum('m' in w for w in b.words)} có hình), {len(chars)} chữ, {sum(len(g['w']) for g in b.groups)} từ sổ tay, {len(clips)} đoạn tiếng")
     kinds = {}
     for c in clips.values():
         kinds[c["kind"]] = kinds.get(c["kind"], 0) + 1

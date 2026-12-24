@@ -3,7 +3,7 @@
 
 const D = window.DATA;
 const TU = new Map(D.tu.map(w => [w.z, w]));          // chữ -> mục từ trong bài
-const BAI = new Map(D.bai.map((b, i) => [b.id, Object.assign(b, { stt: i })]));
+const BAI = new Map([...D.bai, ...D.am].map((b, i) => [b.id, Object.assign(b, { stt: i })]));     // D.am: khoá phụ luyện phát âm
 const SO_TU = new Map(D.nhom.flatMap(n => n.w.map(w => [w.z, w])));
 
 /* ---------- dựng phần tử ---------- */
@@ -38,21 +38,33 @@ const HINH = {
   choi: '<path d="M8 5l11 7-11 7z"/>',
   ngung: '<path d="M8 5v14M16 5v14"/>',
   tim: '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>',
+  roi: '<path d="M6 6l11 11M17.5 8.5v9h-9"/>',
+  sao: '<path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/>',
   xoa: '<path d="M9 5h11v14H9l-6-7zM12.5 9.5l5 5M17.5 9.5l-5 5"/>',
 };
 const hinh = (ten, lop) => h('svg', { viewBox: '0 0 24 24', class: 'hinh ' + (lop || ''), 'aria-hidden': 'true', html: HINH[ten] });
 
 /* ---------- tiến độ ---------- */
 const KHO = 'tieng-trung-di-lam';
-const MOI = { ten: '', phut: 10, bat: false, xong: {}, the: {}, ngay: {}, vai: {}, dang: null, cai: { py: true, nghia: true, nen: 'auto' } };
+const MOI = { ten: '', phut: 10, bat: false, xong: {}, the: {}, ngay: {}, vai: {}, dang: null, v: 2, cai: { py: true, nghia: true, boi: true, tung: true, nen: 'auto' } };
+const ngaySo = (d = new Date()) => Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+/* Bản 1 xếp từ theo thứ tự khác và mở đầu bằng 6 bài phát âm: đổi thẻ nhớ sang số mới, giữ tiến độ của người đã học */
+const TU_CU = "你|好|你好|妈妈|爸爸|不|大|他|哥哥|弟弟|喝|八|谢谢|小|去|七|九|是|吃|茶|四|十|我|早|很|忙|水|二|一|个|对不起|没关系|不客气|再见|您|早上|你们|大家|吗|也|呢|累|叫|什么|名字|姓|贵姓|请问|认识|高兴|哪|国|人|中国|越南|她|来自|朋友|做|工作|公司|在|职员|会计|工程师|经理|这|那|谁|的|同事|名片|我们|办公室|会|说|中文|越南语|一点儿|学习|和|都|听|懂|听不懂|请|再|一遍|慢|怎么|意思|今天|明天|上班|下班|回家|一起|走|好的|吧|三|五|六".split('|');
+function nangCap(s) {
+  if (s.v >= 2) return s;
+  const the = {}, xong = {};
+  for (const [i, t] of Object.entries(s.the || {})) the[TU_CU[i] ? TU.get(TU_CU[i]).i : i] = t;
+  for (const [id, x] of Object.entries(s.xong || {})) xong[id[0] === '0' ? 'p.' + id.slice(2) : id] = x;
+  if (Object.keys(xong).some(id => /^[1-9]/.test(id))) D.bai.filter(b => b.id[0] === '0').forEach(b => { xong[b.id] = { d: ngaySo(), t: 0, k: 1 }; });   // đã học chặng sau thì khỏi học lại chặng mở đầu
+  return { ...s, v: 2, the, xong, dang: null };
+}
 const S = (() => {
   let c = {};
   try { c = JSON.parse(localStorage.getItem(KHO)) || {}; } catch (e) { /* bộ nhớ bị chặn thì học không lưu */ }
-  return { ...structuredClone(MOI), ...c, cai: { ...MOI.cai, ...c.cai } };
+  return nangCap({ ...structuredClone(MOI), ...c, v: c.v || (c.bat ? 1 : 2), cai: { ...MOI.cai, ...c.cai } });
 })();
 function luu() { try { localStorage.setItem(KHO, JSON.stringify(S)); return true; } catch (e) { return false; } }
 
-const ngaySo = (d = new Date()) => Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
 const homNay = () => { const n = ngaySo(); return S.ngay[n] || (S.ngay[n] = { g: 0, b: 0, o: 0 }); };
 const daHoc = n => { const x = S.ngay[n]; return !!x && (x.b > 0 || x.o > 0); };
 function chuoiNgay() {
@@ -107,10 +119,44 @@ function tiengPy(p) {
 const chuPy = p => tiengPy(p).map(x => x[0]).join('');
 const pyEl = (p, lop) => h('span', { class: 'py ' + (lop || ''), lang: 'zh-Latn' }, tiengPy(p).map(([s, t]) => t ? h('span', { class: 't' + t }, s) : s));
 
+/* ---------- cách đọc viết theo kiểu tiếng Việt, chỉ để dễ bắt chước ----------
+   Dấu ’ sau phụ âm là bật hơi, hiện thành chữ h nhỏ. Thanh 1 để trơn, 2 là dấu sắc, 3 là dấu hỏi, 4 là mũi tên rơi xuống. */
+const BOI_DAU = { b: 'b', p: 'p’', m: 'm', f: 'ph', d: 't', t: 'th', n: 'n', l: 'l', g: 'c', k: 'kh', h: 'h', j: 'ch', q: 'ch’', x: 'x', zh: 'tr', ch: 'tr’', sh: 's', r: 'r', z: 'ts', c: 'ts’', s: 'x' };
+const BOI_VAN = { a: 'a', ai: 'ai', an: 'an', ang: 'ang', ao: 'ao', o: 'ua', e: 'ơ', ei: 'ây', en: 'ân', eng: 'âng', er: 'ơr', i: 'i', ia: 'i-a', iang: 'iang', iao: 'iao', ie: 'iê', iu: 'iêu', ian: 'iên', in: 'in', ing: 'ing', iong: 'iung', ong: 'ung', ou: 'âu', u: 'u', ua: 'oa', uai: 'oai', uan: 'oan', uang: 'oang', ui: 'uây', un: 'uân', uo: 'ua', ü: 'uy', üe: 'uyê', üan: 'uyên', ün: 'uyn',
+  yi: 'i', ya: 'ya', yao: 'yao', ye: 'yê', you: 'yêu', yan: 'yên', yang: 'yang', yin: 'in', ying: 'ing', yong: 'yung', yu: 'uy', yue: 'uyê', yuan: 'uyên', yun: 'uyn', wu: 'u', wa: 'oa', wo: 'ua', wai: 'oai', wei: 'uây', wan: 'oan', wen: 'uân', wang: 'oang' };
+function boiTieng(s, t = thanh(s)) {
+  let p = boThanh(s).toLowerCase(), duoi = '';
+  if (p.length > 2 && p.endsWith('r') && p !== 'er') { p = p.slice(0, -1); duoi = 'r'; }
+  const m = p.match(/^(zh|ch|sh|[bpmfdtnlgkhjqxrzcs])?(.+)$/), d = m[1] || '';
+  let v = m[2];
+  if ('jqx'.includes(d) && d && v[0] === 'u') v = 'ü' + v.slice(1);
+  v = v === 'i' && /^(zh|ch|sh|r|z|c|s)$/.test(d) ? 'ư' : BOI_VAN[v];
+  if (v == null) return s;
+  let dau = d ? BOI_DAU[d] : '';
+  if (d === 'g' && /^o[a]|^uâ/.test(v)) { dau = 'qu'; v = v.slice(1); }
+  if (t === 2 || t === 3) {
+    let i = v.search(/[êơâư]/);
+    if (i < 0) i = v === 'ua' ? 0 : v.includes('a') ? v.indexOf('a') : Math.max(v.lastIndexOf('u'), v.lastIndexOf('i'), v.lastIndexOf('y'));
+    v = (v.slice(0, i + 1) + (t === 2 ? '\u0301' : '\u0309') + v.slice(i + 1)).normalize('NFC');
+  }
+  return dau + v + duoi;
+}
+/* nhận phiên âm của một từ hoặc cả câu; hai thanh 3 liền nhau thì tiếng trước đọc như thanh 2 */
+function boiEl(c) {
+  const ds = (typeof c === 'string' ? [[0, c]] : c.filter(t => typeof t !== 'string')).flatMap(t => t[1].split(' ').filter(x => x !== '+').map(x => [x, thanh(x)]));
+  for (let i = ds.length - 2; i >= 0; i--) if (ds[i][1] === 3 && ds[i + 1][1] === 3) ds[i][1] = 2;
+  return h('span', { class: 'boi' }, ds.map(([x, t], i) => [i ? ' ' : '', h('span', { class: 'boi-t' }, boiTieng(x, t).split('’').map((k, j) => [j ? h('sup', null, 'h') : null, k]), t === 4 ? hinh('roi', 'roi') : null)]));
+}
+const dongBoi = c => S.cai.boi ? h('p', { class: 'dong-boi' }, h('span', { class: 'nhat' }, 'Đọc gần như '), boiEl(c)) : null;
+
+/* ---------- hình ---------- */
+const anh = (ten, lop) => h('img', { src: `img/${ten}.webp`, class: lop, alt: '', width: 240, height: 240, draggable: 'false' });
+const hinhTu = (w, lop = '') => w.m ? h('span', { class: 'hinh-tu ' + lop, 'aria-hidden': 'true' }, anh(w.m[0]), w.m[1] ? anh(w.m[1], 'phu') : null) : null;
+
 /* ---------- chữ và câu ---------- */
 const chuHan = (s, lop) => h('span', { class: 'han ' + (lop || ''), lang: 'zh-CN' }, s);
 const chuCau = c => c.map(t => typeof t === 'string' ? t : t[0]).join('');
-function cauEl(c, { tra = false, lop = '' } = {}) {
+function cauEl(c, { tra = false, lop = '', nghia = false } = {}) {
   const e = h('span', { class: 'cau ' + lop, lang: 'zh-CN' });
   c.forEach((t, i) => {
     if (typeof t === 'string') {
@@ -121,7 +167,7 @@ function cauEl(c, { tra = false, lop = '' } = {}) {
     const mo = e.dataset.mo || ''; delete e.dataset.mo;
     const w = tra && (TU.get(t[0]) || SO_TU.get(t[0]));
     e.append(h(w ? 'button' : 'span', { class: 'cau-tu', type: w ? 'button' : null, onclick: w ? ev => { ev.stopPropagation(); moTu(w); } : null },
-      h('span', { class: 'cau-py' }, pyEl(t[1])), h('span', { class: 'cau-han han' }, mo + t[0])));
+      h('span', { class: 'cau-py' }, pyEl(t[1])), h('span', { class: 'cau-han han' }, mo + t[0]), nghia && S.cai.tung ? h('span', { class: 'cau-ng', lang: 'vi' }, D.ngan[t[0]] || '') : null));
   });
   return e;
 }
@@ -233,12 +279,12 @@ function moTu(w) {
     const o = h('div', { class: 'cho-viet' }); cho.firstChild.append(o);
     try { const v = await Net.tao(o, c, { width: 200, height: 200, showCharacter: false }); v.animateCharacter(); } catch (e) { cho.replaceChildren(h('p', { class: 'nhat' }, 'Chữ này chưa có hình các nét.')); }
   };
-  hop(h('div', { class: 'chitiet' },
+  hop(h('div', { class: 'chitiet' }, hinhTu(w, 'vua'),
     h('div', { class: 'chitiet-chu' }, [...w.z].map(c => h('button', { type: 'button', 'aria-label': 'Xem cách viết ' + c, onclick: () => viet(c) }, oChu(c)))),
-    h('div', { class: 'chitiet-am' }, pyEl(w.p, 'lon'), nutLoa(() => docTu(w)), nutCham(() => docTu(w, true))),
+    h('div', { class: 'chitiet-am' }, pyEl(w.p, 'lon'), nutLoa(() => docTu(w)), nutCham(() => docTu(w, true))), dongBoi(w.p),
     h('p', { class: 'chitiet-nghia' }, w.v),
     w.h ? h('p', { class: 'nhat' }, `Hán Việt: ${w.h}`) : null,
-    w.e ? h('div', { class: 'chitiet-vd' }, cauEl(w.e[0]), nutLoa(() => Loa.phat(w.e[2], 'bai' + w.l, chuCau(w.e[0])), 'Nghe câu ví dụ'), h('p', { class: 'nhat' }, w.e[1])) : null,
+    w.e ? h('div', { class: 'chitiet-vd' }, cauEl(w.e[0], { nghia: true }), nutLoa(() => Loa.phat(w.e[2], 'bai' + w.l, chuCau(w.e[0])), 'Nghe câu ví dụ'), h('p', { class: 'nhat' }, w.e[1])) : null,
     cho,
     [...w.z].some(c => D.net[c] != null) ? h('p', { class: 'nhat nho' }, 'Chạm vào chữ để xem cách viết từng nét.') : null,
     nac ? h('p', { class: 'nhat nho' }, `Đang ở nấc nhớ ${nac.n}/7${nac.s ? `, đã quên ${nac.s} lần` : ''}.`) : null), { nhan: w.z });

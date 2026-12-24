@@ -1,7 +1,6 @@
-# Chặng 0. Mỗi dòng một mục, các cột cách nhau bằng dấu |. Câu tiếng Trung tách từ bằng dấu cách.
-@ 0 | Phát âm | Đọc đúng trước đã | Sáu bài ngắn để đọc được mọi chữ có phiên âm. Người Việt có sẵn thanh điệu nên phần này nhanh hơn bạn tưởng.
+# Khoá phụ Luyện phát âm, không bắt buộc. Các dòng: = bài, s âm, n ghi chú, b nghe chọn thanh, v nghe phân biệt.
 
-= 0.1 | 妈 | Bốn thanh điệu | Nghe và đọc được bốn thanh của tiếng Trung
+= p.1 | 妈 | Bốn giọng lên xuống | Nghe và đọc được bốn thanh của tiếng Trung
 s 1 | mā | Thanh 1: cao và ngang | Như đọc “ma” không dấu nhưng cao hơn giọng thường và giữ đều tới hết. Đừng để giọng trễ xuống.
 s 2 | má | Thanh 2: đi lên | Gần giống dấu sắc, kéo dài và lên đều, như khi hỏi lại “Hả?”.
 s 3 | mǎ | Thanh 3: xuống thấp rồi nhấc nhẹ | Gần giống dấu hỏi giọng Bắc. Phần quan trọng là chỗ trầm; khi đứng trước tiếng khác thường chỉ còn phần trầm.
@@ -9,16 +8,8 @@ s 4 | mà | Thanh 4: rơi từ cao xuống | Dứt khoát như ra lệnh “Đi!
 s 5 | mā ma | Thanh nhẹ: ngắn và nhẹ | Tiếng thứ hai trong māma. Không có dấu, đọc lướt, chỉ dài bằng nửa tiếng thường.
 n Nguyên âm đơn | a đọc như “a”. o đọc như “ua” trong “mua”. e nằm giữa “ơ” và “ưa”. i đọc như “i”, u đọc như “u”. ü đọc như “uy” nhưng môi giữ tròn.
 b ma1 ma2 ma3 ma4 | ba1 ba2 ba3 ba4 | yi1 yi2 yi3 yi4 | wu1 wu2 wu3 wu4 | da1 da2 da3 da4
-w 你 | nǐ | nhĩ | bạn, anh, chị, em
-w 好 | hǎo | hảo | tốt, khỏe, được
-w 你好 | nǐ hǎo | nhĩ hảo | xin chào | 你好！ | Xin chào!
-w 妈妈 | mā ma | ma ma | mẹ
-w 爸爸 | bà ba | bá bá | bố
-w 不 | bù | bất | không
-w 大 | dà | đại | to, lớn
-k 妈 | 女 + 马 | Bộ nữ 女 (phụ nữ) cho nghĩa, chữ mã 马 (ngựa) cho âm: đọc gần như “mã” thì ra “mẹ”.
 
-= 0.2 | 他 | Bật hơi hay không | Phân biệt b–p, d–t, g–k, chỗ người Việt hay nhầm nhất
+= p.2 | 他 | Bật hơi hay không | Phân biệt b–p, d–t, g–k, chỗ người Việt hay nhầm nhất
 s b | bā | Như “p” trong “đèn pin” | Hai môi khép rồi mở, không có hơi. Không phải “b” của tiếng Việt.
 s p | pā | Như b nhưng phả hơi mạnh | Để tay trước miệng phải thấy hơi thổi ra.
 s d | dā | Như “t” trong “ta” | Không phải “đ”.
@@ -28,28 +19,16 @@ s k | kē | Như “c” kèm luồng hơi mạnh | Không phải “kh”: lư�
 s h | hē | Giữa “h” và “kh” nhẹ | Hơi cọ nhẹ ở cuống lưỡi.
 n Bốn âm dễ | m, n, l đọc như tiếng Việt. f đọc như “ph”.
 v ba1 pa1 | da1 ta1 | ge1 ke1 | bi3 pi3 | du4 tu4 | gu3 ku3 | bo1 po1 | he1 ke1 | di4 ti4 | bu4 pu4
-w 他 | tā | tha | anh ấy, ông ấy | 他 不 大。 | Cậu ấy không lớn.
-w 哥哥 | gē ge | ca ca | anh trai
-w 弟弟 | dì di | đệ đệ | em trai
-w 喝 | hē | hát | uống
-w 八 | bā | bát | tám
-k 他 | 亻 + 也 | Bộ nhân đứng 亻 (người) ở bên trái: hễ thấy 亻 là chữ có liên quan tới người, như 你 (bạn), 他 (anh ấy).
 
-= 0.3 | 谢 | j q x và ü | Đọc được “cảm ơn”, và nhớ một mẹo về chữ u
+= p.3 | 谢 | j q x và ü | Đọc được “cảm ơn”, và nhớ một mẹo về chữ u
 s j | jī | Như “ch” trong “chi” | Đầu lưỡi chạm răng dưới, miệng hơi cười. Không có hơi.
 s q | qī | Như j nhưng bật hơi mạnh | Nghe như “chi” kèm tiếng xì.
 s x | xī | Như “x” trong “xi” | Mặt lưỡi nâng lên, miệng hơi cười.
 s ü | jú | “uy” với môi tròn | Sau j, q, x, y thì chữ u luôn đọc là ü: ju, qu, xu, yu.
 n Các vần bắt đầu bằng i | ie đọc “iê”, iu đọc “iêu” thật nhanh, iao là “i” lướt sang “ao”. Bẫy hay gặp: ian đọc là “iên”, không đọc “ian”. üe đọc “uyê”, üan đọc “uyên”.
 v ji1 qi1 | xi1 qi1 | ju3 qu3 | xu1 ju1 | jian4 qian4 | xiao3 jiao3 | jie1 qie1 | qu4 chu4 | xue2 jue2 | jiu3 xiu3
-w 谢谢 | xiè xie | tạ tạ | cảm ơn | 谢谢 你！ | Cảm ơn bạn!
-w 小 | xiǎo | tiểu | nhỏ, bé
-w 去 | qù | khứ | đi | 他 不 去。 | Anh ấy không đi.
-w 七 | qī | thất | bảy
-w 九 | jiǔ | cửu | chín
-k 小 | hình vẽ | Một nét sổ ở giữa, hai chấm nhỏ hai bên: vật bị chia ra thành mẩu nhỏ. Trái nghĩa là 大, người dang rộng hai tay.
 
-= 0.4 | 是 | zh ch sh r và z c s | Uốn lưỡi và không uốn lưỡi
+= p.4 | 是 | Uốn lưỡi và không uốn lưỡi | Uốn lưỡi và không uốn lưỡi
 s zh | zhī | Như “tr” uốn lưỡi | Đầu lưỡi cong chạm vòm miệng, không có hơi.
 s ch | chī | Như zh nhưng bật hơi mạnh | 
 s sh | shī | Như “s” uốn lưỡi | Kiểu “sông” của giọng miền Trung, miền Nam.
@@ -59,14 +38,8 @@ s c | cī | Như z nhưng bật hơi mạnh | Không đọc là “c” của ti
 s s | sī | Như “x” | 
 n Chữ i sau bảy âm này | zhi, chi, shi, ri, zi, ci, si: chữ i ở đây đọc gần như “ư”. Vì thế 四 (sì) đọc gần giống “xư”, không phải “xi”.
 v zhi1 chi1 | zi1 ci1 | shi1 si1 | zhi1 zi1 | chi1 ci1 | shi4 si4 | zhu1 chu1 | za2 zha2 | cha2 zha2 | ru4 lu4
-w 是 | shì | thị | là | 他 是 哥哥。 | Anh ấy là anh trai.
-w 吃 | chī | cật | ăn
-w 茶 | chá | trà | trà | 他 喝 茶。 | Anh ấy uống trà.
-w 四 | sì | tứ | bốn
-w 十 | shí | thập | mười
-k 是 | 日 + 正 | Mặt trời 日 ở trên, “chính” ở dưới: giữa ban ngày rõ ràng, đúng là thế. Chữ dùng nhiều nhất trong nhóm “là”.
 
-= 0.5 | 早 | Vần ghép | Đọc được “chào buổi sáng” và các vần viết một đằng đọc một nẻo
+= p.5 | 早 | Vần ghép | Đọc được “chào buổi sáng” và các vần viết một đằng đọc một nẻo
 s ei | hēi | Đọc “ây” | hei đọc “hây”, không phải “hê”.
 s ou | kǒu | Đọc “âu” | kou đọc “câu” có bật hơi.
 s ui | shuǐ | Đọc “uây” | Viết tắt của uei.
@@ -76,25 +49,11 @@ s eng | lěng | Đọc “âng” | leng đọc “lẩng”.
 s er | èr | “ơ” rồi cong lưỡi | 
 n n hay ng | an và ang, en và eng, in và ing khác nhau ở cuối: n thì đầu lưỡi chạm răng, ng thì mở họng. Tiếng Việt cũng phân biệt như “tan” và “tang” nên bạn chỉ cần nghe kỹ.
 v shan1 shang1 | men2 meng2 | hou4 huo4 | hai2 hei1 | gong1 gang1 | min2 ming2 | dou1 duo1 | shui3 shou3 | lun2 long2 | gan1 gang1
-w 我 | wǒ | ngã | tôi, mình | 我 是 哥哥。 | Tôi là anh trai.
-w 早 | zǎo | tảo | sớm; chào buổi sáng | 早！ | Chào buổi sáng!
-w 很 | hěn | hẩn | rất | 他 很 小。 | Cậu ấy rất nhỏ.
-w 忙 | máng | mang | bận | 我 很 忙。 | Tôi rất bận.
-w 水 | shuǐ | thủy | nước | 我 喝 水。 | Tôi uống nước.
-w 二 | èr | nhị | hai
-k 早 | 日 + 十 | Mặt trời 日 vừa nhô lên trên ngọn cây: trời còn sớm.
 
-= 0.6 | 对 | Đổi thanh khi nói liền | Nói được xin lỗi, không sao, tạm biệt với ngữ điệu tự nhiên
+= p.6 | 对 | Đổi giọng khi nói liền | Nói được xin lỗi, không sao, tạm biệt với ngữ điệu tự nhiên
 s 3+3 | nǐ hǎo | Hai thanh 3 liền nhau | Tiếng đầu đổi thành thanh 2: viết nǐ hǎo, đọc “ní hǎo”.
 s 不 | bú shì | 不 trước thanh 4 | bù đổi thành bú: bú shì, bú kèqi. Còn lại vẫn là bù.
 s 一 | yí ge | 一 trước thanh 4 | Đổi thành yí: yí ge, yí xià.
 s 一 | yì tiān | 一 trước thanh 1, 2, 3 | Đổi thành yì: yì tiān, yì nián, yì diǎnr. Khi đếm số thì vẫn là yī.
 n Không cần học thuộc | App đã ghi sẵn 不 và 一 theo cách đọc thật. Riêng hai thanh 3 thì chữ viết giữ nguyên, bạn tự đổi khi nói.
 v da4 da2 | mai3 mai4 | tang1 tang2 | shui3 shui4 | qing3 qing2 | wen4 wen2 | xiang3 xiang4 | ji3 ji1 | yan2 yan1 | hua1 hua4
-w 一 | yī | nhất | một
-w 个 | gè | cá | cái, người (lượng từ chung) | 一 个 哥哥。 | Một người anh trai.
-w 对不起 | duì bu qǐ | đối bất khởi | xin lỗi | 对不起！ | Xin lỗi!
-w 没关系 | méi guān xi | một quan hệ | không sao | 没关系！ | Không sao!
-w 不客气 | bú kè qi | bất khách khí | đừng khách sáo, không có gì | 不客气！ | Không có gì!
-w 再见 | zài jiàn | tái kiến | tạm biệt | 再见！ | Tạm biệt!
-k 见 | hình vẽ | Dạng xưa vẽ một con mắt lớn trên hai chân: nhìn thấy. 再见 là “lại thấy nhau”.

@@ -1,0 +1,177 @@
+# Chặng 0. Mỗi dòng một mục, các cột cách nhau bằng dấu |. Câu tiếng Trung tách từ bằng dấu cách.
+@ 0 | Những câu đầu tiên | Chưa biết gì cũng học được | Mười một bài rất ngắn, mỗi bài vài từ. Chỉ cần nghe rồi nhại theo, chưa phải học chữ hay phiên âm.
+
+= 0.1 | 你 | Xin chào | Chào, cảm ơn và tạm biệt bằng tiếng Trung
+w 你好 | nǐ hǎo | nhĩ hảo | xin chào
+w 谢谢 | xiè xie | tạ tạ | cảm ơn
+w 再见 | zài jiàn | tái kiến | tạm biệt
+n Nghe rồi nhại lại là đủ | Chưa cần nhớ mặt chữ, sai cũng không sao. Với mỗi từ, bạn nghe rồi đọc to theo vài lần. App sẽ hỏi lại nhiều lần cho tới khi bạn quen. | dau
+d Minh giữ cửa thang máy cho Phương.
+林芳: 你好！ | Xin chào!
+阮明: 你好！ | Xin chào!
+林芳: 谢谢！ | Cảm ơn!
+阮明: 再见！ | Tạm biệt!
+林芳: 再见！ | Tạm biệt!
+q Minh giữ cửa, Phương nói gì? | Cảm ơn | Xin lỗi | Tạm biệt
+k 你 | 亻 + 尔 | Nét 亻 ở bên trái nghĩa là người. Hễ thấy 亻 là chữ nói về người.
+t 你好 dùng được với mọi người, vào mọi lúc trong ngày.
+
+= 0.2 | 对 | Xin lỗi, không sao | Nói ba câu lịch sự dùng hằng ngày
+w 不客气 | bú kè qi | bất khách khí | không có gì
+w 对不起 | duì bu qǐ | đối bất khởi | xin lỗi
+w 没关系 | méi guān xi | một quan hệ | không sao
+d Minh nhặt bút giúp Phương rồi lỡ làm đổ cốc.
+林芳: 谢谢！ | Cảm ơn!
+阮明: 不客气！ | Không có gì!
+阮明: 对不起！ | Xin lỗi!
+林芳: 没关系！ | Không sao!
+q Minh làm đổ cốc rồi nói gì? | Xin lỗi | Cảm ơn | Không có gì
+k 对 | 又 + 寸 | Một mình chữ này nghĩa là “đúng”. Đi cùng 不起 thì thành “xin lỗi”.
+t Có người nói 谢谢 thì đáp 不客气. Có người nói 对不起 thì đáp 没关系. Nhớ theo cặp là dùng được.
+
+= 0.3 | 好 | Tôi khỏe | Nói câu đầu tiên có đủ người và ý
+w 我 | wǒ | ngã | tôi, mình
+w 你 | nǐ | nhĩ | bạn, anh, chị
+w 很 | hěn | hẩn | rất
+w 好 | hǎo | hảo | tốt, khỏe | 我 很 好。 | Tôi rất khỏe.
+m Ghép từng chữ như tiếng Việt | Tôi + rất + khỏe. Thứ tự giống hệt tiếng Việt, nên cứ biết từ là ghép được câu.
+e 我 很 好。 | Tôi rất khỏe.
+e 你 很 好。 | Bạn rất tốt.
+n Màu của phiên âm | Dòng chữ Latinh có màu là phiên âm, cho biết cách đọc. Mỗi màu là một kiểu giọng. | thanh
+d Minh bê thùng hàng giúp Phương.
+林芳: 你好！谢谢 你！ | Chào bạn! Cảm ơn bạn!
+阮明: 不客气！ | Không có gì!
+林芳: 你 很 好！ | Bạn tốt quá!
+阮明: 谢谢！再见！ | Cảm ơn! Tạm biệt!
+q Phương khen Minh thế nào? | Rất tốt | Rất nhanh | Rất cao
+k 好 | 女 + 子 | Người phụ nữ 女 bên đứa con 子: điều tốt lành.
+t 你好 chính là 你 (bạn) ghép với 好 (tốt).
+
+= 0.4 | 茶 | Uống trà hay uống nước | Nói mình uống gì
+w 喝 | hē | hát | uống
+w 茶 | chá | trà | trà | 我 喝 茶。 | Tôi uống trà.
+w 水 | shuǐ | thủy | nước | 我 喝 水。 | Tôi uống nước.
+m Ai + uống + gì | Người đứng trước, rồi tới việc, rồi tới thứ được nói đến. Y như tiếng Việt.
+e 我 喝 茶。 | Tôi uống trà.
+e 你 喝 水。 | Bạn uống nước.
+d Minh pha trà, mời Phương một cốc.
+阮明: 你 喝 茶？ | Bạn uống trà nhé?
+林芳: 谢谢！我 喝 水。 | Cảm ơn! Mình uống nước.
+阮明: 好！ | Được!
+林芳: 谢谢 你！ | Cảm ơn bạn!
+阮明: 不客气！ | Không có gì!
+q Phương uống gì? | Nước | Trà | Cà phê
+k 茶 | 艹 + 人 + 木 | Cỏ 艹 ở trên, người 人 ở giữa, cây 木 ở dưới: người hái búp trà.
+
+= 0.5 | 不 | Không ăn, không đi | Nói “không” chỉ bằng một chữ
+w 吃 | chī | cật | ăn
+w 不 | bù | bất | không | 我 不 吃。 | Tôi không ăn.
+w 去 | qù | khứ | đi | 我 不 去。 | Tôi không đi.
+m Muốn nói “không”, đặt 不 trước việc | 不 đứng đúng chỗ của chữ “không” trong tiếng Việt.
+e 我 不 去。 | Tôi không đi.
+e 我 不 喝 水。 | Tôi không uống nước.
+d Giờ trưa, Phương rủ Minh đi ăn.
+林芳: 你 去 不{bu} 去？ | Bạn có đi không?
+阮明: 我 不 去。 | Mình không đi.
+林芳: 你 不 吃？ | Bạn không ăn à?
+阮明: 我 不 吃，我 喝 茶。 | Mình không ăn, mình uống trà.
+林芳: 好，再见！ | Ừ, tạm biệt!
+q Minh làm gì? | Uống trà | Đi ăn | Đi về
+k 不 | hình vẽ | Một nét ngang chặn ở trên, bên dưới không vượt lên được: không.
+t Hỏi “có đi không” thì nói 去不去, tức là “đi không đi”. Mẹo này dùng được với hầu hết các việc.
+
+= 0.6 | 三 | Đếm từ 1 đến 5 | Đếm được năm số, và nhận ra mình đã biết sẵn
+w 一 | yī | nhất | một
+w 二 | èr | nhị | hai
+w 三 | sān | tam | ba
+w 四 | sì | tứ | bốn
+w 五 | wǔ | ngũ | năm
+n Bạn đã biết sẵn | “Nhất, nhị, tam, tứ, ngũ” trong tiếng Việt chính là năm số này. Vì thế nghe rất quen tai.
+d Phương và Minh đếm cốc trà cho cuộc họp.
+林芳: 一，二，三。 | Một, hai, ba.
+阮明: 四，五。 | Bốn, năm.
+林芳: 五！好，谢谢！ | Năm! Được rồi, cảm ơn!
+q Có mấy cốc trà? | Năm | Ba | Bốn
+k 三 | hình vẽ | Ba nét ngang là ba. Một nét 一 là một, hai nét 二 là hai.
+
+= 0.7 | 十 | Đếm từ 6 đến 10 | Đếm trọn mười số và ghép ra số lớn
+w 六 | liù | lục | sáu
+w 七 | qī | thất | bảy
+w 八 | bā | bát | tám
+w 九 | jiǔ | cửu | chín
+w 十 | shí | thập | mười
+m Ghép lại là ra số lớn | Mười + một là mười một. Hai + mười là hai mươi. Từ 11 đến 99 đều ghép như vậy.
+e 十一 | mười một
+e 二十 | hai mươi
+e 九十九 | chín mươi chín
+d Mọi người đếm số khi vào thang máy.
+林芳: 六，七，八。 | Sáu, bảy, tám.
+阮明: 九，十！ | Chín, mười!
+林芳: 十！好，谢谢！ | Mười! Được rồi, cảm ơn!
+q Trong thang máy có mấy người? | Mười | Tám | Sáu
+k 十 | hình vẽ | Hai nét cắt nhau như dấu cộng: mười.
+
+= 0.8 | 妈 | Bố, mẹ, anh, em | Gọi tên người nhà
+w 爸爸 | bà ba | bá bá | bố | 爸爸 喝 茶。 | Bố uống trà.
+w 妈妈 | mā ma | ma ma | mẹ | 妈妈 很 好。 | Mẹ rất khỏe.
+w 哥哥 | gē ge | ca ca | anh trai | 哥哥 不 去。 | Anh trai không đi.
+w 弟弟 | dì di | đệ đệ | em trai | 弟弟 喝 水。 | Em trai uống nước.
+d Phương xem ảnh gia đình Minh và đoán từng người.
+林芳: 爸爸？ | Bố à?
+阮明: 爸爸。 | Bố mình.
+林芳: 妈妈？ | Mẹ à?
+阮明: 妈妈。 | Mẹ mình.
+林芳: 哥哥？ | Anh trai à?
+阮明: 不，弟弟！ | Không, em trai!
+q Người cuối cùng trong ảnh là ai? | Em trai | Anh trai | Bố
+k 妈 | 女 + 马 | Bộ 女 (phụ nữ) cho nghĩa, chữ 马 (ngựa, đọc mǎ) cho âm: đọc gần như “ma” thì ra “mẹ”.
+
+= 0.9 | 他 | Anh ấy là ai | Nói ai là ai
+w 他 | tā | tha | anh ấy, ông ấy | 他 不 去。 | Anh ấy không đi.
+w 是 | shì | thị | là | 他 是 哥哥。 | Anh ấy là anh trai.
+w 个 | gè | cá | cái, người (dùng khi đếm) | 一 个 哥哥 | một người anh trai
+m A là B | Đặt 是 vào giữa, đúng như chữ “là”. Không phải thì nói 不是.
+e 他 是 我 哥哥。 | Anh ấy là anh trai tôi.
+e 他 不 是 我 弟弟。 | Cậu ấy không phải em trai tôi.
+d Phương chỉ vào một người trong ảnh.
+林芳: 他 是 你 哥哥？ | Anh ấy là anh trai bạn à?
+阮明: 不 是，他 是 我 弟弟。 | Không phải, cậu ấy là em trai mình.
+林芳: 一 个 弟弟？ | Một em trai à?
+阮明: 一 个 弟弟，一 个 哥哥。 | Một em trai, một anh trai.
+q Người trong ảnh là ai? | Em trai Minh | Anh trai Minh | Bố Minh
+k 他 | 亻 + 也 | Lại là 亻, bộ chỉ người, giống trong 你 (bạn).
+
+= 0.10 | 大 | To, nhỏ, bận | Tả một người chỉ bằng ba chữ
+w 大 | dà | đại | to, lớn | 他 大，我 小。 | Anh ấy lớn, tôi nhỏ.
+w 小 | xiǎo | tiểu | nhỏ, bé | 弟弟 很 小。 | Em trai còn nhỏ lắm.
+w 忙 | máng | mang | bận | 我 很 忙。 | Tôi rất bận.
+m Tả thế nào thì nói thẳng | Tôi + rất + bận. Tiếng Việt không nói “tôi là rất bận”, tiếng Trung cũng vậy.
+e 爸爸 很 忙。 | Bố rất bận.
+e 弟弟 很 小。 | Em trai còn nhỏ lắm.
+e 我 不 忙。 | Tôi không bận.
+d Phương rủ Minh đi uống trà.
+林芳: 你 忙 不{bu} 忙？ | Bạn có bận không?
+阮明: 我 不 忙。 | Mình không bận.
+林芳: 去 喝 茶？ | Đi uống trà nhé?
+阮明: 好！他 去 不{bu} 去？ | Được! Anh ấy có đi không?
+林芳: 他 不 去，他 很 忙。 | Anh ấy không đi, anh ấy bận lắm.
+q Minh có bận không? | Không bận | Rất bận | Hơi bận
+k 大 | hình vẽ | Một người 人 dang rộng hai tay: to, lớn.
+
+= 0.11 | 早 | Chào buổi sáng ở công ty | Nói trọn một cuộc chào hỏi buổi sáng
+w 早 | zǎo | tảo | chào buổi sáng; sớm
+w 吗 | ma | | không? (đặt cuối câu hỏi) | 你 忙 吗？ | Bạn có bận không?
+m Thêm 吗 vào cuối là thành câu hỏi | Giữ nguyên câu, đặt 吗 ở cuối. Giống hệt thêm “không?” trong tiếng Việt.
+e 你 好 吗？ | Bạn khỏe không?
+e 你 忙 吗？ | Bạn có bận không?
+e 他 去 吗？ | Anh ấy có đi không?
+d Gần chín giờ, Minh gặp Phương ở cửa văn phòng.
+林芳: 早！ | Chào buổi sáng!
+阮明: 早！你 好 吗？ | Chào buổi sáng! Bạn khỏe không?
+林芳: 我 很 好，谢谢！你 忙 吗？ | Mình khỏe, cảm ơn! Bạn có bận không?
+阮明: 我 很 忙。 | Mình bận lắm.
+林芳: 喝 茶 吗？ | Uống trà không?
+阮明: 好！谢谢 你！ | Có! Cảm ơn bạn!
+q Phương mời Minh gì? | Uống trà | Ăn trưa | Uống nước
+k 早 | 日 + 十 | Mặt trời 日 vừa nhô lên trên ngọn cây: trời còn sớm.
+t Đồng nghiệp gặp nhau buổi sáng thường chỉ nói “早！”, vừa ngắn vừa thân.

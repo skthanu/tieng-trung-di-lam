@@ -1,9 +1,6 @@
 @ 2 | Con số và lịch hẹn | Số, ngày, giờ, địa điểm | Hẹn được lịch họp, báo được là mình đến muộn.
 
 = 2.1 | 五 | Đếm số, cho số điện thoại | Đọc và nghe được số điện thoại
-w 三 | sān | tam | ba | 三 个 人 | ba người
-w 五 | wǔ | ngũ | năm | 五 个 人 | năm người
-w 六 | liù | lục | sáu | 六 个 人 | sáu người
 w 零 | líng | linh | số không
 w 电话 | diàn huà | điện thoại | điện thoại | 你 的 电话 | điện thoại của bạn
 w 号码 | hào mǎ | hiệu mã | số (điện thoại, phòng…) | 这 是 我 的 电话 号码。 | Đây là số điện thoại của tôi.

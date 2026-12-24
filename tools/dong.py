@@ -105,7 +105,7 @@ def bieutuong(src):
 
 def ban(src):
     rel = lambda fs: sorted(f.relative_to(ROOT).as_posix() for f in fs)
-    packs = rel(ROOT.glob("audio/*.js")) + rel(ROOT.glob("js/net/*.js"))
+    packs = rel(ROOT.glob("audio/*.js")) + rel(ROOT.glob("js/net/*.js")) + rel(ROOT.glob("img/*.webp"))
     h = hashlib.md5()
     for f in packs: h.update((ROOT / f).read_bytes())
     vt = h.hexdigest()[:8]
